@@ -1,13 +1,42 @@
 {
- "story": {"sources": [
-  {"name": "Koei Tecmo America (press release)", "url": "gamespress.com - Locks in Dec 10, 2026 release date"},
-  {"name": "Gematsu", "url": "gematsu.com/2026/09/attack-on-titan-3-opening-animation-key-visual-revealed"},
-  {"name": "Final Weapon", "url": "finalweapon.net/2026/09/08/attack-on-titan-3-reveals-new-key-visual-by-mappa"}]},
- "script": {"headline": "Attack on Titan 3 launches Dec 10", "kicker": "RELEASE WEEK",
-  "cover_subtext": "PS5 · Xbox Series X|S · Switch 2 · PC",
+ "story": {
+  "sources": [
+   {
+    "name": "Koei Tecmo America (press release)",
+    "url": "gamespress.com - Locks in Dec 10, 2026 release date"
+   },
+   {
+    "name": "Gematsu",
+    "url": "gematsu.com/2026/09/attack-on-titan-3-opening-animation-key-visual-revealed"
+   },
+   {
+    "name": "Final Weapon",
+    "url": "finalweapon.net/2026/09/08/attack-on-titan-3-reveals-new-key-visual-by-mappa"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Attack on Titan 3 launches Dec 10",
+  "kicker": "RELEASE WEEK",
+  "cover_subtext": "PS5 \u00b7 Xbox Series X|S \u00b7 Switch 2 \u00b7 PC",
   "slides": [
-   {"headline": "Four platforms", "body": "It's coming to PlayStation 5, Xbox Series X|S, Nintendo Switch 2 and PC via Steam."},
-   {"headline": "Story from start to finish", "body": "Omega Force's game covers the series from its Survey Corps beginnings to the conclusion."},
-   {"headline": "Pre-order bonuses", "body": "Digital pre-orders include the Wings of Freedom Earrings item. Attack on Titan 2 save data earns extra bonuses."}]},
- "images": ["https://imgeucdn.gamespress.com/cdn/files/Games%20Press/2026/07/012334-cc6d0a1c/Attack_on_Titan_3_-_Screenshot_5_-_7.1.26.jpg?w=600&mode=max&otf=y&quality=90&format=jpg&bgcolor=white&sky=c6c1ae3f7fd93414e3b41959acc5df06389e1a13413a41edb6fb7959661de86b"]
+   {
+    "headline": "Four platforms",
+    "body": "It's coming to PlayStation 5, Xbox Series X|S, Nintendo Switch 2 and PC via Steam."
+   },
+   {
+    "headline": "Story from start to finish",
+    "body": "Omega Force's game covers the series from its Survey Corps beginnings to the conclusion."
+   },
+   {
+    "headline": "Pre-order bonuses",
+    "body": "Digital pre-orders include the Wings of Freedom Earrings item. Attack on Titan 2 save data earns extra bonuses."
+   }
+  ]
+ },
+ "images": [
+  "https://www.gematsu.com/wp-content/uploads/2026/09/AoT3-Key-Visual_09-08-26_Top.jpg",
+  "https://imgeucdn.gamespress.com/cdn/files/Games%20Press/2026/07/012334-cc6d0a1c/Attack_on_Titan_3_-_Screenshot_5_-_7.1.26.jpg?w=600&mode=max&otf=y&quality=90&format=jpg&bgcolor=white&sky=c6c1ae3f7fd93414e3b41959acc5df06389e1a13413a41edb6fb7959661de86b",
+  "https://www.gematsu.com/wp-content/uploads/2026/09/AoT3-Key-Visual_09-08-26.jpg"
+ ]
 }
