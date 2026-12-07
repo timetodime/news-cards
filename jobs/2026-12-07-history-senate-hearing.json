@@ -1,0 +1,63 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "U.S. Senate Judiciary Committee",
+    "url": "judiciary.senate.gov - Rating Video Games: A Parent's Guide to Games (Dec 9, 1993)"
+   },
+   {
+    "name": "Wikipedia",
+    "url": "1993-94 United States Senate hearings on video games"
+   },
+   {
+    "name": "ESRB",
+    "url": "esrb.org - Prologue and Part 1: Doom to the Power of Ten"
+   },
+   {
+    "name": "Game Developer",
+    "url": "gamedeveloper.com - A Brief History of the ESRB"
+   }
+  ]
+ },
+ "script": {
+  "headline": "33 years ago this week, Congress put video games in the hot seat",
+  "kicker": "GAMING HISTORY",
+  "cover_subtext": "Dec 9, 1993 · The Senate hearing that led to the ESRB",
+  "slides": [
+   {
+    "headline": "Dec 9, 1993: hearing day",
+    "body": "Senators Joe Lieberman and Herb Kohl led a hearing on violent video games and kids. Nintendo, Sega and big retailers all had to testify."
+   },
+   {
+    "headline": "Two games in the spotlight",
+    "body": "Lawmakers pointed to Mortal Kombat (Sept 1993) and Sega CD's Night Trap as proof the industry needed rules to protect kids."
+   },
+   {
+    "headline": "Nintendo and Sega went head to head",
+    "body": "Nintendo said it had toned down Mortal Kombat. Sega kept the blood, and its Genesis version still outsold Nintendo's about 5 to 1."
+   },
+   {
+    "headline": "Night Trap got pulled",
+    "body": "Within weeks, Toys R Us said it would stop selling games too violent for kids. Night Trap was the only game hit at first."
+   },
+   {
+    "headline": "The ESRB was born in 1994",
+    "body": "Under pressure, the industry created the Entertainment Software Rating Board. Its ratings, from Everyone to Adults Only, still ride on game boxes."
+   },
+   {
+    "headline": "Why it still matters",
+    "body": "The ESRB rating on every US game box traces back to this hearing. Did you grow up on Mortal Kombat or Night Trap? Tell us below."
+   }
+  ]
+ },
+ "images": [
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3454980/2d6a1358d97213c46e04a96063a5ec84c5590e6f/library_600x900.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/205350/ss_63b5a145810e7756c91e25f4a331e80273fac0c7.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/643620/ss_43651f57918987a2410532a927249665897e5bcc.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3454980/5766ba9b0310326109a261cf909ca5443d22408a/library_hero.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/256691230/movie_full.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257224805/dda311bfe90584a2a87ff90be5e58d1ce9a8e674/movie_full.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/256692898/movie_full.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257188520/5e167bab19efaa20e17935c61b57710cf3e34d52/movie_full.jpg"
+ ]
+}
