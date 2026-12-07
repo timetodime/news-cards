@@ -1,6 +1,6 @@
 # Dime Plays Games: daily carousel playbook (shared rules)
 
-Goal: one 4:5 photo-background carousel per run, saved as DRAFTS in Buffer (never publish or schedule live).
+Goal: one 4:5 photo-background carousel per run, ADDED TO THE BUFFER QUEUE (scheduled automatically in each channel's next posting slot). Never use shareNow. These go live without human review, so the verification rules below are strict: if a story or fact cannot be verified in 2 sources, pick another or leave the post as a DRAFT (saveToDraft true) and say why in the report.
 
 ## Setup in a fresh session
 1. Attach the repo with add_repo (timetodime/news-cards, access "push"), clone it, and read state/posted.json.
@@ -24,11 +24,11 @@ Order of preference: Steam store art/screenshots (WebSearch the Steam page, WebF
 - Use today's date from the session. Do not reproduce article text: paraphrase, quotes under 15 words, credit outlets on the sources slide.
 - Do not include rumors unless clearly labelled as a rumor (prefer to skip).
 
-## Buffer drafts
-After the cards exist, create 4 drafts with saveToDraft=true, schedulingType automatic, image URLs https://raw.githubusercontent.com/timetodime/news-cards/main/cards/<slug>/cardN.png:
+## Buffer posts
+After the cards exist, create 4 posts with mode addToQueue, saveToDraft false, schedulingType automatic, image URLs https://raw.githubusercontent.com/timetodime/news-cards/main/cards/<slug>/cardN.png:
 - Instagram dimeplaysgames 6b1637285ead0a865d3e7d17: all cards, metadata {"instagram":{"type":"post","shouldShareToFeed":true,"isAiGenerated":true}}; 2-4 sentence caption, a question, 4-6 hashtags.
 - Facebook Dime MLB 6b1636495ead0a865d3e769b: all cards, metadata {"facebook":{"type":"post"}}; 2-3 sentences, no hashtags.
 - X Time_To_Dime 67c2d32f3b85969eafd939e8: first 4 cards, metadata {"twitter":{"isAiGenerated":true}}; under 250 chars, 1-2 hashtags.
 - TikTok time_to_dime 67c2d2f73b85969eafd66ccf: all cards, metadata {"tiktok":{"title":"<under 90 chars>"}}; short caption + 2-3 hashtags.
 Alt text on every image. Then append {date, kind, slug, game, angle} to state/posted.json, commit, push.
-Final report (keep short): story, what was verified, image count, Buffer draft IDs, anything weak.
+Check each returned post has status scheduled and note its dueAt. Final report (keep short): story, what was verified, image count, Buffer post IDs and scheduled times, anything weak.
