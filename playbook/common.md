@@ -25,10 +25,10 @@ Order of preference: Steam store art/screenshots (WebSearch the Steam page, WebF
 - Do not include rumors unless clearly labelled as a rumor (prefer to skip).
 
 ## Buffer posts
-After the cards exist, create 4 posts with mode addToQueue, saveToDraft false, schedulingType automatic, image URLs https://raw.githubusercontent.com/timetodime/news-cards/main/cards/<slug>/cardN.png:
+After the cards exist, create 4 posts with mode addToQueue, saveToDraft false, schedulingType automatic (except TikTok, see below), image URLs https://raw.githubusercontent.com/timetodime/news-cards/main/cards/<slug>/cardN.png:
 - Instagram dimeplaysgames 6b1637285ead0a865d3e7d17: all cards, metadata {"instagram":{"type":"post","shouldShareToFeed":true,"isAiGenerated":true}}; 2-4 sentence caption, a question, 4-6 hashtags.
 - Facebook Dime MLB 6b1636495ead0a865d3e769b: all cards, metadata {"facebook":{"type":"post"}}; 2-3 sentences, no hashtags.
 - X Time_To_Dime 67c2d32f3b85969eafd939e8: first 4 cards, metadata {"twitter":{"isAiGenerated":true}}; under 250 chars, 1-2 hashtags.
-- TikTok time_to_dime 67c2d2f73b85969eafd66ccf: all cards, metadata {"tiktok":{"title":"<under 90 chars>"}}; short caption + 2-3 hashtags.
+- TikTok time_to_dime 67c2d2f73b85969eafd66ccf: use schedulingType "notification" (NOT automatic) with mode addToQueue, so Buffer sends the owner a reminder and they add a trending sound in the TikTok app before posting. All cards, metadata {"tiktok":{"title":"<under 90 chars>"}}; short caption + 2-3 hashtags.
 Alt text on every image. Then append {date, kind, slug, game, angle} to state/posted.json, commit, push.
 Check each returned post has status scheduled and note its dueAt. Final report (keep short): story, what was verified, image count, Buffer post IDs and scheduled times, anything weak.
