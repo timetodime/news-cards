@@ -51,7 +51,7 @@
 </div>
 {% elif kind == 'sources' %}
 <div class="card body">
-  <div class="bg" style="background-image:url('{{ bg }}')"></div><div class="shade"></div>
+  <div class="bg dim" style="background-image:url('{{ bg }}')"></div><div class="shade"></div>
   <div class="top"><div class="brand">{{ b.name }}</div><div class="tag">SOURCES</div></div>
   <div class="content">
     <h2>Where this came from</h2>
@@ -63,7 +63,7 @@
 </div>
 {% else %}
 <div class="card body">
-  <div class="bg dim" style="background-image:url('{{ bg }}')"></div><div class="shade"></div>
+  <div class="bg" style="background-image:url('{{ bg }}')"></div><div class="shade"></div>
   <div class="top"><div class="brand">{{ b.name }}</div><div class="tag">{{ kicker }}</div></div>
   <div class="content"><div class="num">{{ '%02d' % idx }}</div>
     <h2>{{ headline }}</h2><p>{{ body }}</p></div>
