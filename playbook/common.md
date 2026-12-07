@@ -1,6 +1,6 @@
 # Dime Plays Games: daily carousel playbook (shared rules)
 
-Goal: one 4:5 photo-background carousel per run, ADDED TO THE BUFFER QUEUE (scheduled automatically in each channel's next posting slot). Never use shareNow. These go live without human review, so the verification rules below are strict: if a story or fact cannot be verified in 2 sources, pick another or leave the post as a DRAFT (saveToDraft true) and say why in the report.
+Goal: one 4:5 photo-background carousel per run, SCHEDULED IN BUFFER AT A FIXED BATCH TIME (see "Posting time slots" below), the same moment on every channel. Never use shareNow. These go live without human review, so the verification rules below are strict: if a story or fact cannot be verified in 2 sources, pick another or leave the post as a DRAFT (saveToDraft true) and say why in the report.
 
 ## Setup in a fresh session
 1. Attach the repo with add_repo (timetodime/news-cards, access "push"), clone it, and read state/posted.json.
@@ -24,11 +24,23 @@ Order of preference: Steam store art/screenshots (WebSearch the Steam page, WebF
 - Use today's date from the session. Do not reproduce article text: paraphrase, quotes under 15 words, credit outlets on the sources slide.
 - Do not include rumors unless clearly labelled as a rumor (prefer to skip).
 
+## Posting time slots (America/Los_Angeles)
+Every channel in a batch publishes at the SAME moment. Create all of the batch's posts with mode customScheduled and one identical dueAt (never addToQueue, never shareNow). This overrides any task prompt that says addToQueue or "next slots".
+- News batch 1: 10:00 AM
+- News batch 2: 1:00 PM
+- History / fun fact: 3:00 PM
+Build dueAt from get_account (timezone and currentTime): take the UTC offset from currentTime (-08:00 in winter PST, -07:00 in summer PDT), never assume it. Example: 2026-12-08T10:00:00-08:00.
+Picking the slot:
+- News: use the first of 10:00 AM / 1:00 PM that is at least 20 minutes in the future and not already used by another news batch (check Buffer list_posts for scheduled posts at that dueAt, and state/posted.json). If neither is left today, use 10:00 AM tomorrow.
+- History / fun fact: 3:00 PM today if it is at least 20 minutes away; otherwise the next quarter hour at least 20 minutes away, identical on every channel, and say so in the report.
+- Posts saved as drafts (story could not be verified) get no dueAt.
+- TikTok keeps schedulingType "notification": the reminder arrives at the batch time and the owner posts it by hand.
+
 ## Buffer posts
 X/Twitter has been removed as a channel. Do NOT write any X/Twitter copy or create any X post, in any run.
-After the cards exist, create 3 posts (Instagram, Facebook, TikTok) with mode addToQueue, saveToDraft false, schedulingType automatic (except TikTok, see below), image URLs https://raw.githubusercontent.com/timetodime/news-cards/main/cards/<slug>/cardN.png:
+After the cards exist, create 3 posts (Instagram, Facebook, TikTok) with mode customScheduled and the batch dueAt (NOT addToQueue), saveToDraft false, schedulingType automatic (except TikTok, see below), image URLs https://raw.githubusercontent.com/timetodime/news-cards/main/cards/<slug>/cardN.png:
 - Instagram dimeplaysgames 6b1637285ead0a865d3e7d17: all cards, metadata {"instagram":{"type":"post","shouldShareToFeed":true,"isAiGenerated":true}}; 2-4 sentence caption, a question, 4-6 hashtags.
 - Facebook Dime MLB 6b1636495ead0a865d3e769b: all cards, metadata {"facebook":{"type":"post"}}; 2-3 sentences, no hashtags.
-- TikTok time_to_dime 67c2d2f73b85969eafd66ccf: use schedulingType "notification" (NOT automatic) with mode addToQueue, so Buffer sends the owner a reminder and they add a trending sound in the TikTok app before posting. All cards, metadata {"tiktok":{"title":"<under 90 chars>"}}; short caption + 2-3 hashtags.
-Alt text on every image. Then append {date, kind, slug, game, angle} to state/posted.json, commit, push.
-Check each returned post has status scheduled and note its dueAt. Final report (keep short): story, what was verified, image count, Buffer post IDs and scheduled times, anything weak.
+- TikTok time_to_dime 67c2d2f73b85969eafd66ccf: use schedulingType "notification" (NOT automatic) with mode customScheduled and the same batch dueAt, so Buffer sends the owner a reminder and they add a trending sound in the TikTok app before posting. All cards, metadata {"tiktok":{"title":"<under 90 chars>"}}; short caption + 2-3 hashtags.
+Alt text on every image. Then append {date, kind, slug, game, angle, slot} to state/posted.json (slot = the batch dueAt), commit, push.
+Check each returned post has status scheduled and that every channel has the identical dueAt; note it. The TikTok post must come back with schedulingType "notification"; rescheduling a post can reset it to "automatic", so if it does, edit_post it back to "notification" (resend the same mode and dueAt). Final report (keep short): story, what was verified, image count, Buffer post IDs and scheduled times, anything weak.
