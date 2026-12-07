@@ -52,12 +52,11 @@
  },
  "images": [
   "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3454980/2d6a1358d97213c46e04a96063a5ec84c5590e6f/library_600x900.jpg",
-  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/205350/ss_63b5a145810e7756c91e25f4a331e80273fac0c7.jpg",
-  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/643620/ss_43651f57918987a2410532a927249665897e5bcc.jpg",
   "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3454980/5766ba9b0310326109a261cf909ca5443d22408a/library_hero.jpg",
-  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/256691230/movie_full.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/643620/ss_43651f57918987a2410532a927249665897e5bcc.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/205350/ss_63b5a145810e7756c91e25f4a331e80273fac0c7.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/643620/portrait.png",
   "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257224805/dda311bfe90584a2a87ff90be5e58d1ce9a8e674/movie_full.jpg",
-  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/256692898/movie_full.jpg",
-  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257188520/5e167bab19efaa20e17935c61b57710cf3e34d52/movie_full.jpg"
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3454980/2d6a1358d97213c46e04a96063a5ec84c5590e6f/library_600x900.jpg"
  ]
 }
