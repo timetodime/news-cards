@@ -1,7 +1,7 @@
 name: Render cards
 on:
   push:
-    paths: ["jobs/*.json"]
+    paths: ["jobs/*.json", "render/**"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -21,7 +21,8 @@ jobs:
         env:
           CHROME_PATH: /usr/bin/google-chrome
         run: |
-          files=$(git diff --name-only HEAD~1 HEAD -- 'jobs/*.json' 2>/dev/null || ls jobs/*.json)
+          files=$(git diff --name-only HEAD~1 HEAD -- 'jobs/*.json' 2>/dev/null)
+          [ -z "$files" ] && files=$(ls jobs/*.json)
           for f in $files; do [ -f "$f" ] && python render/build.py "$f"; done
       - name: Commit cards
         run: |
