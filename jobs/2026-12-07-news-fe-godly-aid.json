@@ -1,0 +1,59 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Gematsu",
+    "url": "gematsu.com - Godly Aid launches December 16"
+   },
+   {
+    "name": "Nintendo Soup (via Nintendo Today)",
+    "url": "nintendosoup.com - Expansion Pass Wave 2 releases December 16th"
+   },
+   {
+    "name": "Game Rant",
+    "url": "gamerant.com - Godly Aid DLC for December 16"
+   },
+   {
+    "name": "Game News Plus",
+    "url": "gamenewsplus.net - DLC and free Anna update arrive December 16"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Fire Emblem gets 3 playable gods Dec 16",
+  "kicker": "DLC + FREE UPDATE",
+  "cover_subtext": "Fortune's Weave · Switch 2 · Dec 16",
+  "slides": [
+   {
+    "headline": "Three gods join your army",
+    "body": "Wave 2, Godly Aid, lets you recruit Aurora, Smyrnos and Jurah in Part III: Salvation to fight the demon god Balor."
+   },
+   {
+    "headline": "Restore a temple, clear a quest",
+    "body": "Each god unlocks through a Part III quest after you restore their temple in Dagsion. They can't level up or change class."
+   },
+   {
+    "headline": "Four outfits, one per path",
+    "body": "Arena-King Garb, Agarthan Uniform, Sunbearer Finery and Har Hali Regalia. Clear more Part I paths to earn more copies."
+   },
+   {
+    "headline": "Free update 1.2.0 lands same day",
+    "body": "Anna becomes playable, four animal-themed accessories arrive, and you get 3,000 karma shards. No Expansion Pass needed."
+   },
+   {
+    "headline": "Our take: free beats paid here",
+    "body": "The gods can't level up or change class, so Godly Aid feels like a late-game bonus. The free Anna update is the easier win."
+   },
+   {
+    "headline": "Which god do you recruit first?",
+    "body": "Aurora, Smyrnos or Jurah? Tell us in the comments, and save this post for Dec 16."
+   }
+  ]
+ },
+ "images": [
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Fire-Emblem-FW-DLC_12-06-26.jpg",
+  "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/fire-emblem-fortune-s-weave-godly-aid-1.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+  "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/fire-emblem-fortune-s-weave-godly-aid-2.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+  "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/fire-emblem-fortune-s-weave-godly-aid-3.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2"
+ ]
+}
