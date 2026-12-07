@@ -1,0 +1,30 @@
+name: Render cards
+on:
+  push:
+    paths: ["jobs/*.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-inter
+          pip install -q requests pillow jinja2 playwright
+      - name: Render changed jobs
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+        run: |
+          files=$(git diff --name-only HEAD~1 HEAD -- 'jobs/*.json' 2>/dev/null || ls jobs/*.json)
+          for f in $files; do [ -f "$f" ] && python render/build.py "$f"; done
+      - name: Commit cards
+        run: |
+          git config user.name "cards-bot"; git config user.email "cards-bot@users.noreply.github.com"
+          git add cards
+          git diff --cached --quiet || (git commit -m "Render cards" && git pull --rebase -q && git push)

@@ -1,0 +1,74 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  :root{
+    --accent: {{ b.accent }}; --accent-text: {{ b.accent_text }};
+    --bg: {{ b.bg_dark }}; --mid: {{ b.bg_mid }};
+    --text: {{ b.text }}; --muted: {{ b.muted }};
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1080px;height:1350px;overflow:hidden;background:var(--bg);
+    font-family:'{{ b.font_family }}','Inter','DejaVu Sans',sans-serif;color:var(--text)}
+  .card{position:relative;width:1080px;height:1350px;overflow:hidden}
+  .bg{position:absolute;inset:0;background-size:cover;background-position:center}
+  .bg.dim{filter:blur(28px) brightness(.35) saturate(1.1);transform:scale(1.15)}
+  .shade{position:absolute;inset:0}
+  .cover .shade{background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.05) 28%,rgba(0,0,0,.55) 58%,rgba(5,6,10,.96) 100%)}
+  .body .shade{background:linear-gradient(180deg,rgba(11,13,18,.55),rgba(11,13,18,.9))}
+  .top{position:absolute;top:56px;left:60px;right:60px;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-weight:800;letter-spacing:.14em;font-size:28px;text-transform:uppercase}
+  .tag{background:var(--accent);color:var(--accent-text);font-weight:900;font-size:30px;letter-spacing:.08em;
+    padding:12px 22px;border-radius:8px;text-transform:uppercase}
+  .content{position:absolute;left:60px;right:60px;bottom:150px}
+  h1{font-weight:900;line-height:1.04;letter-spacing:-.01em;text-wrap:balance}
+  .cover h1{font-size:{{ hsize }}px;text-shadow:0 4px 30px rgba(0,0,0,.6)}
+  .bar{width:120px;height:10px;background:var(--accent);border-radius:5px;margin-bottom:34px}
+  .sub{margin-top:30px;font-size:38px;line-height:1.3;color:var(--muted);font-weight:500}
+  .foot{position:absolute;left:60px;right:60px;bottom:56px;display:flex;justify-content:space-between;
+    align-items:center;font-size:28px;color:var(--muted);font-weight:600}
+  .swipe{color:var(--accent);font-weight:800}
+  .body .content{top:190px;bottom:150px;display:flex;flex-direction:column;justify-content:center}
+  .num{font-size:130px;font-weight:900;color:var(--accent);line-height:1;margin-bottom:20px}
+  .body h2{font-size:{{ h2size }}px;font-weight:900;line-height:1.08;margin-bottom:32px;text-wrap:balance}
+  .body p{font-size:46px;line-height:1.32;color:#E6E9F2;font-weight:500}
+  .srcs{list-style:none;margin-top:24px}
+  .srcs li{font-size:38px;font-weight:700;padding:16px 0;border-bottom:2px solid rgba(255,255,255,.12)}
+  .srcs li span{color:var(--muted);font-weight:500;font-size:28px;display:block;margin-top:4px;word-break:break-all}
+  .cta{margin-top:50px;background:var(--accent);color:var(--accent-text);display:inline-block;
+    padding:22px 34px;border-radius:14px;font-size:42px;font-weight:900}
+  .dots{display:flex;gap:10px}
+  .dot{width:14px;height:14px;border-radius:7px;background:rgba(255,255,255,.3)}
+  .dot.on{background:var(--accent);width:40px}
+</style></head>
+<body>
+{% if kind == 'cover' %}
+<div class="card cover">
+  <div class="bg" style="background-image:url('{{ bg }}')"></div><div class="shade"></div>
+  <div class="top"><div class="brand">{{ b.name }}</div><div class="tag">{{ kicker }}</div></div>
+  <div class="content"><div class="bar"></div><h1>{{ headline }}</h1>
+    {% if body %}<div class="sub">{{ body }}</div>{% endif %}</div>
+  <div class="foot"><div>{{ b.handle }}</div><div class="swipe">{% if total > 1 %}SWIPE →{% endif %}</div></div>
+</div>
+{% elif kind == 'sources' %}
+<div class="card body">
+  <div class="bg dim" style="background-image:url('{{ bg }}')"></div><div class="shade"></div>
+  <div class="top"><div class="brand">{{ b.name }}</div><div class="tag">SOURCES</div></div>
+  <div class="content">
+    <h2>Where this came from</h2>
+    <ul class="srcs">{% for s in sources %}<li>{{ s.name }}<span>{{ s.url }}</span></li>{% endfor %}</ul>
+    <div><div class="cta">Follow {{ b.handle }} for daily gaming news</div></div>
+  </div>
+  <div class="foot"><div>{{ b.handle }}</div>
+    <div class="dots">{% for i in range(total) %}<div class="dot {{ 'on' if i == idx else '' }}"></div>{% endfor %}</div></div>
+</div>
+{% else %}
+<div class="card body">
+  <div class="bg dim" style="background-image:url('{{ bg }}')"></div><div class="shade"></div>
+  <div class="top"><div class="brand">{{ b.name }}</div><div class="tag">{{ kicker }}</div></div>
+  <div class="content"><div class="num">{{ '%02d' % idx }}</div>
+    <h2>{{ headline }}</h2><p>{{ body }}</p></div>
+  <div class="foot"><div>{{ b.handle }}</div>
+    <div class="dots">{% for i in range(total) %}<div class="dot {{ 'on' if i == idx else '' }}"></div>{% endfor %}</div></div>
+</div>
+{% endif %}
+</body></html>

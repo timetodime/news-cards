@@ -1,0 +1,13 @@
+{
+  "name": "DIME PLAYS GAMES",
+  "handle": "@dimeplaysgames",
+  "accent": "#FFD400",
+  "accent_text": "#111111",
+  "bg_dark": "#0B0D12",
+  "bg_mid": "#1B1F2B",
+  "text": "#FFFFFF",
+  "muted": "#B7BDCC",
+  "kicker_default": "GAMING NEWS",
+  "font_family": "Inter",
+  "music_file": ""
+}
