@@ -1,0 +1,54 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Vice",
+    "url": "vice.com - GTA 6 Update 1.003.001 Is Live Today"
+   },
+   {
+    "name": "RockstarINTEL",
+    "url": "rockstarintel.com - New GTA VI update, full 1.0.3.1 patch notes"
+   },
+   {
+    "name": "Titan Quisitor",
+    "url": "titanquisitor.com - GTA 6 Update 01.003 patch notes"
+   }
+  ]
+ },
+ "script": {
+  "headline": "GTA 6 patch fixes three stuck missions",
+  "kicker": "PATCH NOTES",
+  "cover_subtext": "Update 1.003.001 · PS5 + Xbox Series · Dec 8",
+  "slides": [
+   {
+    "headline": "Fully Catered stops crashing",
+    "body": "The mission no longer shows up twice in the mission list, and the crash that hit on completion is fixed."
+   },
+   {
+    "headline": "Power Play and Cartel Heist unstuck",
+    "body": "Power Play lets you photograph objective items and flip the whiteboard again. In The Cartel Heist, explosive bags stay in the van after you die."
+   },
+   {
+    "headline": "Autosave and graphics fixes",
+    "body": "Autosaves behave as expected, the heat haze glitch is fixed, and LOD pop-in is cleaned up. Merged or invisible player models are gone too."
+   },
+   {
+    "headline": "No more getting stuck",
+    "body": "You can leave Joey's Mod Shop again and stop clipping through the map while using the in-game phone. Wanted levels now apply correctly."
+   },
+   {
+    "headline": "Store links and text corrected",
+    "body": "Wrong links on Store Page tiles are fixed, plus text issues across supported languages. Live today on PS5 and Xbox Series X|S."
+   }
+  ]
+ },
+ "images": [
+  "https://www.rockstargames.com/VI/_next/static/media/Jason_Lucia_Rooftop_landscape.0c6p5do~-8~7..jpg?akim=1&imdensity=1&imwidth=3840",
+  "https://www.rockstargames.com/VI/_next/static/media/Jason_Lucia_Lock_And_Load_landscape.0l9s5w7ih9p~3.jpg?akim=1&imdensity=1&imwidth=3840",
+  "https://www.rockstargames.com/VI/_next/static/media/Jason_and_Lucia_Robbery_landscape.09c8a~do21h4p.jpg?akim=1&imdensity=1&imwidth=3840",
+  "https://www.rockstargames.com/VI/_next/static/media/Jason_and_Lucia_Beach_landscape.0419q._86ukpt.jpg?akim=1&imdensity=1&imwidth=3840",
+  "https://www.rockstargames.com/VI/_next/static/media/Jason_and_Lucia_01_landscape.12x2gvspcm_3m.jpg?akim=1&imdensity=1&imwidth=3840",
+  "https://www.rockstargames.com/VI/_next/static/media/Jason_and_Lucia_02_landscape.0cosv-uzbpt91.jpg?akim=1&imdensity=1&imwidth=3840",
+  "https://www.rockstargames.com/VI/_next/static/media/Vice_City_Postcard_landscape.0v2njmlk2n-qm.jpg?akim=1&imdensity=1&imwidth=3840"
+ ]
+}
