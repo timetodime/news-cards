@@ -28,11 +28,13 @@ Order of preference: Steam store art/screenshots (WebSearch the Steam page, WebF
 Every channel in a batch publishes at the SAME moment. Create all of the batch's posts with mode customScheduled and one identical dueAt (never addToQueue, never shareNow). This overrides any task prompt that says addToQueue or "next slots".
 - News batch 1: 10:00 AM
 - News batch 2: 1:00 PM
-- History / fun fact: 3:00 PM
+- History / fun fact, afternoon run: 3:00 PM
+- History / fun fact, evening run: 6:00 PM
+That is 4 carousels a day: 2 news + 2 history / fun fact, each on its own slot.
 Build dueAt from get_account (timezone and currentTime): take the UTC offset from currentTime (-08:00 in winter PST, -07:00 in summer PDT), never assume it. Example: 2026-12-08T10:00:00-08:00.
 Picking the slot:
 - News: use the first of 10:00 AM / 1:00 PM that is at least 20 minutes in the future and not already used by another news batch (check Buffer list_posts for scheduled posts at that dueAt, and state/posted.json). If neither is left today, use 10:00 AM tomorrow.
-- History / fun fact: 3:00 PM today if it is at least 20 minutes away; otherwise the next quarter hour at least 20 minutes away, identical on every channel, and say so in the report.
+- History / fun fact: the afternoon run uses 3:00 PM and the evening run uses 6:00 PM. The task prompt says which run it is (a prompt that only says "the history/fun fact slot is 3:00 PM" is the afternoon run). If the prompt does not say, use 3:00 PM when state/posted.json has no history entry for today and 6:00 PM when it already has one. Use that slot today if it is at least 20 minutes away; otherwise the next quarter hour at least 20 minutes away, identical on every channel, and say so in the report. Never reuse a slot that another batch already holds (check Buffer list_posts and state/posted.json).
 - Posts saved as drafts (story could not be verified) get no dueAt.
 - TikTok keeps schedulingType "notification": the reminder arrives at the batch time and the owner posts it by hand.
 
