@@ -14,8 +14,8 @@ for u in job.get("images", []):
     print("download", u[:90], "->", "OK" if p else "FAILED")
     if p: imgs.append(p)
 if not imgs:
-    imgs = [assets.gradient_image(slug, (1080, 1350))]
-    print("WARNING: no images downloaded, using gradient")
+    # Never ship plain gradient cards: every card needs a real photo background.
+    sys.exit(f"ERROR: no images downloaded for {slug}; add working official art URLs to job 'images'")
 out = Path("cards") / slug; out.mkdir(parents=True, exist_ok=True)
 paths = cards.render_carousel(job["script"], job["story"], imgs, out, "tmp")
 for i, p in enumerate(paths, 1):

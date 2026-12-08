@@ -18,7 +18,7 @@
  "script": {
   "headline": "Minecraft Deep Freeze is out today",
   "kicker": "OUT NOW",
-  "cover_subtext": "Java 26.4 \u00b7 Bedrock 26.70 \u00b7 Dec 8",
+  "cover_subtext": "Java 26.4 · Bedrock 26.70 · Dec 8",
   "slides": [
    {
     "headline": "Ice Caves arrive underground",
@@ -42,5 +42,13 @@
    }
   ]
  },
- "images": []
+ "images": [
+  "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/MC_DeepFreeze_.Net_1170x500.jpg",
+  "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/Ice_Cave_Gen_1280_720_%20(3)%20(3).jpg",
+  "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/Frozen_Zombie_1280_720_%20(1)%20(3).jpg",
+  "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/FrozenZombieInCave_1170x500%20(3).jpg",
+  "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/Icicle_1280_720_%20(1)%20(3).jpg",
+  "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/MC_WinterDrop26_BPS_Oct20_DecorativeBlocks_1280x720.jpg",
+  "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/MC_WinterDrop26_BPS_Oct13_Jukebox%20playlist_Winter%20fantasy_1280x720.png"
+ ]
 }

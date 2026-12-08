@@ -22,7 +22,7 @@
  "script": {
   "headline": "33 years ago, Doom crashed a campus network",
   "kicker": "33 YEARS AGO",
-  "cover_subtext": "Dec 10, 1993 \u00b7 id Software \u00b7 this Thursday",
+  "cover_subtext": "Dec 10, 1993 · id Software · this Thursday",
   "slides": [
    {
     "headline": "Midnight upload, Dec 10, 1993",
@@ -46,5 +46,12 @@
    }
   ]
  },
- "images": []
+ "images": [
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2280/library_hero.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2280/header.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2280/library_600x900.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2280/capsule_616x353.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2280/hero_capsule.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2280/page_bg_generated_v6b.jpg"
+ ]
 }
