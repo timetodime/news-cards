@@ -1,0 +1,62 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Nintendo Life",
+    "url": "nintendolife.com - Rayman Legends Retold update improves Switch 2 performance"
+   },
+   {
+    "name": "Nintendo Everything",
+    "url": "nintendoeverything.com - Rayman Legends Retold update 1 out now"
+   },
+   {
+    "name": "GGRecon",
+    "url": "ggrecon.com - Rayman Legends Retold's first patch fixes over 250 bugs"
+   },
+   {
+    "name": "Push Square",
+    "url": "pushsquare.com - Ubisoft supporting its Rayman PS5 remake with new content"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Rayman Legends Retold just fixed 250+ bugs",
+  "kicker": "PATCH NOTES",
+  "cover_subtext": "Title Update 1 · Dec 7",
+  "slides": [
+   {
+    "headline": "250+ bugs fixed in Title Update 1",
+    "body": "Rayman Legends Retold got its first patch Dec 7, rolling out across platforms. Ubisoft's notes cover crashes, softlocks, exploits and co-op bugs."
+   },
+   {
+    "headline": "Switch 2 gets smoother in 4-player",
+    "body": "Performance improves on Switch 2, especially in 4-player sessions. Game Share fixes stop players losing control and a softlock when Player 2 quits."
+   },
+   {
+    "headline": "PC and Steam Deck fixes",
+    "body": "Steam Deck framerate improves on the World Map and in two musical levels. Intel Arc XeSS Frame Generation stutter and older Radeon 5000/6000 crashes are fixed."
+   },
+   {
+    "headline": "Save bugs and exploits closed",
+    "body": "Fixes a Cloud Save delete crash. Livid Dead portals no longer unlock after two bosses, and a Quick Navigation exploit into locked Invaded levels is closed."
+   },
+   {
+    "headline": "Our take: strong support so far",
+    "body": "250+ fixes plus a free roadmap (4 new 8-bit levels soon, costumes and a reimagined Dojo in Q1 2027) is the right way to back a remake."
+   },
+   {
+    "headline": "Which fix matters most to you?",
+    "body": "Switch 2 4-player, Steam Deck, or the exploit fixes? Tell us in the comments and save this post."
+   }
+  ]
+ },
+ "images": [
+  "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/37BUvdQKohf8lt6X0qCS7o/ae014f6251662c22425d9db533397506/RaymanLegendsRetold_Keyart.jpg",
+  "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/3UMOlzLiKNPCcKu5okEahk/6341cae8e29c3185f34f9bd18edcb6e2/03_RLR_SCR_DragonRide_Toad_4K_NoUI_1920x1080_Compressed_.jpg",
+  "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/1AD2cWCPkVJ9oJZfA3ISDu/ad7e22faaebdd880375414578e51a734/05_RLR_SCR_Musical_4K_NoUI_1920x1080_Compressed_.jpg",
+  "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/M98sVZ37D2OxNlmdRwTz6/5f6735c3b9675f6f0024b25b16f8fa28/06_RLR_SCR_LuchaChase_4K_NoUI_1920x1080_Compressed_.jpg",
+  "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/4LIzr6n9BI2glo80nxI7vJ/36b5ee15c171accf66c507d18712142b/01_RLR_SCR_OnceUponATime_4K_NoUI_1920x1080_Compressed_.jpg",
+  "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/6xVCbLwvVxyyl4ZUlWEJ5l/51de9e604f1517b9d7414c8fd14d86d4/08_RLR_SCR_GlooGloo_Platforming_4K_NoUI_1920x1080_Compressed_.jpg",
+  "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/4ko45fFWDS0QJs82Dy9Qpt/8e2e6aadd2b6bbc8b77467883657130a/02_RLR_SCR_BreathingFire_GrundermordBoss_4K_NoUI_1920x1080_Compressed_.jpg"
+ ]
+}
