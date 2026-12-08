@@ -1,0 +1,46 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Bungie (press release)",
+    "url": "gamespress.com - Marathon Symbiosis"
+   },
+   {
+    "name": "TweakTown",
+    "url": "tweaktown.com - Marathon free-play week"
+   },
+   {
+    "name": "Mixed News",
+    "url": "mixed-news.com - Symbiosis PvE"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Marathon is free to play for 7 days",
+  "kicker": "NEWS",
+  "cover_subtext": "Symbiosis live today \u00b7 Open Play Week to Dec 15",
+  "slides": [
+   {
+    "headline": "Free full game, Dec 8 to 15",
+    "body": "Open Play Week gives everyone the full game on PS5, Xbox Series X|S and Steam. Console play still needs a paid online subscription."
+   },
+   {
+    "headline": "Expedition: a PvE-only mode",
+    "body": "Phase 1 is a three-run series, solo or with a crew, with no PvP threat. Flash Boosts shape your build during a run."
+   },
+   {
+    "headline": "More in Symbiosis",
+    "body": "A beta 3v3 Deathmatch, the Limbo social space, the Bishop runner shell, a V17 Flamethrower, a Maverick revolver and a reworked Perimeter."
+   },
+   {
+    "headline": "Our take: the real test starts now",
+    "body": "A free week only works if the PvE mode hooks people. Expedition is the make-or-break piece for Marathon."
+   },
+   {
+    "headline": "Will you jump in this week?",
+    "body": "Crew Up rewards for playing with friends run through Dec 22. Tell us in the comments and save this post."
+   }
+  ]
+ },
+ "images": []
+}

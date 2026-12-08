@@ -1,0 +1,50 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Doom Wiki",
+    "url": "doomwiki.org - Doom (1993)"
+   },
+   {
+    "name": "Neowin",
+    "url": "neowin.net - Doom 30th anniversary"
+   },
+   {
+    "name": "IT Brew",
+    "url": "itbrew.com - Doom 30th anniversary"
+   },
+   {
+    "name": "PCGamesN",
+    "url": "pcgamesn.com - John Romero interview"
+   }
+  ]
+ },
+ "script": {
+  "headline": "33 years ago, Doom crashed a campus network",
+  "kicker": "33 YEARS AGO",
+  "cover_subtext": "Dec 10, 1993 \u00b7 id Software \u00b7 this Thursday",
+  "slides": [
+   {
+    "headline": "Midnight upload, Dec 10, 1993",
+    "body": "id Software uploaded the Doom shareware episode to a University of Wisconsin-Madison FTP server after a 30-hour final push."
+   },
+   {
+    "headline": "The server could not keep up",
+    "body": "Thousands tried to download at once. The uploader was briefly locked out, then the flood overloaded the university network."
+   },
+   {
+    "headline": "Free first episode, pay for the rest",
+    "body": "Shareware let id give away episode one and sell the rest directly. By 1995 it was estimated on more than 10 million PCs."
+   },
+   {
+    "headline": "Our take: shareware was the real hack",
+    "body": "Letting the game spread itself, with no store shelf needed, may be Doom's smartest move. Do you agree?"
+   },
+   {
+    "headline": "What was your first Doom?",
+    "body": "A DOS floppy, a friend's PC or a port years later? Tell us in the comments and save this post."
+   }
+  ]
+ },
+ "images": []
+}

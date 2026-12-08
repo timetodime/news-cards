@@ -1,0 +1,46 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Mojang (minecraft.net)",
+    "url": "minecraft.net - Play the Deep Freeze on December 8"
+   },
+   {
+    "name": "Beebom",
+    "url": "beebom.com - Deep Freeze release date"
+   },
+   {
+    "name": "TalkEsport",
+    "url": "talkesport.com - Deep Freeze update"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Minecraft Deep Freeze is out today",
+  "kicker": "OUT NOW",
+  "cover_subtext": "Java 26.4 \u00b7 Bedrock 26.70 \u00b7 Dec 8",
+  "slides": [
+   {
+    "headline": "Ice Caves arrive underground",
+    "body": "A new Overworld cave biome built around ice, icicles and deep crevasses generates beneath cold regions."
+   },
+   {
+    "headline": "Meet the Frostbite zombie",
+    "body": "A frozen zombie variant that throws ice balls joins the hostile mobs lurking in the new caves."
+   },
+   {
+    "headline": "New blocks and a new disc",
+    "body": "Packed Ice Bricks, Snow Bricks and an expanded Calcite family land, plus the Flurry disc by Hyper Potions in igloo chests."
+   },
+   {
+    "headline": "Our take: a cozy way to end 2026",
+    "body": "It is the fourth and final game drop of 2026, and the new builder blocks make winter bases worth rebuilding."
+   },
+   {
+    "headline": "Where is your first ice base?",
+    "body": "Server owners should back up worlds first. Tell us your plan in the comments and save this post."
+   }
+  ]
+ },
+ "images": []
+}
