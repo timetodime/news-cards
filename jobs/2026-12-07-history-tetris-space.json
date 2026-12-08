@@ -1,0 +1,58 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Guinness World Records",
+    "url": "guinnessworldrecords.com - First videogame in space"
+   },
+   {
+    "name": "Space.com",
+    "url": "space.com - 5 times astronauts took video games into space"
+   },
+   {
+    "name": "Kotaku",
+    "url": "kotaku.com - This Game Boy has been to space, for real"
+   }
+  ]
+ },
+ "script": {
+  "headline": "The first video game played in space was Tetris",
+  "kicker": "FUN FACT",
+  "cover_subtext": "Game Boy · Mir space station · 1993",
+  "slides": [
+   {
+    "headline": "A Game Boy flew to Mir",
+    "body": "In 1993, Russian cosmonaut Aleksandr Serebrov packed a Game Boy and a Tetris cartridge for his mission to the Mir space station."
+   },
+   {
+    "headline": "196 days and 3,000+ orbits",
+    "body": "The handheld spent 196 days on the station and orbited Earth more than 3,000 times."
+   },
+   {
+    "headline": "A fitting pick for a cosmonaut",
+    "body": "Tetris was invented in the Soviet Union, so it was an apt choice. Serebrov played it in rare minutes of leisure."
+   },
+   {
+    "headline": "Guinness made it official",
+    "body": "Guinness World Records lists Game Boy Tetris as the first videogame in space, and Serebrov as the first person to play one there."
+   },
+   {
+    "headline": "The cartridge sold in 2011",
+    "body": "His Game Boy and Tetris cartridge went to auction in 2011, with a note from Serebrov, and sold for $1,220."
+   },
+   {
+    "headline": "Why it still matters",
+    "body": "The first game in orbit was a simple puzzle on a pocket handheld. What one game would you pack for a trip to space?"
+   }
+  ]
+ },
+ "images": [
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3180240/2f3d938a399120b5ae570372ec93c3d54afa88ae/library_600x900.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1003590/library_600x900.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3180240/4d3e35f069d321c7c2c0bbd24fc6bba82c16b273/library_hero.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1003590/library_hero.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3180240/6304381d7cc396bb6d405dba5e8a4ef4867f54e2/hero_capsule.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1003590/808f10cd3ea19988755eea6db05a5e623ccc01bc/hero_capsule.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3180240/2f3d938a399120b5ae570372ec93c3d54afa88ae/library_600x900.jpg"
+ ]
+}
