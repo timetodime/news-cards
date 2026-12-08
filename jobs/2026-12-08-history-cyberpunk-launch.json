@@ -1,10 +1,22 @@
 {
   "story": {
     "sources": [
-      {"name": "CD Projekt Red", "url": "press.cdprojektred.com - Cyberpunk 2077 crowned at The Game Awards 2023"},
-      {"name": "Game Informer", "url": "gameinformer.com - Cyberpunk 2077 has already sold more than 13 million copies"},
-      {"name": "Engadget", "url": "engadget.com - Cyberpunk 2077 has sold 13 million copies"},
-      {"name": "PC Gamer", "url": "pcgamer.com - Cyberpunk 2077 has now sold more than 40 million copies"}
+      {
+        "name": "CD Projekt Red",
+        "url": "press.cdprojektred.com - Game Awards 2023 win"
+      },
+      {
+        "name": "Game Informer",
+        "url": "gameinformer.com - 13 million copies sold"
+      },
+      {
+        "name": "Engadget",
+        "url": "engadget.com - 13 million copies sold"
+      },
+      {
+        "name": "PC Gamer",
+        "url": "pcgamer.com - 40 million copies sold"
+      }
     ]
   },
   "script": {
@@ -44,8 +56,8 @@
     "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/library_600x900.jpg",
     "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/capsule_616x353.jpg",
     "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/hero_capsule.jpg",
-    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/page_bg_generated_v6b.jpg",
-    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138330/library_hero.jpg",
-    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138330/header.jpg"
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138330/header.jpg",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138330/library_600x900.jpg",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138330/hero_capsule.jpg"
   ]
 }
