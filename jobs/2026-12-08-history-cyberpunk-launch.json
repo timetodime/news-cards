@@ -1,0 +1,51 @@
+{
+  "story": {
+    "sources": [
+      {"name": "CD Projekt Red", "url": "press.cdprojektred.com - Cyberpunk 2077 crowned at The Game Awards 2023"},
+      {"name": "Game Informer", "url": "gameinformer.com - Cyberpunk 2077 has already sold more than 13 million copies"},
+      {"name": "Engadget", "url": "engadget.com - Cyberpunk 2077 has sold 13 million copies"},
+      {"name": "PC Gamer", "url": "pcgamer.com - Cyberpunk 2077 has now sold more than 40 million copies"}
+    ]
+  },
+  "script": {
+    "headline": "6 years ago, Cyberpunk 2077 launched",
+    "kicker": "ON THIS DAY",
+    "cover_subtext": "Dec 10, 2020 · CD Projekt Red · this Thursday",
+    "slides": [
+      {
+        "headline": "Third delay, then Night City opened",
+        "body": "After slipping from April to September to November, CD Projekt Red launched Cyberpunk 2077 on Dec 10, 2020 for PS4, Xbox One, Stadia and PC."
+      },
+      {
+        "headline": "8 million pre-orders, 13 million sold",
+        "body": "More than 8 million pre-orders came in before launch. CD Projekt reported over 13 million copies sold by Dec 20, 2020, with refunds factored in."
+      },
+      {
+        "headline": "1 million players on Steam at once",
+        "body": "Launch day peaked above 1,000,000 concurrent players on Steam, roughly double Fallout 4's single-player record of 472,962."
+      },
+      {
+        "headline": "The console launch fell apart",
+        "body": "Sony pulled the game from the PlayStation Store in Dec 2020 over technical issues and relisted it on June 21, 2021."
+      },
+      {
+        "headline": "The comeback arrived in 2023",
+        "body": "Update 2.0 and the Phantom Liberty expansion landed in September 2023. The game won Best Ongoing Game at The Game Awards 2023."
+      },
+      {
+        "headline": "Why it still matters",
+        "body": "In July 2026 CD Projekt announced 40 million copies sold. Did you play on day one, or wait for 2.0?"
+      }
+    ]
+  },
+  "images": [
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/library_hero.jpg",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/header.jpg",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/library_600x900.jpg",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/capsule_616x353.jpg",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/hero_capsule.jpg",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/page_bg_generated_v6b.jpg",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138330/library_hero.jpg",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138330/header.jpg"
+  ]
+}
