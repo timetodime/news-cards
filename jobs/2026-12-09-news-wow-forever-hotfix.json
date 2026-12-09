@@ -1,0 +1,58 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Blizzard (WoW: Forever hotfixes)",
+    "url": "worldofwarcraft.blizzard.com - WoW: Forever Hotfixes, Dec 8, 2026"
+   },
+   {
+    "name": "Wowhead",
+    "url": "wowhead.com - Buffs to Pet Health and Changes to Writs: WoW Forever Hotfixes for December 8"
+   },
+   {
+    "name": "Warcraft Tavern",
+    "url": "warcrafttavern.com - Craftsman's Writs and Pet Adjustments: WoW Forever Hotfixes for December 8"
+   }
+  ]
+ },
+ "script": {
+  "headline": "WoW Forever buffs pets, reworks Writs",
+  "kicker": "PATCH NOTES",
+  "cover_subtext": "Dec 8 hotfixes · pets, healing items, Craftsman's Writs",
+  "slides": [
+   {
+    "headline": "Hunter and Warlock pets get tougher",
+    "body": "Pet base health and health scaling rise 25%, while pet auto attack damage drops 20%. Mend Pet and Health Funnel also heal 25% more."
+   },
+   {
+    "headline": "Hunter pet hit chance fixed",
+    "body": "Pets now take hit chance from the Hunter's Ranged Hit Chance, and Summon Hawk damage was corrected after an earlier cut went too far."
+   },
+   {
+    "headline": "Healing items get a 25% boost",
+    "body": "Healthstones, Manna Biscuits, Ankh of Life, Recombobulators and many trinkets heal or absorb 25% more. Lesser Arcanum of Constitution gets +50% health."
+   },
+   {
+    "headline": "Craftsman's Writs are now one-time",
+    "body": "No longer daily. Rep rewards rise to 175, 225 and 300 by tier, and Expert and Artisan Writs now require levels 20 and 35."
+   },
+   {
+    "headline": "Two new one-time profession quests",
+    "body": "\"You're Hired!\" pays 3,000 rep for 3 Waylaid Crates. \"Special Deliveries\" pays 4,000 rep for 3 Writs, plus a Sealed Writ of your choice."
+   },
+   {
+    "headline": "Undead racial and riding fixes",
+    "body": "Touch of the Grave now deals 4% of max health (was 5%) and heals 25% more. Paladins and Warlocks missing Apprentice Riding get it on mounting."
+   }
+  ]
+ },
+ "images": [
+  "https://bnetcmsus-a.akamaihd.net/cms/blog_header/p9/P9HCAU7X9HSV1789250934116.png",
+  "https://bnetcmsus-a.akamaihd.net/cms/content_entry_media/u5/U52GZGEAYVPB1789248906010.png",
+  "https://bnetcmsus-a.akamaihd.net/cms/content_entry_media/wt/WT7SF76UI28P1789240743326.png",
+  "https://bnetcmsus-a.akamaihd.net/cms/blog_header/2o/2OT6OCC1ADEM1789963421279.png",
+  "https://bnetcmsus-a.akamaihd.net/cms/content_entry_media/0f/0FKJHH78VOUB1789334325738.png",
+  "https://bnetcmsus-a.akamaihd.net/cms/content_entry_media/si/SIBYB4UNSO981789334646343.png",
+  "https://bnetcmsus-a.akamaihd.net/cms/content_entry_media/53/53GQ9FQ9R3401789335076177.png"
+ ]
+}
