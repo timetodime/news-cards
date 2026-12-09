@@ -1,0 +1,63 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Steam (Devcats)",
+    "url": "store.steampowered.com - A Wasteland Full of Cats, Dec 9, 2026"
+   },
+   {
+    "name": "Gematsu",
+    "url": "gematsu.com - Fallout-themed hidden-object game A Wasteland Full of Cats now available"
+   },
+   {
+    "name": "PC Gamer",
+    "url": "pcgamer.com - Fallout's cat-themed hidden object spin-off is out today"
+   },
+   {
+    "name": "Shacknews",
+    "url": "shacknews.com - Bethesda confirms Fallout-inspired Wasteland Full of Cats"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Fallout now has a cat-rescue game",
+  "kicker": "NEWS",
+  "cover_subtext": "A Wasteland Full of Cats · out today on Steam",
+  "slides": [
+   {
+    "headline": "Out now on Steam for $8.99",
+    "body": "Devcats, working with Bethesda Softworks, released the Fallout-themed hidden-object adventure on PC today, Dec 9, at an $8.99 Steam price."
+   },
+   {
+    "headline": "You rescue Fofiño's scattered cats",
+    "body": "After a vault door accident, the cats scatter across the wasteland. Some hide in plain sight; others need a closer look or your Pip-Kitty."
+   },
+   {
+    "headline": "Familiar Fallout places, cozy twist",
+    "body": "Open-world levels revisit locations from across the franchise. Team up with companions, meet a wasteland merchant named Thomas and solve mysteries."
+   },
+   {
+    "headline": "Bethesda's cut goes to pet rescue",
+    "body": "Bethesda is pledging its net revenue share to Dallas Pets Alive, a nonprofit animal rescue it has worked with since 2015."
+   },
+   {
+    "headline": "From rating leak to launch in 20 days",
+    "body": "The game surfaced on Australia's classification database on Nov 19 and Bethesda confirmed it that same day. It launched Dec 9."
+   },
+   {
+    "headline": "Fallout 76 got pets too",
+    "body": "The Dec 1 World Pets update lets cats, dogs and deathclaws travel and fight with you, and a free German Shepherd is in the in-game store."
+   }
+  ]
+ },
+ "images": [
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5401810/c4f4202eafe6c07aec58c440a013115b991ace27/header.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5401810/db0cd4784da59b2938c89c6536ce69385133fc4a/ss_db0cd4784da59b2938c89c6536ce69385133fc4a.1920x1080.jpg",
+  "https://cdn.mos.cms.futurecdn.net/ihCVmjEU6bvoWnNujnhjbc-1920-80.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2026/12/A-Wasteland-Full-of-Cats_2026_12-09-26_012.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2026/12/A-Wasteland-Full-of-Cats_2026_12-09-26_001.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2026/12/A-Wasteland-Full-of-Cats_2026_12-09-26_005.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2026/12/A-Wasteland-Full-of-Cats_2026_12-09-26_009.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2026/12/A-Wasteland-Full-of-Cats_2026_12-09-26_003.jpg"
+ ]
+}
