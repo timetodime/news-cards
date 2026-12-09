@@ -1,0 +1,75 @@
+{
+  "story": {
+    "sources": [
+      {
+        "name": "Wikipedia",
+        "url": "Ninja Gaiden (NES video game)"
+      },
+      {
+        "name": "Game Watch Impress",
+        "url": "game.watch.impress.co.jp - Ninja Ryukenden 35th anniversary"
+      },
+      {
+        "name": "Retronauts",
+        "url": "retronauts.com - 30 Years Ago, Ninja Gaiden Predicted the Future"
+      },
+      {
+        "name": "Nintendo Life",
+        "url": "nintendolife.com - Ninja Gaiden NES team interview"
+      },
+      {
+        "name": "Hardcore Gaming 101",
+        "url": "hardcoregaming101.net - Masato Kato interview"
+      },
+      {
+        "name": "Xbox Wire",
+        "url": "news.xbox.com - Year of the Ninja, Jan 23 2025"
+      },
+      {
+        "name": "Gematsu",
+        "url": "gematsu.com - Ninja Gaiden 4 launches October 21"
+      }
+    ]
+  },
+  "script": {
+    "headline": "38 years ago today, Ninja Gaiden debuted",
+    "kicker": "ON THIS DAY",
+    "cover_subtext": "Dec 9, 1988 · Tecmo · Famicom, Japan",
+    "slides": [
+      {
+        "headline": "Dec 9, 1988: Ninja Ryukenden",
+        "body": "Tecmo released Ninja Ryukenden for Japan's Famicom on Dec 9, 1988. North America got it in 1989 as Ninja Gaiden."
+      },
+      {
+        "headline": "Movies between the stages",
+        "body": "Tecmo branded its story scenes \"Tecmo Theater.\" Director Hideo Yoshizawa wanted an action game with a dense story, told in anime-style art."
+      },
+      {
+        "headline": "Two games, one name",
+        "body": "Tecmo's arcade brawler and the NES game were built separately and share little beyond the name. In Europe, the NES game was Shadow Warriors."
+      },
+      {
+        "headline": "The brutal restart was not the plan",
+        "body": "Yoshizawa wanted players restarted mid-stage, but a programmer sent them back to the start of the stage. The game shipped that way."
+      },
+      {
+        "headline": "2025: the Year of the Ninja",
+        "body": "Ninja Gaiden 2 Black shadow-dropped Jan 23, 2025. Ninja Gaiden 4, from Team Ninja and PlatinumGames, followed Oct 21 on Xbox, PS5 and PC."
+      },
+      {
+        "headline": "Why it still matters",
+        "body": "Retronauts says it previewed the 90s push toward story-driven action. Which Ninja Gaiden is your favorite: NES, Sigma or NG4?"
+      }
+    ]
+  },
+  "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2627260/ss_149a8c8c3efef7c6ae41374b9aa102ac98f3dc8e.1920x1080.jpg?t=1772643576",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2542120/e2a6d5f48751f53fa9c798f98a86e056a8e99f6b/ss_e2a6d5f48751f53fa9c798f98a86e056a8e99f6b.1920x1080.jpg?t=1790235883",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3287520/ss_2e15cf643add93bacdff285a2e321e787b191640.1920x1080.jpg?t=1760595265",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2627260/ss_e8fc97d4766a0e62a5cb218753c45136f615d5ba.1920x1080.jpg?t=1772643576",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2542120/de536f7c3900ed2d0baff40b47dd0a8dc35f2628/ss_de536f7c3900ed2d0baff40b47dd0a8dc35f2628.1920x1080.jpg?t=1790235883",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3287520/ss_74107cf2128d00c27f4961de1233819001bd8b8a.1920x1080.jpg?t=1760595265",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2627260/page_bg_raw.jpg?t=1772643576",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2542120/9a1dda0460c9d265c4eee8c5cecc2e9a2dcaa2cc/page_bg_raw.jpg?t=1790235883"
+  ]
+}
