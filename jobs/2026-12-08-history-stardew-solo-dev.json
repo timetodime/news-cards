@@ -1,0 +1,47 @@
+{
+  "story": {
+    "sources": [
+      {"name": "ConcernedApe", "url": "stardewvalley.net - 10th anniversary post"},
+      {"name": "Game Developer", "url": "gamedeveloper.com - four years of self-imposed crunch"},
+      {"name": "PC Gamer", "url": "pcgamer.com - Stardew Valley interview"},
+      {"name": "CNN", "url": "cnn.com - Stardew Valley 10th anniversary"},
+      {"name": "Wikipedia", "url": "en.wikipedia.org - Stardew Valley"}
+    ]
+  },
+  "script": {
+    "headline": "One person made Stardew Valley",
+    "kicker": "FUN FACT",
+    "cover_subtext": "50 million copies sold · built by ConcernedApe · launched Feb 26, 2016",
+    "slides": [
+      {
+        "headline": "It started with a job he couldn't get",
+        "body": "Eric Barone finished a computer science degree, struggled in programming job interviews, and worked as a theater usher while he started building a game."
+      },
+      {
+        "headline": "Harvest Moon, but on PC",
+        "body": "He grew up on Harvest Moon and found no PC game like it, so he started making his own farming sim in C# to sharpen his programming."
+      },
+      {
+        "headline": "Art, music and code, all him",
+        "body": "Barone made the pixel art, music, sound effects and programming himself, with little game-making or pixel-art experience beforehand."
+      },
+      {
+        "headline": "Years of 10-hour days",
+        "body": "He worked roughly four to five years on it, around 10 hours a day by Game Developer's account, redoing parts of the game as his skills improved."
+      },
+      {
+        "headline": "From Steam launch to 50 million",
+        "body": "It launched on PC on Feb 26, 2016. On its 10th anniversary, ConcernedApe said it had sold 50 million copies. What's your farm called?"
+      }
+    ]
+  },
+  "images": [
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/library_hero.jpg",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/ss_6422d297347258086b389e3d5d9c0e0c698312e4.1920x1080.jpg",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/library_600x900.jpg",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/capsule_616x353.jpg",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/hero_capsule.jpg",
+    "https://shared.akamai.steamstatic.com/community_assets/images/apps/413150/35d1377200084a4034238c05b0c8930451e2fb40.jpg"
+  ]
+}
