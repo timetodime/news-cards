@@ -1,14 +1,127 @@
 [
- {"date":"2026-12-06","kind":"news","slug":"2026-12-06-aot3","game":"Attack on Titan 3","angle":"Dec 10 launch, platforms, pre-order bonuses"},
- {"date":"2026-12-06","kind":"news","slug":"2026-12-06-game-awards","game":"The Game Awards 2026","angle":"Dec 10 show date and times"},
- {"date":"2026-12-07","kind":"news","slug":"2026-12-07-news-fe-godly-aid","game":"Fire Emblem: Fortune's Weave","angle":"Dec 16 Godly Aid Wave 2 DLC (3 playable gods) and free 1.2.0 update (Anna)"},
- {"date":"2026-12-07","kind":"history","slug":"2026-12-07-history-senate-hearing","game":"Mortal Kombat / Night Trap","angle":"Dec 9, 1993 U.S. Senate hearing on video game violence that led to the ESRB (33 years)","slot":"2026-12-07T15:00:00-08:00"},
- {"date":"2026-12-07","kind":"history","slug":"2026-12-07-history-tetris-space","game":"Tetris / Game Boy","angle":"Fun fact: Game Boy Tetris was the first videogame played in space (Serebrov, Mir, 1993; sold at auction 2011)","slot":"2026-12-07T18:00:00-08:00"},
- {"date":"2026-12-08","kind":"news","slug":"2026-12-08-news-rayman-tu1","game":"Rayman Legends Retold","angle":"Title Update 1 (Dec 7): 250+ bug fixes, Switch 2 4-player performance, Game Share, Steam Deck, Cloud Save crash, progression exploits; free roadmap","slot":null,"status":"cards rendered, NOT scheduled in Buffer: upload_asset denied (connector needs reconnect with media-upload permission). Intended slot 2026-12-08T10:00:00-08:00 (IG+TikTok notification, FB automatic)"},
- {"date":"2026-12-08","kind":"news","slug":"2026-12-08-news-minecraft-deep-freeze","game":"Minecraft","angle":"Deep Freeze drop (Dec 8): Ice Caves, Frostbite zombie, ice/snow brick blocks, Flurry disc; Java 26.4 / Bedrock 26.70","slot":null,"status":"Buffer drafts only (IG/FB/TikTok), not scheduled; owner posts manually"},
- {"date":"2026-12-08","kind":"news","slug":"2026-12-08-news-marathon-symbiosis","game":"Marathon","angle":"Free to play Dec 8-15 (Open Play Week) and Symbiosis update: PvE Expedition mode, beta 3v3 Deathmatch, Bishop shell","slot":null,"status":"Buffer drafts only (IG/FB/TikTok), not scheduled; owner posts manually"},
- {"date":"2026-12-08","kind":"history","slug":"2026-12-08-history-doom-shareware","game":"Doom","angle":"Dec 10, 1993 shareware upload to UW-Madison FTP server overloaded the campus network (33 years)","slot":null,"status":"Buffer drafts only (IG/FB/TikTok), not scheduled; owner posts manually"},
- {"date":"2026-12-08","kind":"news","slug":"2026-12-08-news-gta6-tu-1003","game":"Grand Theft Auto VI","angle":"Title Update 1.003.001 (Dec 8, PS5 + Xbox Series): Fully Catered, Power Play, Cartel Heist fixes; autosave, heat haze, LOD pop-in, Joey's Mod Shop, wanted levels","slot":"2026-12-08T13:00:00-08:00","buffer":{"instagram":"6b185d8dc7e961814e759ce2","facebook":"6b185d8e1199022a16b55721","tiktok":"6b185d8f04442fd7780cdf93"}},
- {"date":"2026-12-08","kind":"history","slug":"2026-12-08-history-cyberpunk-launch","game":"Cyberpunk 2077","angle":"Dec 10, 2020 launch (6 years): 3rd delay, 8M pre-orders / 13M sold by Dec 20, 1M+ Steam peak, PS Store removal (Dec 2020) and return (Jun 21, 2021), Update 2.0 + Phantom Liberty (Sep 2023), Best Ongoing Game TGA 2023, 40M sold (Jul 2026)","slot":"2026-12-08T15:00:00-08:00","buffer":{"instagram":"6b1876dc0ab8b19f2613febd","facebook":"6b1876de368c47974a0e2a32","tiktok":"6b1876e0d03b47c28313c23f"}},
- {"date":"2026-12-08","kind":"history","slug":"2026-12-08-history-stardew-solo-dev","game":"Stardew Valley","angle":"Fun fact: Eric Barone (ConcernedApe) made the art, music, sound and code himself over roughly 4-5 years of ~10-hour days after struggling to land a programming job; PC launch Feb 26, 2016; 50M copies sold per Feb 26, 2026 anniversary post","slot":"2026-12-08T18:00:00-08:00","buffer":{"instagram":"6b189f58b87eb98b6da9f074","facebook":"6b189f58b87eb98b6da9f0a4","tiktok":"6b189f5a545de439139a10a3"}}
+ {
+  "date": "2026-12-06",
+  "kind": "news",
+  "slug": "2026-12-06-aot3",
+  "game": "Attack on Titan 3",
+  "angle": "Dec 10 launch, platforms, pre-order bonuses"
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "news",
+  "slug": "2026-12-06-game-awards",
+  "game": "The Game Awards 2026",
+  "angle": "Dec 10 show date and times"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "news",
+  "slug": "2026-12-07-news-fe-godly-aid",
+  "game": "Fire Emblem: Fortune's Weave",
+  "angle": "Dec 16 Godly Aid Wave 2 DLC (3 playable gods) and free 1.2.0 update (Anna)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "history",
+  "slug": "2026-12-07-history-senate-hearing",
+  "game": "Mortal Kombat / Night Trap",
+  "angle": "Dec 9, 1993 U.S. Senate hearing on video game violence that led to the ESRB (33 years)",
+  "slot": "2026-12-07T15:00:00-08:00"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "history",
+  "slug": "2026-12-07-history-tetris-space",
+  "game": "Tetris / Game Boy",
+  "angle": "Fun fact: Game Boy Tetris was the first videogame played in space (Serebrov, Mir, 1993; sold at auction 2011)",
+  "slot": "2026-12-07T18:00:00-08:00"
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "news",
+  "slug": "2026-12-08-news-rayman-tu1",
+  "game": "Rayman Legends Retold",
+  "angle": "Title Update 1 (Dec 7): 250+ bug fixes, Switch 2 4-player performance, Game Share, Steam Deck, Cloud Save crash, progression exploits; free roadmap",
+  "slot": null,
+  "status": "cards rendered, NOT scheduled in Buffer: upload_asset denied (connector needs reconnect with media-upload permission). Intended slot 2026-12-08T10:00:00-08:00 (IG+TikTok notification, FB automatic)"
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "news",
+  "slug": "2026-12-08-news-minecraft-deep-freeze",
+  "game": "Minecraft",
+  "angle": "Deep Freeze drop (Dec 8): Ice Caves, Frostbite zombie, ice/snow brick blocks, Flurry disc; Java 26.4 / Bedrock 26.70",
+  "slot": null,
+  "status": "Buffer drafts only (IG/FB/TikTok), not scheduled; owner posts manually"
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "news",
+  "slug": "2026-12-08-news-marathon-symbiosis",
+  "game": "Marathon",
+  "angle": "Free to play Dec 8-15 (Open Play Week) and Symbiosis update: PvE Expedition mode, beta 3v3 Deathmatch, Bishop shell",
+  "slot": null,
+  "status": "Buffer drafts only (IG/FB/TikTok), not scheduled; owner posts manually"
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "history",
+  "slug": "2026-12-08-history-doom-shareware",
+  "game": "Doom",
+  "angle": "Dec 10, 1993 shareware upload to UW-Madison FTP server overloaded the campus network (33 years)",
+  "slot": null,
+  "status": "Buffer drafts only (IG/FB/TikTok), not scheduled; owner posts manually"
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "news",
+  "slug": "2026-12-08-news-gta6-tu-1003",
+  "game": "Grand Theft Auto VI",
+  "angle": "Title Update 1.003.001 (Dec 8, PS5 + Xbox Series): Fully Catered, Power Play, Cartel Heist fixes; autosave, heat haze, LOD pop-in, Joey's Mod Shop, wanted levels",
+  "slot": "2026-12-08T13:00:00-08:00",
+  "buffer": {
+   "instagram": "6b185d8dc7e961814e759ce2",
+   "facebook": "6b185d8e1199022a16b55721",
+   "tiktok": "6b185d8f04442fd7780cdf93"
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "history",
+  "slug": "2026-12-08-history-cyberpunk-launch",
+  "game": "Cyberpunk 2077",
+  "angle": "Dec 10, 2020 launch (6 years): 3rd delay, 8M pre-orders / 13M sold by Dec 20, 1M+ Steam peak, PS Store removal (Dec 2020) and return (Jun 21, 2021), Update 2.0 + Phantom Liberty (Sep 2023), Best Ongoing Game TGA 2023, 40M sold (Jul 2026)",
+  "slot": "2026-12-08T15:00:00-08:00",
+  "buffer": {
+   "instagram": "6b1876dc0ab8b19f2613febd",
+   "facebook": "6b1876de368c47974a0e2a32",
+   "tiktok": "6b1876e0d03b47c28313c23f"
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "history",
+  "slug": "2026-12-08-history-stardew-solo-dev",
+  "game": "Stardew Valley",
+  "angle": "Fun fact: Eric Barone (ConcernedApe) made the art, music, sound and code himself over roughly 4-5 years of ~10-hour days after struggling to land a programming job; PC launch Feb 26, 2016; 50M copies sold per Feb 26, 2026 anniversary post",
+  "slot": "2026-12-08T18:00:00-08:00",
+  "buffer": {
+   "instagram": "6b189f58b87eb98b6da9f074",
+   "facebook": "6b189f58b87eb98b6da9f0a4",
+   "tiktok": "6b189f5a545de439139a10a3"
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "kind": "news",
+  "slug": "2026-12-09-news-wow-forever-hotfix",
+  "game": "World of Warcraft: Forever",
+  "angle": "Dec 8 hotfixes: Hunter/Warlock pets +25% base health and scaling, pet auto attack -20%, healing items +25%, Craftsman's Writs now one-time with new rep/gold/level reqs and two new quests, Touch of the Grave 4%",
+  "slot": "2026-12-09T10:00:00-08:00",
+  "buffer": {
+   "instagram": "6b1983577ffccfe61dd9ff6d",
+   "facebook": "6b1983582af99b9ca128f6a4",
+   "tiktok": "6b1983592d41d92051d19ff4"
+  }
+ }
 ]
