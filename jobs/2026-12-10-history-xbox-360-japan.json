@@ -1,0 +1,82 @@
+{
+  "story": {
+    "sources": [
+      {
+        "name": "Microsoft News Center",
+        "url": "news.microsoft.com - Xbox 360 on shelves Nov 22, Dec 2, Dec 10"
+      },
+      {
+        "name": "Game Developer",
+        "url": "gamedeveloper.com - Xbox 360 launches in Japan to mixed reception"
+      },
+      {
+        "name": "GameSpot",
+        "url": "gamespot.com - Microsoft admits slow start for Xbox 360 in Japan"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "Xbox 360 launch; Xbox 360"
+      },
+      {
+        "name": "The Register",
+        "url": "theregister.com - Xbox 360 not big in Japan"
+      },
+      {
+        "name": "Siliconera",
+        "url": "siliconera.com - Blue Dragon causes Xbox 360 sales to surge in Japan"
+      },
+      {
+        "name": "Engadget",
+        "url": "engadget.com - December, 360's best sales in Japan"
+      },
+      {
+        "name": "Game Developer",
+        "url": "gamedeveloper.com - Xbox 360 hits 1.5M sold in Japan"
+      },
+      {
+        "name": "GameSpot",
+        "url": "gamespot.com - E3 2014: Xbox 360 sales rise to 84 million"
+      }
+    ]
+  },
+  "script": {
+    "headline": "21 years ago today, Xbox 360 hit Japan",
+    "kicker": "ON THIS DAY",
+    "cover_subtext": "Dec 10, 2005 · Microsoft · Xbox 360, Japan",
+    "slides": [
+      {
+        "headline": "Three launches in 18 days",
+        "body": "Xbox 360 hit North America on Nov 22, 2005, Europe on Dec 2 and Japan on Saturday, Dec 10. Microsoft planned three regions in 18 days."
+      },
+      {
+        "headline": "Six games on day one",
+        "body": "Japan launched with Ridge Racer 6, Perfect Dark Zero, Need for Speed: Most Wanted, FIFA 06, Every Party and Tetris: The Grandmaster Ace."
+      },
+      {
+        "headline": "Dead or Alive 4 slipped",
+        "body": "Dead or Alive 4, a key Japanese launch game, slid to late December. Reports blamed that gap for the soft start."
+      },
+      {
+        "headline": "62,135 sold in two days",
+        "body": "Famitsu tracked 62,135 Xbox 360s in its first two days. The original Xbox sold about 123,000 in its first three days in Japan in 2002."
+      },
+      {
+        "headline": "Blue Dragon sparked a rebound",
+        "body": "Mistwalker's Blue Dragon arrived in Dec 2006. Weekly Xbox 360 sales jumped from 4,053 to 35,343, and December hit 99,798 units."
+      },
+      {
+        "headline": "Why it still matters",
+        "body": "Japan stayed tough: the 360 passed 1.5M there in June 2011. Worldwide it hit 84M, Microsoft said at E3 2014. What was your first 360 game?"
+      }
+    ]
+  },
+  "images": [
+    "https://www.giantbomb.com/a/uploads/original/0/8750/308505-pdz02_1280x1024.jpg",
+    "https://www.giantbomb.com/a/uploads/original/0/1992/1075884-xbox_04.jpg",
+    "https://www.giantbomb.com/a/uploads/scale_super/8/87790/1839034-box_rracer6.png",
+    "https://www.giantbomb.com/a/uploads/original/0/4340/321621-doa4_coverart_1280.jpg",
+    "https://www.giantbomb.com/a/uploads/original/0/8750/308507-pdz04_1280x1024.jpg",
+    "https://www.giantbomb.com/a/uploads/original/0/4086/214137-blue_dragon_1.jpg",
+    "https://www.giantbomb.com/a/uploads/original/0/4086/214158-blue_dragon_12.jpg"
+  ]
+}
