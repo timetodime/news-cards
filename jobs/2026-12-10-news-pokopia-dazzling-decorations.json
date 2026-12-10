@@ -1,0 +1,59 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Nintendo (official)",
+    "url": "nintendo.com/sg - Pokémon Pokopia Expansion Pass: Part 2, Dazzling Decorations"
+   },
+   {
+    "name": "Gematsu",
+    "url": "gematsu.com - Pokemon Pokopia DLC Expansion Pass Part 2 details new features, version 3.0.0 update"
+   },
+   {
+    "name": "GodisaGeek",
+    "url": "godisageek.com - Pokémon Pokopia Free Update Adds Drone Camera Ahead of Galcremie DLC"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Pokopia's photo limit jumps from 80 to 200",
+  "kicker": "DLC + UPDATE",
+  "cover_subtext": "Dec 9 · Switch 2 · free 3.0.0 update + Dazzling Decorations DLC",
+  "slides": [
+   {
+    "headline": "Free 3.0.0 update is live Dec 9",
+    "body": "Pokémon Pokopia's free 3.0.0 patch lands on Nintendo Switch 2 alongside paid DLC Part 2. It has to be installed before the new content opens."
+   },
+   {
+    "headline": "Photo album grows from 80 to 200",
+    "body": "Snaps can be decorated after the shot with frames and new stickers, and a shop-bought drone camera adds aerial angles."
+   },
+   {
+    "headline": "Item Search and more Cloud Islands",
+    "body": "Pick an item in the Pokédex Collection menu and hit Search to be guided to it. Each user can now build up to three Cloud Islands."
+   },
+   {
+    "headline": "Dazzling Decorations: outfits for Pokémon",
+    "body": "DLC Part 2 lets Pokémon wear accessories on the head, back and tail. Ones they like raise their comfort level."
+   },
+   {
+    "headline": "Galcremie is your fashion coach",
+    "body": "The new Alcremie calls out trends like \"cute\" or \"cool\". Style a stage with matching furniture and wallpaper, then a Pokémon pal models it."
+   },
+   {
+    "headline": "Who can play it, and what's next",
+    "body": "Needs the Expansion Pass and early Withered Wasteland requests cleared. Part 1 came Aug 5; Part 3 adds another town in 2027."
+   }
+  ]
+ },
+ "images": [
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Pokopia-DLC_12-02-26.jpg",
+  "https://images.ctfassets.net/pkeegl0voupm/5UCNYVdbEIwTLVMSZnwC5S/c1830ae63ee783efda0fe40d8ece0616/ppepp2_bnr.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Pokemon-Pokopia_2026_12-02-26_001.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Pokemon-Pokopia_2026_12-02-26_004.jpg",
+  "https://www.nintendo.com/sg/news/assets/article/5IC7AvFhcs5FEuGURPOG1Z/ppepp2_02.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Pokemon-Pokopia_2026_12-02-26_007.jpg",
+  "https://www.nintendo.com/sg/news/assets/article/5IC7AvFhcs5FEuGURPOG1Z/ppepp2_04.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Pokemon-Pokopia_2026_12-02-26_010.jpg"
+ ]
+}
