@@ -1,0 +1,75 @@
+{
+  "story": {
+    "sources": [
+      {
+        "name": "Wikipedia",
+        "url": "Narbacular Drop; Portal (video game)"
+      },
+      {
+        "name": "DigiPen",
+        "url": "digipen.edu - Narbacular Drop student game page"
+      },
+      {
+        "name": "Game Developer",
+        "url": "gamedeveloper.com - Thinking With Portals"
+      },
+      {
+        "name": "PC Gamer",
+        "url": "pcgamer.com - Valve reflects on The Orange Box"
+      },
+      {
+        "name": "Engadget",
+        "url": "engadget.com - Students snatched up to develop Portal"
+      },
+      {
+        "name": "Game Developer",
+        "url": "gamedeveloper.com - Portal takes GOTY at 2008 Choice Awards"
+      },
+      {
+        "name": "Steam",
+        "url": "store.steampowered.com/app/400 - Portal"
+      }
+    ]
+  },
+  "script": {
+    "headline": "Portal began as a student project",
+    "kicker": "FUN FACT",
+    "cover_subtext": "Narbacular Drop (2005) to Valve's Portal (Oct 10, 2007)",
+    "slides": [
+      {
+        "headline": "A DigiPen senior project",
+        "body": "Narbacular Drop was a 2005 student game from DigiPen. You placed linked portals to escape a dungeon as Princess No-Knees."
+      },
+      {
+        "headline": "Valve spotted it at a career fair",
+        "body": "Valve's Robin Walker saw it and invited the team to present. Gabe Newell sat in unannounced, then offered the whole team jobs."
+      },
+      {
+        "headline": "Portal launched with no story",
+        "body": "For about its first year, Portal was puzzles only. Playtesters kept asking where the test chambers were leading."
+      },
+      {
+        "headline": "So Valve gave it a villain",
+        "body": "Writers Erik Wolpaw and Chet Faliszek built the story. Wolpaw's sinister computer-voice announcements grew into GLaDOS."
+      },
+      {
+        "headline": "Oct 10, 2007: The Orange Box",
+        "body": "Portal shipped with Half-Life 2 and Team Fortress 2. By April 2011, Valve said 4M+ copies sold at retail and on Xbox Live Arcade, excluding Steam."
+      },
+      {
+        "headline": "Why it still matters",
+        "body": "Portal won Game of the Year at the 2008 Game Developers Choice Awards. A student demo became a classic. What's your favorite Portal moment?"
+      }
+    ]
+  },
+  "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002582.1920x1080.jpg?t=1745368554",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002585.1920x1080.jpg?t=1745368554",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002587.1920x1080.jpg?t=1745368554",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/ss_25aa95176ac6319fad955b31554451f3ea61f1e8.1920x1080.jpg?t=1745368554",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002584.1920x1080.jpg?t=1745368554",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/ss_15c08be59046abbd785ab8e7e8857ba8633f292b.1920x1080.jpg?t=1745368554",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/ss_f3f6787d74739d3b2ec8a484b5c994b3d31ef325.1920x1080.jpg?t=1790187113",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/ss_6a4f5afdaa98402de9cf0b59fed27bab3256a6f4.1920x1080.jpg?t=1790187113"
+  ]
+}
