@@ -1,0 +1,35 @@
+{
+  "slug": "2026-12-11-selftest-big-buck-bunny",
+  "job": "videos/2026-12-11-selftest-big-buck-bunny.json",
+  "generated_at": "2026-12-11T22:57:27Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "ok": 0,
+  "failed": 2,
+  "clips": [
+    {
+      "index": 1,
+      "status": "failed",
+      "source_url": "https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4",
+      "rights": "creative-commons",
+      "start": 40.0,
+      "end": 52.0,
+      "mode": "fit",
+      "error": "download failed: ERROR: [generic] BigBuckBunny_320x180: Unable to download webpage: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)"
+    },
+    {
+      "index": 2,
+      "status": "failed",
+      "source_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+      "rights": "creative-commons",
+      "start": 60.0,
+      "end": 72.0,
+      "mode": "fit",
+      "error": "download failed: ERROR: [youtube] aqz-KE-bpKQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies (YouTube blocked this machine; add a YT_COOKIES secret or use a source that is not blocked)"
+    }
+  ]
+}
