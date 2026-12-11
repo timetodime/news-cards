@@ -1,0 +1,64 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "2K (official)",
+    "url": "2k.com/games/bioshock - BioShock: Legacy Edition"
+   },
+   {
+    "name": "Gematsu",
+    "url": "gematsu.com - BioShock: The Collection 'Legacy Edition' updates now available"
+   },
+   {
+    "name": "GameSpot",
+    "url": "gamespot.com - BioShock Legacy Updates Expand The Trilogy With New Collectibles And More"
+   },
+   {
+    "name": "FullCleared",
+    "url": "fullcleared.com - BioShock: The Collection Gets Free Legacy Updates"
+   }
+  ]
+ },
+ "script": {
+  "headline": "BioShock's trilogy just got a free Legacy upgrade",
+  "kicker": "FREE UPDATE",
+  "cover_subtext": "Dec 10 · BioShock 1, 2 and Infinite · PC + consoles",
+  "slides": [
+   {
+    "headline": "Free for anyone who owns a BioShock",
+    "body": "2K's Legacy Edition updates went live Dec 10. The set is now BioShock: Legacy Collection, and each game gets a \"Legacy Edition\" name."
+   },
+   {
+    "headline": "New lore: newspapers and journals",
+    "body": "Every game picks up new Newspaper and Journal collectibles that expand the story. The original BioShock adds three new Achievements/Trophies."
+   },
+   {
+    "headline": "60 fps at up to 4K, DLC included",
+    "body": "All three support 60 fps at up to 4K, plus tech and quality-of-life tweaks. Post-launch DLC is bundled in, from Burial at Sea to Minerva's Den."
+   },
+   {
+    "headline": "PC: borderless, ultrawide, 4K fix",
+    "body": "BioShock and BioShock 2 default to borderless 1920x1080 with ultrawide cutscenes, and the 4K top-left bug is fixed. BioShock adds Deck external-controller support."
+   },
+   {
+    "headline": "Survivor exploit and puzzle bug fixed",
+    "body": "You can no longer swap to Survivor right before the final boss to grab its Achievements. Arcadia's fire puzzle also stops solving itself on arrival."
+   },
+   {
+    "headline": "Link a 2K Account for free skins",
+    "body": "Linking in-game unlocks the Striking Gold weapon skin. Opting in to BioShock newsletters adds Timeless Munitions skins. One each per account."
+   }
+  ]
+ },
+ "images": [
+  "https://assets.2k.com/1a6ngf98576c/1yVMHbnE3C8HGoQtW58BEM/771ecac77beb9ae2c92a03990a65128c/Wislow_Bio-1_KeyArt_Web_Desktop_1920x1080.jpg",
+  "https://assets.2k.com/1a6ngf98576c/20T5ewgVibCYMBq1cmE1wN/689d6769dbec7b1682eb04cec31c91b7/Wislow_Bio-Infinity_KeyArt_Web_Desktop_1920x1080.jpg",
+  "https://assets.2k.com/1a6ngf98576c/5Q5ERWc6in6L15QG49hdn6/d7b45bc869f84f7d621172338ae4ea45/Wislow_Bio-2_KeyArt_Web_Desktop_1920x1080.jpg",
+  "https://assets.2k.com/1a6ngf98576c/4C2W96ZnJKjGEfRSTk7RZB/8031ebf64d1d0f97530be9506abcf466/Bio1-screen1.jpg",
+  "https://assets.2k.com/1a6ngf98576c/7ww0q6uvGctrNoPFlhayDS/6fa1d53d3f5c44c2269fc1df908a2f94/BioInfinite_screen1.jpg",
+  "https://assets.2k.com/1a6ngf98576c/I3aUsfKCxaXemCZgqpUKv/6ff09f9e3cdb19a47d23c8d4eebcf90e/Bio2-screen1.jpg",
+  "https://assets.2k.com/1a6ngf98576c/3wjRLr21ACGhd0mBmsjddT/93e10f84234a2ff7eede0182278eea2d/Bio1-screen2.jpg",
+  "https://assets.2k.com/1a6ngf98576c/2wHX5diPIDFFoTAdQt5iSU/79579bc2a7c9e7e4ec4801bdd893f404/Bio2-screen2.jpg",
+  "https://assets.2k.com/1a6ngf98576c/7IJwy9i1B4uPKVSWV3ewOA/81bae8828882eea68612453d333326f7/BioInfinite_screen2.jpg"
+ ]
+}
