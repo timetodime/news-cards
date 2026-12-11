@@ -1,0 +1,62 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Valve (Steam News)",
+    "url": "store.steampowered.com - Deadlock: Holiday Greetings from NYC"
+   },
+   {
+    "name": "PC Gamer",
+    "url": "pcgamer.com - Valve is giving coal to toxic players for Deadlock's Christmas update"
+   },
+   {
+    "name": "Power Up Gaming",
+    "url": "powerupgaming.co.uk - Deadlock's Winter 2026 Update Is Here"
+   },
+   {
+    "name": "Gamers Universe",
+    "url": "gamersuniverse.eu - Deadlock's Christmas update brings gifts and coal"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Valve is giving toxic Deadlock players coal",
+  "kicker": "HOLIDAY EVENT",
+  "cover_subtext": "Dec 10 · Deadlock Christmas update",
+  "slides": [
+   {
+    "headline": "The Naughty List is real",
+    "body": "Valve says Santa's gifts only go to the Nice List. In-game text reportedly puts over 99.5% of accounts on it. The rest get coal."
+   },
+   {
+    "headline": "Win matches to earn gifts",
+    "body": "Wins fill a gift track: Small present at 5 points, Medium at 15, Large at 35. Each gift is a unique Hideout decoration."
+   },
+   {
+    "headline": "Street Brawl wins count half",
+    "body": "Standard and Competitive wins earn 1 point each. Street Brawl wins are worth 0.5, so it takes two wins to earn a point."
+   },
+   {
+    "headline": "Presents stay wrapped until Dec 25",
+    "body": "Gifts unlock together on Christmas Day. You can keep earning progress until the event ends on Jan 12, 2027."
+   },
+   {
+    "headline": "The city got a holiday makeover",
+    "body": "Valve's Dec 10 post adds a tree in the Financial District and ice skating at Fairfax Plaza. The Hideout gets snow, a steam train and presents."
+   },
+   {
+    "headline": "Nice List or coal?",
+    "body": "Be honest: did you make the Nice List this year? Tell us below and send this to the squad that carries your matches."
+   }
+  ]
+ },
+ "images": [
+  "https://clan.fastly.steamstatic.com/images/45164767/71428e840b8f3dbbf9adcae8ee6b9a41226eb3b9.png",
+  "https://cdn.mos.cms.futurecdn.net/K2TSUWpLFLpJy4rwarhbFQ.png",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1422450/52159118573367c304c43fc9ed85588c0c518a19/ss_52159118573367c304c43fc9ed85588c0c518a19.1920x1080.jpg",
+  "https://cdn.mos.cms.futurecdn.net/cRVmnMcJXBwsvgBPCRRHdK.png",
+  "https://cdn.mos.cms.futurecdn.net/atBbzmf9TK5mCjKaQ3Yd8K.jpg",
+  "https://cdn.mos.cms.futurecdn.net/grcAnv8FPKZSeTvbWD6K5K.jpg",
+  "https://cdn.fastly.steamstatic.com/steam/apps/1422450/library_hero.jpg"
+ ]
+}
