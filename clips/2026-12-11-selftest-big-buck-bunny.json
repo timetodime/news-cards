@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-11-selftest-big-buck-bunny",
   "job": "videos/2026-12-11-selftest-big-buck-bunny.json",
-  "generated_at": "2026-12-11T22:57:27Z",
+  "generated_at": "2026-12-11T23:04:01Z",
   "spec": {
     "width": 1080,
     "height": 1920,
@@ -9,27 +9,37 @@
     "codec": "h264+aac"
   },
   "ok": 0,
-  "failed": 2,
+  "failed": 3,
   "clips": [
     {
       "index": 1,
       "status": "failed",
-      "source_url": "https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4",
+      "source_url": "https://download.blender.org/demo/movies/BBB/bbb_sunflower_1080p_30fps_normal.mp4",
       "rights": "creative-commons",
       "start": 40.0,
       "end": 52.0,
       "mode": "fit",
-      "error": "download failed: ERROR: [generic] BigBuckBunny_320x180: Unable to download webpage: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)"
+      "error": "download failed: ERROR: [generic] bbb_sunflower_1080p_30fps_normal: Unable to download webpage: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)"
     },
     {
       "index": 2,
       "status": "failed",
-      "source_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+      "source_url": "https://download.blender.org/peach/bigbuckbunny_movies/big_buck_bunny_480p_h264.mov",
       "rights": "creative-commons",
-      "start": 60.0,
-      "end": 72.0,
+      "start": 100.0,
+      "end": 110.0,
       "mode": "fit",
-      "error": "download failed: ERROR: [youtube] aqz-KE-bpKQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies (YouTube blocked this machine; add a YT_COOKIES secret or use a source that is not blocked)"
+      "error": "download failed: ERROR: [generic] big_buck_bunny_480p_h264: Unable to download webpage: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)"
+    },
+    {
+      "index": 3,
+      "status": "failed",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c0/Big_Buck_Bunny_4K.webm/Big_Buck_Bunny_4K.webm.480p.vp9.webm",
+      "rights": "creative-commons",
+      "start": 120.0,
+      "end": 130.0,
+      "mode": "fit",
+      "error": "download failed: ERROR: [generic] Big_Buck_Bunny_4K.webm.480p.vp9: Unable to download webpage: HTTP Error 429: Too many requests (f061ab2) (caused by <HTTPError 429: Too many requests (f061ab2)>)"
     }
   ]
 }
