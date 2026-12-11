@@ -2,17 +2,25 @@
   "mode": "fit",
   "clips": [
     {
-      "url": "https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4",
+      "url": "https://download.blender.org/demo/movies/BBB/bbb_sunflower_1080p_30fps_normal.mp4",
       "start": 40,
       "duration": 12,
       "rights": "creative-commons",
       "credit": "Big Buck Bunny by the Blender Foundation (CC BY 3.0)"
     },
     {
-      "url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
-      "start": "1:00",
-      "duration": 12,
-      "rights": "creative-commons"
+      "url": "https://download.blender.org/peach/bigbuckbunny_movies/big_buck_bunny_480p_h264.mov",
+      "start": 100,
+      "duration": 10,
+      "rights": "creative-commons",
+      "credit": "Big Buck Bunny by the Blender Foundation (CC BY 3.0)"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c0/Big_Buck_Bunny_4K.webm/Big_Buck_Bunny_4K.webm.480p.vp9.webm",
+      "start": "2:00",
+      "duration": 10,
+      "rights": "creative-commons",
+      "credit": "Big Buck Bunny by the Blender Foundation (CC BY 3.0)"
     }
   ]
 }
