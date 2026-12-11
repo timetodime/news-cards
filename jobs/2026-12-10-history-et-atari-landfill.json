@@ -1,0 +1,82 @@
+{
+  "story": {
+    "sources": [
+      {
+        "name": "Guinness World Records",
+        "url": "guinnessworldrecords.com - Shortest development period for a videogame film conversion"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "E.T. the Extra-Terrestrial (video game); Atari video game burial; Atari: Game Over"
+      },
+      {
+        "name": "Engadget",
+        "url": "engadget.com - The true story of the worst video game in history"
+      },
+      {
+        "name": "Xbox Wire",
+        "url": "news.xbox.com - Long-Buried E.T. Cartridges Unearthed at New Mexico Landfill"
+      },
+      {
+        "name": "Game Informer",
+        "url": "gameinformer.com - E.T. Atari cartridge landfill excavation uncovers fabled cache"
+      },
+      {
+        "name": "CBS News",
+        "url": "cbsnews.com - Diggers find Atari's E.T. games in landfill"
+      },
+      {
+        "name": "PBS NewsHour",
+        "url": "pbs.org - E.T., discarded Atari games generate almost $40,000 for New Mexico town"
+      },
+      {
+        "name": "NBC News",
+        "url": "nbcnews.com - Atari games dug up in desert sold for $108K"
+      },
+      {
+        "name": "The Henry Ford",
+        "url": "thehenryford.org - E.T. cartridge recovered from Alamogordo landfill"
+      }
+    ]
+  },
+  "script": {
+    "headline": "The E.T. game Atari buried in the desert",
+    "kicker": "FUN FACT",
+    "cover_subtext": "Atari 2600 · E.T. the Extra-Terrestrial · 1982 to 2014",
+    "slides": [
+      {
+        "headline": "Made in just 35 days",
+        "body": "Atari called Howard Scott Warshaw on July 27, 1982: have E.T. done by Sept 1 for Christmas. That is 35 days, a Guinness record for a movie game."
+      },
+      {
+        "headline": "Sept 1983: 14 truckloads dumped",
+        "body": "The New York Times reported on Sept 28, 1983 that Atari trucked 14 loads of games and gear to a landfill in Alamogordo, New Mexico, then covered it in concrete."
+      },
+      {
+        "headline": "Thirty years of legend",
+        "body": "For about three decades it stayed an urban legend. Stories claimed millions of unsold E.T. cartridges lay under the desert, and many doubted it was real."
+      },
+      {
+        "headline": "April 26, 2014: they dug",
+        "body": "A film crew shooting the documentary Atari: Game Over dug up the Alamogordo landfill. Out came E.T. cartridges and roughly 1,300 games in all."
+      },
+      {
+        "headline": "Smaller than the legend",
+        "body": "Ex-Atari manager James Heller put the burial at 728,000 cartridges of many titles, not millions. E.T. was just one of dozens of games dug up."
+      },
+      {
+        "headline": "Why it still matters",
+        "body": "The legend was true, just smaller. 881 recovered cartridges sold on eBay for $107,930 in 2015 and some went to museums. Which bad game do you secretly love?"
+      }
+    ]
+  },
+  "images": [
+    "https://www.giantbomb.com/a/uploads/scale_super/9/93770/2367692-a2600_ettheextraterrestrial.jpg",
+    "https://www.atarimania.com/pubs/low_res/atari-2600-flyer-e-t-extra-terrestrial.jpg?v=1773671729",
+    "https://www.giantbomb.com/a/uploads/ignore_jpg_scale_super/0/1072/572658-et_grid.jpg",
+    "https://www.atarimania.com/pubs/low_res/pub_ET.jpg?v=1773671650",
+    "https://www.atarimania.com/goodies/low_res/et_poster.jpg?v=1773671411",
+    "https://www.atarimania.com/2600/boxes/hi_res/et_silver_pal_cart.jpg?v=1771845454",
+    "https://www.atarimania.com/pubs/low_res/et_needs_your_help.jpg?v=1773671662"
+  ]
+}
