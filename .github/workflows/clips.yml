@@ -1,0 +1,96 @@
+name: Render clips
+# Push a job file to videos/<slug>.json -> yt-dlp downloads + trims each clip, ffmpeg renders 9:16 MP4s,
+# MP4s are attached to the "clips" release, and clips/<slug>.json (the manifest) is committed to main.
+# Kept separate from render.yml so card rendering is never touched.
+on:
+  push:
+    paths: ["videos/*.json"]
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "Job file to render, e.g. videos/2026-12-12-example.json"
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: clips
+  cancel-in-progress: false
+jobs:
+  clips:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install ffmpeg and yt-dlp (latest from the yt-dlp GitHub repo)
+        run: |
+          which ffmpeg ffprobe >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install -q -U "yt-dlp[default] @ https://github.com/yt-dlp/yt-dlp/archive/refs/heads/master.zip" \
+            || pip install -q -U --pre "yt-dlp[default]"
+          python -m yt_dlp --version
+      - name: Pick job files
+        id: pick
+        env:
+          INPUT_JOB: ${{ inputs.job }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+        run: |
+          if [ -n "$INPUT_JOB" ]; then
+            files="$INPUT_JOB"
+          else
+            if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "$BEFORE" 2>/dev/null; then BEFORE="HEAD~1"; fi
+            files=$(git diff --name-only --diff-filter=AM "$BEFORE" "$AFTER" -- 'videos/*.json' | tr '\n' ' ')
+          fi
+          ok=""
+          for f in $files; do
+            if [[ "$f" =~ ^videos/[A-Za-z0-9._-]+\.json$ ]] && [ -f "$f" ]; then ok="$ok $f"; else echo "skipping $f"; fi
+          done
+          echo "files=$ok" >> "$GITHUB_OUTPUT"
+          echo "jobs:$ok"
+      - name: Render clips
+        id: render
+        if: steps.pick.outputs.files != ''
+        continue-on-error: true
+        env:
+          FILES: ${{ steps.pick.outputs.files }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          YT_COOKIES: ${{ secrets.YT_COOKIES }}
+        run: |
+          if [ -n "$YT_COOKIES" ]; then
+            printf '%s\n' "$YT_COOKIES" > "$RUNNER_TEMP/cookies.txt"
+            export YTDLP_COOKIES="$RUNNER_TEMP/cookies.txt"
+          fi
+          rc=0
+          for f in $FILES; do python shorts/clips.py "$f" --out dist --manifest-dir clips || rc=1; done
+          exit $rc
+      - name: Attach clips to the "clips" release
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          shopt -s nullglob
+          files=(dist/*/*.mp4)
+          [ ${#files[@]} -eq 0 ] && { echo "no clips to upload"; exit 0; }
+          gh release view clips >/dev/null 2>&1 || gh release create clips \
+            --title "Short-form clips" --latest=false \
+            --notes "Auto-rendered 9:16 clips for Dime Plays Games shorts. Managed by .github/workflows/clips.yml."
+          gh release upload clips "${files[@]}" --clobber
+      - name: Commit manifests
+        if: always()
+        run: |
+          git config user.name "clips-bot"; git config user.email "clips-bot@users.noreply.github.com"
+          git add clips
+          git diff --cached --quiet && { echo "no manifest changes"; exit 0; }
+          git commit -q -m "Render clips"
+          for i in 1 2 3 4; do
+            git pull --rebase -q && git push -q && exit 0
+            sleep $((i * 4))
+          done
+          exit 1
+      - name: Fail the run if no clip rendered
+        if: steps.render.outcome == 'failure'
+        run: |
+          echo "No clip rendered for at least one job; see the manifest in clips/ and the log above."
+          exit 1

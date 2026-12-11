@@ -5,6 +5,7 @@ Goal: one 4:5 photo-background carousel per run, SCHEDULED IN BUFFER AT A FIXED 
 ## Setup in a fresh session
 1. Attach the repo with add_repo (timetodime/news-cards, access "push"), clone it, and read state/posted.json.
 2. Never repeat a topic already in state/posted.json (check game + angle), and check Buffer list_posts for recent drafts too.
+3. Video shorts (yt-dlp clips) are a separate flow: read playbook/shorts.md. Card carousels keep following this file.
 
 ## Job file -> cards
 Write jobs/<YYYY-MM-DD>-<kind>-<short-slug>.json, commit and push to main. A GitHub Action downloads the images and renders cards/<same-slug>/card1..N.png (takes ~40s; poll with `git pull` until the folder appears, up to 4 min; check `gh run list -R timetodime/news-cards -L 1`).

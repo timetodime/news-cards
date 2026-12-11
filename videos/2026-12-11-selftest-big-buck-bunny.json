@@ -1,0 +1,18 @@
+{
+  "mode": "fit",
+  "clips": [
+    {
+      "url": "https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4",
+      "start": 40,
+      "duration": 12,
+      "rights": "creative-commons",
+      "credit": "Big Buck Bunny by the Blender Foundation (CC BY 3.0)"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+      "start": "1:00",
+      "duration": 12,
+      "rights": "creative-commons"
+    }
+  ]
+}
