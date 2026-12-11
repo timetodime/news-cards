@@ -1,0 +1,83 @@
+{
+  "story": {
+    "sources": [
+      {
+        "name": "Koei Tecmo",
+        "url": "gamecity.ne.jp/zero/maiden/history.html - Zero series history, Dec 13, 2001"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "Fatal Frame (video game)"
+      },
+      {
+        "name": "Giant Bomb",
+        "url": "giantbomb.com - Fatal Frame releases (Japan Dec 13, 2001)"
+      },
+      {
+        "name": "GamesRadar",
+        "url": "gamesradar.com - Fatal Frame's iconic camera exists to force players to look"
+      },
+      {
+        "name": "GameSpot",
+        "url": "gamespot.com - Fatal Frame review"
+      },
+      {
+        "name": "The Avocado",
+        "url": "the-avocado.org - Franchise Festival #34: Fatal Frame"
+      },
+      {
+        "name": "The Ghost in My Machine",
+        "url": "theghostinmymachine.com - The many legends of Himuro Mansion"
+      },
+      {
+        "name": "Gematsu",
+        "url": "gematsu.com - Fatal Frame II Crimson Butterfly Remake launches March 12, 2026"
+      },
+      {
+        "name": "Koei Tecmo America",
+        "url": "koeitecmoamerica.com - Crimson Butterfly Remake March 12, 2026"
+      }
+    ]
+  },
+  "script": {
+    "headline": "Fatal Frame made a camera your only weapon",
+    "kicker": "25 YEARS AGO",
+    "cover_subtext": "Dec 13, 2001 · Tecmo · PlayStation 2, Japan · this Sunday",
+    "slides": [
+      {
+        "headline": "Japan, Dec 13, 2001",
+        "body": "Tecmo released Zero on PlayStation 2 in Japan. Abroad it became Fatal Frame in North America and Project Zero in Europe."
+      },
+      {
+        "headline": "A missing brother, a cursed mansion",
+        "body": "Set in 1986, you play Miku Hinasaki, searching Himuro Mansion for her missing brother Mafuyu. A failed ritual there opened a Hell Gate."
+      },
+      {
+        "headline": "Your only weapon is a camera",
+        "body": "Ghosts fall only to the Camera Obscura, a first-person viewfinder. Hold a ghost in frame longer and a clearer shot deals more damage."
+      },
+      {
+        "headline": "The camera wasn't the first plan",
+        "body": "Early ideas included driving ghosts off with light. Director Makoto Shibata says the camera won because it makes you look straight at the ghost."
+      },
+      {
+        "headline": "\"True story\"? Not quite",
+        "body": "North American marketing billed it as a true story. It wasn't literal: the plot draws on Japanese legends and folklore, per director Shibata."
+      },
+      {
+        "headline": "Why it still matters",
+        "body": "The camera idea carried a whole series. Crimson Butterfly followed in Nov 2003 (Japan); its remake hit PS5, Xbox Series, Switch 2 and PC on Mar 12, 2026."
+      }
+    ]
+  },
+  "images": [
+    "https://www.koeitecmoamerica.com/wp-content/uploads/2025/11/FATAL-FRAME-II-Crimson-Butterfly-REMAKE-Screenshot-13.png",
+    "https://www.gamecity.ne.jp/zero/maiden/img/sp/cont1_ss1.png",
+    "https://www.gamecity.ne.jp/zero/maiden/img/sp/cont1_ss2.png",
+    "https://www.gamecity.ne.jp/zero/maiden/img/sp/cont1_ss3.png",
+    "https://www.gamecity.ne.jp/zero/maiden/img/sp/cont1_ss4.png",
+    "https://www.giantbomb.com/a/uploads/scale_super/8/82063/2660007-ff1.jpg",
+    "https://www.koeitecmoamerica.com/wp-content/uploads/2025/11/FATAL-FRAME-II-Crimson-Butterfly-REMAKE-Screenshot-9.png",
+    "https://www.koeitecmoamerica.com/wp-content/uploads/2025/11/FATAL-FRAME-II-Crimson-Butterfly-REMAKE-Screenshot-5.png"
+  ]
+}
