@@ -1,0 +1,34 @@
+{
+  "story": {
+    "sources": [
+      {"name": "Sony Interactive Entertainment", "url": "sonyinteractive.com - PSP on Dec 12, 2004; 70M sold (2011)"},
+      {"name": "GameSpot", "url": "gamespot.com - PSP storms Japan; square button reports"},
+      {"name": "Game Developer", "url": "gamedeveloper.com - launch queues; button fault fix"},
+      {"name": "Engadget", "url": "engadget.com - PSP discontinued in Japan (2014)"},
+      {"name": "NBC News", "url": "nbcnews.com - Sony PSP all but sold out in 1st day"},
+      {"name": "Wikipedia", "url": "Ridge Racer (2004 video game); Lumines: Puzzle Fusion"}
+    ]
+  },
+  "script": {
+    "headline": "22 years ago today, PSP hit Japan",
+    "kicker": "ON THIS DAY",
+    "cover_subtext": "Dec 12, 2004 · Sony's first PlayStation handheld",
+    "slides": [
+      {"headline": "PlayStation goes portable", "body": "PSP went on sale in Japan on Dec 12, 2004, at 19,800 yen before tax. Nintendo's DS had arrived there just 10 days earlier."},
+      {"headline": "Lines before sunrise", "body": "Over 1,200 people queued at Yodobashi Camera in Tokyo. About 200,000 units were out for launch, and they nearly sold out nationwide."},
+      {"headline": "A widescreen leap", "body": "Day-one games included Ridge Racers, Lumines and Everybody's Golf, on a 4.3-inch widescreen with UMD discs and built-in Wi-Fi."},
+      {"headline": "The square button saga", "body": "Some square buttons stuck. PlayStation boss Ken Kutaragi defended the layout, but Sony later traced a molding fault and offered fixes."},
+      {"headline": "70 million and beyond", "body": "Sony reported 70 million PSPs sold worldwide by April 2011. Shipments in Japan ended in June 2014, about nine and a half years on."},
+      {"headline": "Why it still matters", "body": "PSP showed big 3D games could travel with you, next to movies and music in one device. What was your first PSP game?"}
+    ]
+  },
+  "images": [
+    "https://www.giantbomb.com/a/uploads/scale_super/8/87790/1837507-box_rrpsp.png",
+    "https://www.giantbomb.com/a/uploads/scale_super/9/95737/1382690-reiko_nagase.jpg",
+    "https://www.gematsu.com/wp-content/uploads/2025/03/PATAPON-1-2-Ann_03-27-25.jpg",
+    "https://www.gematsu.com/wp-content/uploads/2018/03/zp-59247_Lumines-Remastered_2018_03-20-18_001.jpg",
+    "https://www.gematsu.com/wp-content/uploads/2018/03/zp-59241_Lumines-Remastered_2018_03-20-18_005.jpg",
+    "https://www.gematsu.com/wp-content/uploads/2022/06/Crisis-Core-Final-Fantasy-VII-Reunion_2022_06-16-22_003.jpg",
+    "https://www.gematsu.com/wp-content/uploads/2017/05/LocoRoco-Remastered-June-22-Japan-Dated.jpg"
+  ]
+}
