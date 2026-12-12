@@ -253,5 +253,18 @@
    "facebook": "6b1c6aa32db604a508a31884",
    "tiktok": "6b1c6aa42db604a508a3188e"
   }
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "history",
+  "slug": "2026-12-11-history-metal-gear-msx2-limits",
+  "game": "Metal Gear (Konami, MSX2)",
+  "angle": "Fun fact: Kojima's combat game hit MSX2 limits (sprites flicker/vanish in a row; Konami: few soldiers, no more than 4 bullets), so he tried no-fight/running-away/hiding ideas before infiltration + story; cites The Great Escape; GDC 2009: 'born from hardware limitations'; MSX2 Japan release Jul 13, 1987, Europe later that year; Jul 2024 Kojima: radio transceiver was biggest invention; original in MGS Master Collection Vol. 1 (Oct 24, 2023)",
+  "slot": "2026-12-11T18:00:00-08:00",
+  "buffer": {
+   "instagram": "6b1c95eceb81417f37df6f0a",
+   "facebook": "6b1c95edeb81417f37df6f0b",
+   "tiktok": "6b1c95ee669944ad5fa6b07c"
+  }
  }
 ]
