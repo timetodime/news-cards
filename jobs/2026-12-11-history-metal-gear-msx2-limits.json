@@ -1,0 +1,82 @@
+{
+  "story": {
+    "sources": [
+      {
+        "name": "Konami",
+        "url": "konami.com/mg/archive/mg25th - Truth behind Metal Gear"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "Metal Gear (video game) - Development"
+      },
+      {
+        "name": "MCV/DEVELOP",
+        "url": "mcvuk.com - Kojima GDC 2009 keynote"
+      },
+      {
+        "name": "Game Developer",
+        "url": "gamedeveloper.com - GDC: How Kojima Defied the Impossible"
+      },
+      {
+        "name": "Engadget (Joystiq)",
+        "url": "engadget.com - Kojima GDC 2009 keynote liveblog"
+      },
+      {
+        "name": "Famitsu",
+        "url": "famitsu.com - Metal Gear MSX2 release (July 13, 1987)"
+      },
+      {
+        "name": "GamesRadar",
+        "url": "gamesradar.com - Kojima on Metal Gear's radio (Jul 2024)"
+      },
+      {
+        "name": "80.lv",
+        "url": "80.lv - Kojima on what made Metal Gear ahead of its time"
+      },
+      {
+        "name": "Gematsu",
+        "url": "gematsu.com - MGS Master Collection Vol. 1"
+      }
+    ]
+  },
+  "script": {
+    "headline": "Metal Gear was born from a hardware limit",
+    "kicker": "FUN FACT",
+    "cover_subtext": "Konami · MSX2 · Hideo Kojima · Japan, 1987",
+    "slides": [
+      {
+        "headline": "The brief: a combat game",
+        "body": "Konami wanted a modern military combat game for the MSX2 home computer, and Hideo Kojima was handed the job of making it work."
+      },
+      {
+        "headline": "The hardware said no",
+        "body": "Line up too many sprites in a row and the MSX2 made them flicker or vanish. Konami says it couldn't show many soldiers or over four bullets at once."
+      },
+      {
+        "headline": "Every workaround failed first",
+        "body": "A combat game without fighting wouldn't sell. Pure running away wasn't cool either. Hiding came closer, according to Kojima's GDC 2009 talk."
+      },
+      {
+        "headline": "Sneak in, don't shoot",
+        "body": "He flipped the goal from killing guards to avoiding them, citing the film The Great Escape. Add infiltration, a story and guard sight lines: stealth."
+      },
+      {
+        "headline": "Out July 13, 1987",
+        "body": "Metal Gear launched on MSX2 in Japan on July 13, 1987, then Europe later that year. Kojima: \"born from hardware limitations.\""
+      },
+      {
+        "headline": "Why it still matters",
+        "body": "In July 2024 Kojima said the radio transceiver was its biggest invention. The original is playable in MGS Master Collection Vol. 1 (Oct 24, 2023)."
+      }
+    ]
+  },
+  "images": [
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2131630/ss_42c0fb9824681cd6c6b563ca9047025b992c28fd.1920x1080.jpg",
+    "https://www.gematsu.com/wp-content/uploads/2023/05/Game-Page-Featured_Metal-Gear-Solid-Maser-Collection-Vol-1-Inits.jpg",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2131630/capsule_616x353.jpg",
+    "https://www.gematsu.com/wp-content/uploads/2023/12/Metal-Gear-Solid-Master-Collection-Vol-1_2023_12-20-23_020.jpg",
+    "https://www.gematsu.com/wp-content/uploads/2023/05/Metal-Gear-Solid-Master-Collecton-Vol-1_2023_05-24-23_014.jpg",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2131630/header.jpg",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2306740/header.jpg"
+  ]
+}
