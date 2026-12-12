@@ -1,0 +1,63 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Marvel Rivals (official)",
+    "url": "marvelrivals.com - Season 11.5 patch notes"
+   },
+   {
+    "name": "Marvel Rivals (official)",
+    "url": "marvelrivals.com - Dec 11 balance post"
+   },
+   {
+    "name": "GosuGamers",
+    "url": "gosugamers.net - Dracula and Doomsday mode"
+   },
+   {
+    "name": "Zero1",
+    "url": "zero1.gg - Season 11.5 and Doctor Doom"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Dracula is in, and 27 heroes changed",
+  "kicker": "PATCH NOTES",
+  "cover_subtext": "Marvel Rivals · Season 11.5",
+  "slides": [
+   {
+    "headline": "Dracula joins as a Vanguard",
+    "body": "Live since Dec 11 on PC and consoles. He drains blood to fuel his kit, turns into a bat, and his ultimate makes teammates into vampire Thralls."
+   },
+   {
+    "headline": "Nerfs that will sting",
+    "body": "Invisible Woman's shield drops from 200 to 150. Psylocke's dash does 40 damage, not 50. Hela's Soul Drainer cooldown rises from 10s to 12s."
+   },
+   {
+    "headline": "Who comes out ahead",
+    "body": "Cloak & Dagger's dagger hits for 20, up from 18, and flies faster. Deadpool needs 20% less XP for every Upgrade, in all three roles."
+   },
+   {
+    "headline": "A free Gorr skin for the holidays",
+    "body": "Clear Merry Winter Night missions to earn Gorr's Holiday Horror costume at no cost. The event runs Dec 11 to Jan 28, 2027."
+   },
+   {
+    "headline": "Doctor Doom is coming",
+    "body": "A 15-player Avengers: Doomsday co-op mode vs. Doom's Sentinels lands Dec 17. Doom himself becomes playable Jan 8, 2027."
+   },
+   {
+    "headline": "Our take: watch that shield",
+    "body": "Dracula gets the hype, but Invisible Woman losing a quarter of her shield may change more matches. Agree? Comment and send this to your support main."
+   }
+  ]
+ },
+ "images": [
+  "https://bleedingcool.com/wp-content/uploads/2026/12/Marvel-Rivals-Dracula-2000x1125.jpg",
+  "https://happygamer.com/wp-content/uploads/2026/12/dracula-in-his-crimson-and-gold-armour-from-the-official-marvel-rivals-reveal-tr.jpg",
+  "https://clan.fastly.steamstatic.com/images/44948917/fbb019bf397401eec03333f025df92d805d83676.png",
+  "https://clan.fastly.steamstatic.com/images/44948917/81bbd0f235e7c017da678f6612e71bb2b5f1e249.jpg",
+  "https://clan.fastly.steamstatic.com/images/44948917/a255fb9437e85c80f79409e632821c3bb590bd65.png",
+  "https://zero1.gg/media/blog/ec4fb48ac69dbc5dd09f86656dfb05d1.jpg",
+  "https://www.heypoorplayer.com/wp-content/uploads/2026/12/Marvel-Rivals-Dracula-2.png",
+  "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Marvels-Dracula-Trailer-Sees-Iconic-Vampire-Unveil-Bloody-New-Superpowers-for-Exciting-Crossover.jpg"
+ ]
+}
