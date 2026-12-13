@@ -1,13 +1,22 @@
 {
  "story": {
   "sources": [
-   {"name": "Bungie (Steam)", "url": "store.steampowered.com/news - Marathon: From Symbiosis to Evolved (Dec 11, 2026)"},
-   {"name": "PC Gamer", "url": "pcgamer.com - Marathon is getting PvE Cryo Archive later this month and a new map in March"},
-   {"name": "Wisevoter", "url": "wisevoter.com - Marathon Cryo Archive arrives in Expeditions December 15"}
+   {
+    "name": "Bungie (Steam)",
+    "url": "store.steampowered.com/news - Marathon: From Symbiosis to Evolved (Dec 11, 2026)"
+   },
+   {
+    "name": "PC Gamer",
+    "url": "pcgamer.com - Marathon is getting PvE Cryo Archive later this month and a new map in March"
+   },
+   {
+    "name": "Wisevoter",
+    "url": "wisevoter.com - Marathon Cryo Archive arrives in Expeditions December 15"
+   }
   ]
  },
  "script": {
-  "headline": "Cryo Archive in 2 days",
+  "headline": "2 days to Cryo Archive",
   "tag": "Marathon",
   "body": "Marathon's Cryo Archive endgame map hits the PvE Expedition mode on *Dec 15*, retooled with new challenges. Bungie's March update then adds a brand-new 'alien and weird' zone and an upgrade tree for every Shell."
  },
@@ -17,7 +26,9 @@
   "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3065800/c3093fec19fed6eb0750a87261c53743a5757827/header.jpg",
   "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3065800/14feee66aaae7536289672601ac176364dd2ffa1/capsule_616x353.jpg"
  ],
- "video": {"steam_appid": 3065800},
- "music": "hype",
+ "video": {
+  "steam_appid": 3065800
+ },
+ "music": "hype-1",
  "seconds": 15
 }
