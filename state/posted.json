@@ -1,339 +1,339 @@
 [
-  {
-    "date": "2026-12-06",
-    "kind": "news",
-    "slug": "2026-12-06-aot3",
-    "game": "Attack on Titan 3",
-    "angle": "Dec 10 launch, platforms, pre-order bonuses"
-  },
-  {
-    "date": "2026-12-06",
-    "kind": "news",
-    "slug": "2026-12-06-game-awards",
-    "game": "The Game Awards 2026",
-    "angle": "Dec 10 show date and times"
-  },
-  {
-    "date": "2026-12-07",
-    "kind": "news",
-    "slug": "2026-12-07-news-fe-godly-aid",
-    "game": "Fire Emblem: Fortune's Weave",
-    "angle": "Dec 16 Godly Aid Wave 2 DLC (3 playable gods) and free 1.2.0 update (Anna)"
-  },
-  {
-    "date": "2026-12-07",
-    "kind": "history",
-    "slug": "2026-12-07-history-senate-hearing",
-    "game": "Mortal Kombat / Night Trap",
-    "angle": "Dec 9, 1993 U.S. Senate hearing on video game violence that led to the ESRB (33 years)",
-    "slot": "2026-12-07T15:00:00-08:00"
-  },
-  {
-    "date": "2026-12-07",
-    "kind": "history",
-    "slug": "2026-12-07-history-tetris-space",
-    "game": "Tetris / Game Boy",
-    "angle": "Fun fact: Game Boy Tetris was the first videogame played in space (Serebrov, Mir, 1993; sold at auction 2011)",
-    "slot": "2026-12-07T18:00:00-08:00"
-  },
-  {
-    "date": "2026-12-08",
-    "kind": "news",
-    "slug": "2026-12-08-news-rayman-tu1",
-    "game": "Rayman Legends Retold",
-    "angle": "Title Update 1 (Dec 7): 250+ bug fixes, Switch 2 4-player performance, Game Share, Steam Deck, Cloud Save crash, progression exploits; free roadmap",
-    "slot": null,
-    "status": "cards rendered, NOT scheduled in Buffer: upload_asset denied (connector needs reconnect with media-upload permission). Intended slot 2026-12-08T10:00:00-08:00 (IG+TikTok notification, FB automatic)"
-  },
-  {
-    "date": "2026-12-08",
-    "kind": "news",
-    "slug": "2026-12-08-news-minecraft-deep-freeze",
-    "game": "Minecraft",
-    "angle": "Deep Freeze drop (Dec 8): Ice Caves, Frostbite zombie, ice/snow brick blocks, Flurry disc; Java 26.4 / Bedrock 26.70",
-    "slot": null,
-    "status": "Buffer drafts only (IG/FB/TikTok), not scheduled; owner posts manually"
-  },
-  {
-    "date": "2026-12-08",
-    "kind": "news",
-    "slug": "2026-12-08-news-marathon-symbiosis",
-    "game": "Marathon",
-    "angle": "Free to play Dec 8-15 (Open Play Week) and Symbiosis update: PvE Expedition mode, beta 3v3 Deathmatch, Bishop shell",
-    "slot": null,
-    "status": "Buffer drafts only (IG/FB/TikTok), not scheduled; owner posts manually"
-  },
-  {
-    "date": "2026-12-08",
-    "kind": "history",
-    "slug": "2026-12-08-history-doom-shareware",
-    "game": "Doom",
-    "angle": "Dec 10, 1993 shareware upload to UW-Madison FTP server overloaded the campus network (33 years)",
-    "slot": null,
-    "status": "Buffer drafts only (IG/FB/TikTok), not scheduled; owner posts manually"
-  },
-  {
-    "date": "2026-12-08",
-    "kind": "news",
-    "slug": "2026-12-08-news-gta6-tu-1003",
-    "game": "Grand Theft Auto VI",
-    "angle": "Title Update 1.003.001 (Dec 8, PS5 + Xbox Series): Fully Catered, Power Play, Cartel Heist fixes; autosave, heat haze, LOD pop-in, Joey's Mod Shop, wanted levels",
-    "slot": "2026-12-08T13:00:00-08:00",
-    "buffer": {
-      "instagram": "6b185d8dc7e961814e759ce2",
-      "facebook": "6b185d8e1199022a16b55721",
-      "tiktok": "6b185d8f04442fd7780cdf93"
-    }
-  },
-  {
-    "date": "2026-12-08",
-    "kind": "history",
-    "slug": "2026-12-08-history-cyberpunk-launch",
-    "game": "Cyberpunk 2077",
-    "angle": "Dec 10, 2020 launch (6 years): 3rd delay, 8M pre-orders / 13M sold by Dec 20, 1M+ Steam peak, PS Store removal (Dec 2020) and return (Jun 21, 2021), Update 2.0 + Phantom Liberty (Sep 2023), Best Ongoing Game TGA 2023, 40M sold (Jul 2026)",
-    "slot": "2026-12-08T15:00:00-08:00",
-    "buffer": {
-      "instagram": "6b1876dc0ab8b19f2613febd",
-      "facebook": "6b1876de368c47974a0e2a32",
-      "tiktok": "6b1876e0d03b47c28313c23f"
-    }
-  },
-  {
-    "date": "2026-12-08",
-    "kind": "history",
-    "slug": "2026-12-08-history-stardew-solo-dev",
-    "game": "Stardew Valley",
-    "angle": "Fun fact: Eric Barone (ConcernedApe) made the art, music, sound and code himself over roughly 4-5 years of ~10-hour days after struggling to land a programming job; PC launch Feb 26, 2016; 50M copies sold per Feb 26, 2026 anniversary post",
-    "slot": "2026-12-08T18:00:00-08:00",
-    "buffer": {
-      "instagram": "6b189f58b87eb98b6da9f074",
-      "facebook": "6b189f58b87eb98b6da9f0a4",
-      "tiktok": "6b189f5a545de439139a10a3"
-    }
-  },
-  {
-    "date": "2026-12-09",
-    "kind": "news",
-    "slug": "2026-12-09-news-wow-forever-hotfix",
-    "game": "World of Warcraft: Forever",
-    "angle": "Dec 8 hotfixes: Hunter/Warlock pets +25% base health and scaling, pet auto attack -20%, healing items +25%, Craftsman's Writs now one-time with new rep/gold/level reqs and two new quests, Touch of the Grave 4%",
-    "slot": "2026-12-09T10:00:00-08:00",
-    "buffer": {
-      "instagram": "6b1983577ffccfe61dd9ff6d",
-      "facebook": "6b1983582af99b9ca128f6a4",
-      "tiktok": "6b1983592d41d92051d19ff4"
-    }
-  },
-  {
-    "date": "2026-12-09",
-    "kind": "news",
-    "slug": "2026-12-09-news-wasteland-full-of-cats",
-    "game": "A Wasteland Full of Cats (Fallout)",
-    "angle": "Dec 9 Steam launch ($8.99) of Devcats' Fallout-themed hidden-object cat-rescue game; Bethesda net revenue share to Dallas Pets Alive; Nov 19 Australian rating leak to launch in 20 days; Fallout 76 World Pets update (Dec 1)",
-    "slot": "2026-12-09T13:00:00-08:00",
-    "buffer": {
-      "instagram": "6b19acf69c4cc88c8daed230",
-      "facebook": "6b19acf69659054a5cf38230",
-      "tiktok": "6b19acf75b79a37652661ae1"
-    }
-  },
-  {
-    "date": "2026-12-09",
-    "kind": "history",
-    "slug": "2026-12-09-history-ninja-gaiden",
-    "game": "Ninja Gaiden",
-    "angle": "Dec 9, 1988 Famicom debut of Ninja Ryukenden by Tecmo (38 years): Tecmo Theater cutscenes, arcade vs NES are separate games, restart rule was unintended, 2025 Year of the Ninja (NG2 Black Jan 23, NG4 Oct 21)",
-    "slot": "2026-12-09T15:00:00-08:00",
-    "buffer": {
-      "instagram": "6b19c70f6d01b5c615eb2953",
-      "facebook": "6b19c70ffc2463bb7bc276ca",
-      "tiktok": "6b19c7106d01b5c615eb295b"
-    }
-  },
-  {
-    "date": "2026-12-09",
-    "kind": "history",
-    "slug": "2026-12-09-history-portal-student-project",
-    "game": "Portal (Valve)",
-    "angle": "Fun fact: Portal grew out of the 2005 DigiPen student project Narbacular Drop; Valve's Robin Walker spotted it at a career fair and Gabe Newell offered the whole team jobs; no story for ~1st year until playtesters asked where it was going, GLaDOS added (Wolpaw/Faliszek); shipped Oct 10, 2007 in The Orange Box; 4M+ retail/XBLA copies excl. Steam by Apr 2011; GDCA 2008 Game of the Year",
-    "slot": "2026-12-09T18:00:00-08:00",
-    "buffer": {
-      "instagram": "6b19f045ffb6fd582ec6ad32",
-      "facebook": "6b19f046d456f1c6e62e97a1",
-      "tiktok": "6b19f047e0c82bff34fd578e"
-    }
-  },
-  {
-    "date": "2026-12-10",
-    "kind": "news",
-    "slug": "2026-12-10-news-pokopia-dazzling-decorations",
-    "game": "Pokemon Pokopia",
-    "angle": "Dec 9 free 3.0.0 update (photo album 80 to 200, frames/stickers, drone camera, Item Search, up to 3 Cloud Islands) and paid Expansion Pass Part 2 Dazzling Decorations DLC (Pokemon accessories, Galcremie trend coach, Trendy pics); Part 1 Aug 5, Part 3 in 2027",
-    "slot": "2026-12-10T10:00:00-08:00",
-    "buffer": {
-      "instagram": "6b1ad419debf858b01a8c903",
-      "facebook": "6b1ad41ac5714f8d6e1b2f72",
-      "tiktok": "6b1ad41b8ca816b7a6304d18"
-    }
-  },
-  {
-    "date": "2026-12-10",
-    "kind": "news",
-    "slug": "2026-12-10-news-007-first-light-yolo",
-    "game": "007 First Light",
-    "angle": "Dec 10 free 1.4.0 update 'You Only Live Once': one-life campaign permadeath (save progress lost on death), Double or Die TacSim roguelite, G2 Glasses (Even Realities, 1 min, free in TacSim), Missile Pen upgrades (Clearance 15/16/17, 4,000 Intel each), Disable HUD toggle, AMD FSR 4.1 + Anti-Lag 2, Ukrainian text/subtitles; Switch 2 version Mar 18, 2027",
-    "slot": "2026-12-10T13:00:00-08:00",
-    "buffer": {
-      "instagram": "6b1b002d50fca4d99527f0aa",
-      "facebook": "6b1b002e625585b8a1c9f01c",
-      "tiktok": "6b1b002f50fca4d99527f71e"
-    }
-  },
-  {
-    "date": "2026-12-10",
-    "kind": "history",
-    "slug": "2026-12-10-history-xbox-360-japan",
-    "game": "Xbox 360 (Microsoft)",
-    "angle": "Dec 10, 2005 Japan launch of Xbox 360 (21 years): NA Nov 22 / EU Dec 2 / JP Dec 10 (3 regions in 18 days); six Japan launch games (Ridge Racer 6, Perfect Dark Zero, NFS Most Wanted, FIFA 06, Every Party, Tetris The Grandmaster Ace); Dead or Alive 4 slipped to late Dec; Famitsu 62,135 units in 2 days vs ~123,000 original Xbox in 3 days (2002); Blue Dragon Dec 2006 weekly 4,053 -> 35,343, Dec 2006 99,798; 1.5M Japan by Jun 2011; 84M worldwide (E3 2014)",
-    "slot": "2026-12-10T15:00:00-08:00",
-    "buffer": {
-      "instagram": "6b1b1916699ba699247e52ec",
-      "facebook": "6b1b1916a4c9558fa2ed64be",
-      "tiktok": "6b1b191887a8e6ef8974a6c5"
-    }
-  },
-  {
-    "date": "2026-12-10",
-    "kind": "history",
-    "slug": "2026-12-10-history-et-atari-landfill",
-    "game": "E.T. the Extra-Terrestrial (Atari 2600)",
-    "angle": "Fun fact: Atari commissioned E.T. Jul 27, 1982 with a Sep 1 deadline (35 days, Guinness record); NYT Sep 28, 1983 reported 14 truckloads dumped in Alamogordo NM landfill and covered in concrete; 30 years of urban legend; Apr 26, 2014 dig for the documentary Atari: Game Over recovered ~1,300 games; ex-Atari manager James Heller put the burial at 728,000 cartridges (not millions); 881 recovered cartridges sold on eBay for $107,930.15 (Aug 2015), 23 went to museums",
-    "slot": "2026-12-10T18:00:00-08:00",
-    "buffer": {
-      "instagram": "6b1b423a03cb1d9c11a9964e",
-      "facebook": "6b1b423afb84a69829f487da",
-      "tiktok": "6b1b423bffb008d7258ce773"
-    }
-  },
-  {
-    "date": "2026-12-11",
-    "kind": "news",
-    "slug": "2026-12-11-news-bioshock-legacy-edition",
-    "game": "BioShock Legacy Collection (BioShock, BioShock 2, BioShock Infinite)",
-    "angle": "Dec 10 free Legacy Edition updates from 2K: renamed Legacy Edition/Collection, new Newspaper and Journal collectibles, 3 new achievements in BioShock, 60 fps at up to 4K, DLC bundled, PC fixes (borderless 1920x1080 default, ultrawide cutscenes, 4K top-left bug, Deck external controllers), Survivor exploit closed, Arcadia puzzle fix, 2K Account skins (Striking Gold, Timeless Munitions)",
-    "slot": "2026-12-11T10:00:00-08:00",
-    "buffer": {
-      "instagram": "6b1c272c2db604a5088e88f5",
-      "facebook": "6b1c272c2db604a5088e8906",
-      "tiktok": "6b1c272df0acc85badd076e9"
-    }
-  },
-  {
-    "date": "2026-12-11",
-    "kind": "news",
-    "slug": "2026-12-11-news-deadlock-christmas-naughty-list",
-    "game": "Deadlock (Valve)",
-    "angle": "Dec 10 Christmas/holiday event ('Holiday Greetings from NYC'): gift track (Small 5 / Medium 15 / Large 35 points; Standard + Competitive wins 1 pt, Street Brawl 0.5), presents unlock Dec 25, event ends Jan 12, 2027; Valve says gifts only go to the Nice List and in-game text reportedly puts 99.5%+ of accounts on it (rest get coal); NYC decorations (Financial District tree, Fairfax Plaza ice skating, Hideout snow/steam train)",
-    "slot": "2026-12-11T13:00:00-08:00",
-    "buffer": {
-      "instagram": "6b1c50242db604a5089b00a4",
-      "facebook": "6b1c5024b64bd9c0f1e1ac72",
-      "tiktok": "6b1c5025493a6639d48ffd8b"
-    }
-  },
-  {
-    "date": "2026-12-11",
-    "kind": "history",
-    "slug": "2026-12-11-history-fatal-frame-camera",
-    "game": "Fatal Frame / Project Zero (Tecmo)",
-    "angle": "Dec 13, 2001 Japan PS2 launch of Zero (Fatal Frame in NA, Project Zero in EU), 25 years: Camera Obscura as only weapon (light-repel concept dropped for an offensive camera; Shibata says it makes you look straight at the ghost), 1986 Himuro Mansion / Miku and brother Mafuyu, NA 'based on a true story' marketing not literal, Crimson Butterfly Nov 2003 (JP) and its remake Mar 12, 2026 (PS5/Xbox Series/Switch 2/PC)",
-    "slot": "2026-12-11T15:00:00-08:00",
-    "buffer": {
-      "instagram": "6b1c6aa3b64bd9c0f1e969a1",
-      "facebook": "6b1c6aa32db604a508a31884",
-      "tiktok": "6b1c6aa42db604a508a3188e"
-    }
-  },
-  {
-    "date": "2026-12-11",
-    "kind": "history",
-    "slug": "2026-12-11-history-metal-gear-msx2-limits",
-    "game": "Metal Gear (Konami, MSX2)",
-    "angle": "Fun fact: Kojima's combat game hit MSX2 limits (sprites flicker/vanish in a row; Konami: few soldiers, no more than 4 bullets), so he tried no-fight/running-away/hiding ideas before infiltration + story; cites The Great Escape; GDC 2009: 'born from hardware limitations'; MSX2 Japan release Jul 13, 1987, Europe later that year; Jul 2024 Kojima: radio transceiver was biggest invention; original in MGS Master Collection Vol. 1 (Oct 24, 2023)",
-    "slot": "2026-12-11T18:00:00-08:00",
-    "buffer": {
-      "instagram": "6b1c95eceb81417f37df6f0a",
-      "facebook": "6b1c95edeb81417f37df6f0b",
-      "tiktok": "6b1c95ee669944ad5fa6b07c"
-    }
-  },
-  {
-    "date": "2026-12-12",
-    "kind": "news",
-    "slug": "2026-12-12-news-silksong-sea-of-sorrow",
-    "game": "Hollow Knight: Silksong (Team Cherry)",
-    "angle": "Dec 11 free Sea of Sorrow expansion: all platforms, version 1.1.33182, new Crest/tools/quests, Act 2 route (Clawline + Faydown Cloak, Pale Lake) and Act 3 route (The Forgotten Sea wish, Tipp and Pill), 253,276 Steam concurrent peak vs 587K base launch",
-    "slot": "2026-12-12T10:00:00-08:00",
-    "buffer": {
-      "instagram": "6b1d7a7a6424bceeb229e052",
-      "facebook": "6b1d7a7b6424bceeb229e054",
-      "tiktok": "6b1d7a7c669944ad5fe56c20"
-    }
-  },
-  {
-    "date": "2026-12-12",
-    "kind": "news",
-    "slug": "2026-12-12-news-marvel-rivals-season-11-5",
-    "game": "Marvel Rivals",
-    "angle": "Dec 11 Season 11.5 (version 20261211): Dracula joins as a Vanguard, balance changes to 27 heroes (Invisible Woman shield 200->150, Psylocke dash 50->40, Hela Soul Drainer 10s->12s, Cloak & Dagger dagger 18->20, Deadpool Upgrade XP -20%), free Gorr Holiday Horror costume (Merry Winter Night, to Jan 28, 2027), Avengers: Doomsday mode Dec 17, Doctor Doom playable Jan 8, 2027",
-    "slot": "2026-12-12T13:00:00-08:00",
-    "buffer": {
-      "instagram": "6b1da346669944ad5ff1d07a",
-      "facebook": "6b1da346bc9ba00e328500f9",
-      "tiktok": "6b1da347e4127730e17d0cf9"
-    }
-  },
-  {
-    "date": "2026-12-12",
-    "kind": "history",
-    "slug": "2026-12-12-history-psp-japan-launch",
-    "game": "PlayStation Portable (PSP) / Sony",
-    "angle": "Dec 12, 2004 Japan launch of PSP (22 years): 19,800 yen, 10 days after DS, 1,200+ queued at Yodobashi Camera, ~200,000 units; Ridge Racers, Lumines, Everybody's Golf day one; square button saga; 70M sold by Apr 2011; Japan shipments ended Jun 2014",
-    "slot": "2026-12-12T15:00:00-08:00",
-    "buffer": {
-      "instagram": "6b1dbebef30f22d706ed2b7c",
-      "facebook": "6b1dbebfbc9ba00e328c9531",
-      "tiktok": "6b1dbec0e4127730e184b640"
-    }
-  },
-  {
-    "date": "2026-12-12",
-    "kind": "history",
-    "slug": "2026-12-12-history-street-fighter-2-combos",
-    "game": "Street Fighter II (Capcom)",
-    "angle": "Fun fact: combos were never planned: producer Noritaka Funamizu told Edge (2002) he spotted a second hit while bug-checking the car bonus stage and left it as a hidden feature; lead designer Akira Nishitani (2013) says easier special-move inputs allowed cancels and 'I wouldn't call it a bug'; Super SF II (1993) scored combos; SNES SF II sold 6.3M (Capcom)",
-    "slot": "2026-12-12T18:00:00-08:00",
-    "buffer": {
-      "instagram": "6b1de6e92efac0defce85740",
-      "facebook": "6b1de6e94e5641fbcc90972b",
-      "tiktok": "6b1de6ea74fb1334092157f6"
-    }
-  },
-  {
-    "date": "2026-12-13",
-    "kind": "news",
-    "format": "reel",
-    "slug": "2026-12-13-news-eve-online-breach",
-    "game": "EVE Online (Fenris Creations; also EVE Vanguard)",
-    "angle": "Account data breach (announced Dec 11, PC Gamer follow-up Dec 13 on spy/alt exposure): Dec 5 attacker used an exposed internal login-service credential to scrape emails, usernames, character names, plus full name + DOB on some mostly pre-June 2019 accounts; found/fixed Dec 9; no passwords, payment info or ISK; 2FA advice",
-    "slot": "2026-12-13T08:00:00-08:00",
-    "video_source": "footage",
-    "trailer": "EVE Online Universe (Steam app 8500)",
-    "music": "dark-2",
-    "buffer": {
-      "instagram": "6b1eace64e5641fbccca466b",
-      "facebook": "6b1eace7bee0e9daaee78c95",
-      "tiktok": "6b1eace72efac0defc21ae5c"
-    }
+ {
+  "date": "2026-12-06",
+  "kind": "news",
+  "slug": "2026-12-06-aot3",
+  "game": "Attack on Titan 3",
+  "angle": "Dec 10 launch, platforms, pre-order bonuses"
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "news",
+  "slug": "2026-12-06-game-awards",
+  "game": "The Game Awards 2026",
+  "angle": "Dec 10 show date and times"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "news",
+  "slug": "2026-12-07-news-fe-godly-aid",
+  "game": "Fire Emblem: Fortune's Weave",
+  "angle": "Dec 16 Godly Aid Wave 2 DLC (3 playable gods) and free 1.2.0 update (Anna)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "history",
+  "slug": "2026-12-07-history-senate-hearing",
+  "game": "Mortal Kombat / Night Trap",
+  "angle": "Dec 9, 1993 U.S. Senate hearing on video game violence that led to the ESRB (33 years)",
+  "slot": "2026-12-07T15:00:00-08:00"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "history",
+  "slug": "2026-12-07-history-tetris-space",
+  "game": "Tetris / Game Boy",
+  "angle": "Fun fact: Game Boy Tetris was the first videogame played in space (Serebrov, Mir, 1993; sold at auction 2011)",
+  "slot": "2026-12-07T18:00:00-08:00"
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "news",
+  "slug": "2026-12-08-news-rayman-tu1",
+  "game": "Rayman Legends Retold",
+  "angle": "Title Update 1 (Dec 7): 250+ bug fixes, Switch 2 4-player performance, Game Share, Steam Deck, Cloud Save crash, progression exploits; free roadmap",
+  "slot": null,
+  "status": "cards rendered, NOT scheduled in Buffer: upload_asset denied (connector needs reconnect with media-upload permission). Intended slot 2026-12-08T10:00:00-08:00 (IG+TikTok notification, FB automatic)"
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "news",
+  "slug": "2026-12-08-news-minecraft-deep-freeze",
+  "game": "Minecraft",
+  "angle": "Deep Freeze drop (Dec 8): Ice Caves, Frostbite zombie, ice/snow brick blocks, Flurry disc; Java 26.4 / Bedrock 26.70",
+  "slot": null,
+  "status": "Buffer drafts only (IG/FB/TikTok), not scheduled; owner posts manually"
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "news",
+  "slug": "2026-12-08-news-marathon-symbiosis",
+  "game": "Marathon",
+  "angle": "Free to play Dec 8-15 (Open Play Week) and Symbiosis update: PvE Expedition mode, beta 3v3 Deathmatch, Bishop shell",
+  "slot": null,
+  "status": "Buffer drafts only (IG/FB/TikTok), not scheduled; owner posts manually"
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "history",
+  "slug": "2026-12-08-history-doom-shareware",
+  "game": "Doom",
+  "angle": "Dec 10, 1993 shareware upload to UW-Madison FTP server overloaded the campus network (33 years)",
+  "slot": null,
+  "status": "Buffer drafts only (IG/FB/TikTok), not scheduled; owner posts manually"
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "news",
+  "slug": "2026-12-08-news-gta6-tu-1003",
+  "game": "Grand Theft Auto VI",
+  "angle": "Title Update 1.003.001 (Dec 8, PS5 + Xbox Series): Fully Catered, Power Play, Cartel Heist fixes; autosave, heat haze, LOD pop-in, Joey's Mod Shop, wanted levels",
+  "slot": "2026-12-08T13:00:00-08:00",
+  "buffer": {
+   "instagram": "6b185d8dc7e961814e759ce2",
+   "facebook": "6b185d8e1199022a16b55721",
+   "tiktok": "6b185d8f04442fd7780cdf93"
   }
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "history",
+  "slug": "2026-12-08-history-cyberpunk-launch",
+  "game": "Cyberpunk 2077",
+  "angle": "Dec 10, 2020 launch (6 years): 3rd delay, 8M pre-orders / 13M sold by Dec 20, 1M+ Steam peak, PS Store removal (Dec 2020) and return (Jun 21, 2021), Update 2.0 + Phantom Liberty (Sep 2023), Best Ongoing Game TGA 2023, 40M sold (Jul 2026)",
+  "slot": "2026-12-08T15:00:00-08:00",
+  "buffer": {
+   "instagram": "6b1876dc0ab8b19f2613febd",
+   "facebook": "6b1876de368c47974a0e2a32",
+   "tiktok": "6b1876e0d03b47c28313c23f"
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "history",
+  "slug": "2026-12-08-history-stardew-solo-dev",
+  "game": "Stardew Valley",
+  "angle": "Fun fact: Eric Barone (ConcernedApe) made the art, music, sound and code himself over roughly 4-5 years of ~10-hour days after struggling to land a programming job; PC launch Feb 26, 2016; 50M copies sold per Feb 26, 2026 anniversary post",
+  "slot": "2026-12-08T18:00:00-08:00",
+  "buffer": {
+   "instagram": "6b189f58b87eb98b6da9f074",
+   "facebook": "6b189f58b87eb98b6da9f0a4",
+   "tiktok": "6b189f5a545de439139a10a3"
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "kind": "news",
+  "slug": "2026-12-09-news-wow-forever-hotfix",
+  "game": "World of Warcraft: Forever",
+  "angle": "Dec 8 hotfixes: Hunter/Warlock pets +25% base health and scaling, pet auto attack -20%, healing items +25%, Craftsman's Writs now one-time with new rep/gold/level reqs and two new quests, Touch of the Grave 4%",
+  "slot": "2026-12-09T10:00:00-08:00",
+  "buffer": {
+   "instagram": "6b1983577ffccfe61dd9ff6d",
+   "facebook": "6b1983582af99b9ca128f6a4",
+   "tiktok": "6b1983592d41d92051d19ff4"
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "kind": "news",
+  "slug": "2026-12-09-news-wasteland-full-of-cats",
+  "game": "A Wasteland Full of Cats (Fallout)",
+  "angle": "Dec 9 Steam launch ($8.99) of Devcats' Fallout-themed hidden-object cat-rescue game; Bethesda net revenue share to Dallas Pets Alive; Nov 19 Australian rating leak to launch in 20 days; Fallout 76 World Pets update (Dec 1)",
+  "slot": "2026-12-09T13:00:00-08:00",
+  "buffer": {
+   "instagram": "6b19acf69c4cc88c8daed230",
+   "facebook": "6b19acf69659054a5cf38230",
+   "tiktok": "6b19acf75b79a37652661ae1"
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "kind": "history",
+  "slug": "2026-12-09-history-ninja-gaiden",
+  "game": "Ninja Gaiden",
+  "angle": "Dec 9, 1988 Famicom debut of Ninja Ryukenden by Tecmo (38 years): Tecmo Theater cutscenes, arcade vs NES are separate games, restart rule was unintended, 2025 Year of the Ninja (NG2 Black Jan 23, NG4 Oct 21)",
+  "slot": "2026-12-09T15:00:00-08:00",
+  "buffer": {
+   "instagram": "6b19c70f6d01b5c615eb2953",
+   "facebook": "6b19c70ffc2463bb7bc276ca",
+   "tiktok": "6b19c7106d01b5c615eb295b"
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "kind": "history",
+  "slug": "2026-12-09-history-portal-student-project",
+  "game": "Portal (Valve)",
+  "angle": "Fun fact: Portal grew out of the 2005 DigiPen student project Narbacular Drop; Valve's Robin Walker spotted it at a career fair and Gabe Newell offered the whole team jobs; no story for ~1st year until playtesters asked where it was going, GLaDOS added (Wolpaw/Faliszek); shipped Oct 10, 2007 in The Orange Box; 4M+ retail/XBLA copies excl. Steam by Apr 2011; GDCA 2008 Game of the Year",
+  "slot": "2026-12-09T18:00:00-08:00",
+  "buffer": {
+   "instagram": "6b19f045ffb6fd582ec6ad32",
+   "facebook": "6b19f046d456f1c6e62e97a1",
+   "tiktok": "6b19f047e0c82bff34fd578e"
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "kind": "news",
+  "slug": "2026-12-10-news-pokopia-dazzling-decorations",
+  "game": "Pokemon Pokopia",
+  "angle": "Dec 9 free 3.0.0 update (photo album 80 to 200, frames/stickers, drone camera, Item Search, up to 3 Cloud Islands) and paid Expansion Pass Part 2 Dazzling Decorations DLC (Pokemon accessories, Galcremie trend coach, Trendy pics); Part 1 Aug 5, Part 3 in 2027",
+  "slot": "2026-12-10T10:00:00-08:00",
+  "buffer": {
+   "instagram": "6b1ad419debf858b01a8c903",
+   "facebook": "6b1ad41ac5714f8d6e1b2f72",
+   "tiktok": "6b1ad41b8ca816b7a6304d18"
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "kind": "news",
+  "slug": "2026-12-10-news-007-first-light-yolo",
+  "game": "007 First Light",
+  "angle": "Dec 10 free 1.4.0 update 'You Only Live Once': one-life campaign permadeath (save progress lost on death), Double or Die TacSim roguelite, G2 Glasses (Even Realities, 1 min, free in TacSim), Missile Pen upgrades (Clearance 15/16/17, 4,000 Intel each), Disable HUD toggle, AMD FSR 4.1 + Anti-Lag 2, Ukrainian text/subtitles; Switch 2 version Mar 18, 2027",
+  "slot": "2026-12-10T13:00:00-08:00",
+  "buffer": {
+   "instagram": "6b1b002d50fca4d99527f0aa",
+   "facebook": "6b1b002e625585b8a1c9f01c",
+   "tiktok": "6b1b002f50fca4d99527f71e"
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "kind": "history",
+  "slug": "2026-12-10-history-xbox-360-japan",
+  "game": "Xbox 360 (Microsoft)",
+  "angle": "Dec 10, 2005 Japan launch of Xbox 360 (21 years): NA Nov 22 / EU Dec 2 / JP Dec 10 (3 regions in 18 days); six Japan launch games (Ridge Racer 6, Perfect Dark Zero, NFS Most Wanted, FIFA 06, Every Party, Tetris The Grandmaster Ace); Dead or Alive 4 slipped to late Dec; Famitsu 62,135 units in 2 days vs ~123,000 original Xbox in 3 days (2002); Blue Dragon Dec 2006 weekly 4,053 -> 35,343, Dec 2006 99,798; 1.5M Japan by Jun 2011; 84M worldwide (E3 2014)",
+  "slot": "2026-12-10T15:00:00-08:00",
+  "buffer": {
+   "instagram": "6b1b1916699ba699247e52ec",
+   "facebook": "6b1b1916a4c9558fa2ed64be",
+   "tiktok": "6b1b191887a8e6ef8974a6c5"
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "kind": "history",
+  "slug": "2026-12-10-history-et-atari-landfill",
+  "game": "E.T. the Extra-Terrestrial (Atari 2600)",
+  "angle": "Fun fact: Atari commissioned E.T. Jul 27, 1982 with a Sep 1 deadline (35 days, Guinness record); NYT Sep 28, 1983 reported 14 truckloads dumped in Alamogordo NM landfill and covered in concrete; 30 years of urban legend; Apr 26, 2014 dig for the documentary Atari: Game Over recovered ~1,300 games; ex-Atari manager James Heller put the burial at 728,000 cartridges (not millions); 881 recovered cartridges sold on eBay for $107,930.15 (Aug 2015), 23 went to museums",
+  "slot": "2026-12-10T18:00:00-08:00",
+  "buffer": {
+   "instagram": "6b1b423a03cb1d9c11a9964e",
+   "facebook": "6b1b423afb84a69829f487da",
+   "tiktok": "6b1b423bffb008d7258ce773"
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "news",
+  "slug": "2026-12-11-news-bioshock-legacy-edition",
+  "game": "BioShock Legacy Collection (BioShock, BioShock 2, BioShock Infinite)",
+  "angle": "Dec 10 free Legacy Edition updates from 2K: renamed Legacy Edition/Collection, new Newspaper and Journal collectibles, 3 new achievements in BioShock, 60 fps at up to 4K, DLC bundled, PC fixes (borderless 1920x1080 default, ultrawide cutscenes, 4K top-left bug, Deck external controllers), Survivor exploit closed, Arcadia puzzle fix, 2K Account skins (Striking Gold, Timeless Munitions)",
+  "slot": "2026-12-11T10:00:00-08:00",
+  "buffer": {
+   "instagram": "6b1c272c2db604a5088e88f5",
+   "facebook": "6b1c272c2db604a5088e8906",
+   "tiktok": "6b1c272df0acc85badd076e9"
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "news",
+  "slug": "2026-12-11-news-deadlock-christmas-naughty-list",
+  "game": "Deadlock (Valve)",
+  "angle": "Dec 10 Christmas/holiday event ('Holiday Greetings from NYC'): gift track (Small 5 / Medium 15 / Large 35 points; Standard + Competitive wins 1 pt, Street Brawl 0.5), presents unlock Dec 25, event ends Jan 12, 2027; Valve says gifts only go to the Nice List and in-game text reportedly puts 99.5%+ of accounts on it (rest get coal); NYC decorations (Financial District tree, Fairfax Plaza ice skating, Hideout snow/steam train)",
+  "slot": "2026-12-11T13:00:00-08:00",
+  "buffer": {
+   "instagram": "6b1c50242db604a5089b00a4",
+   "facebook": "6b1c5024b64bd9c0f1e1ac72",
+   "tiktok": "6b1c5025493a6639d48ffd8b"
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "history",
+  "slug": "2026-12-11-history-fatal-frame-camera",
+  "game": "Fatal Frame / Project Zero (Tecmo)",
+  "angle": "Dec 13, 2001 Japan PS2 launch of Zero (Fatal Frame in NA, Project Zero in EU), 25 years: Camera Obscura as only weapon (light-repel concept dropped for an offensive camera; Shibata says it makes you look straight at the ghost), 1986 Himuro Mansion / Miku and brother Mafuyu, NA 'based on a true story' marketing not literal, Crimson Butterfly Nov 2003 (JP) and its remake Mar 12, 2026 (PS5/Xbox Series/Switch 2/PC)",
+  "slot": "2026-12-11T15:00:00-08:00",
+  "buffer": {
+   "instagram": "6b1c6aa3b64bd9c0f1e969a1",
+   "facebook": "6b1c6aa32db604a508a31884",
+   "tiktok": "6b1c6aa42db604a508a3188e"
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "history",
+  "slug": "2026-12-11-history-metal-gear-msx2-limits",
+  "game": "Metal Gear (Konami, MSX2)",
+  "angle": "Fun fact: Kojima's combat game hit MSX2 limits (sprites flicker/vanish in a row; Konami: few soldiers, no more than 4 bullets), so he tried no-fight/running-away/hiding ideas before infiltration + story; cites The Great Escape; GDC 2009: 'born from hardware limitations'; MSX2 Japan release Jul 13, 1987, Europe later that year; Jul 2024 Kojima: radio transceiver was biggest invention; original in MGS Master Collection Vol. 1 (Oct 24, 2023)",
+  "slot": "2026-12-11T18:00:00-08:00",
+  "buffer": {
+   "instagram": "6b1c95eceb81417f37df6f0a",
+   "facebook": "6b1c95edeb81417f37df6f0b",
+   "tiktok": "6b1c95ee669944ad5fa6b07c"
+  }
+ },
+ {
+  "date": "2026-12-12",
+  "kind": "news",
+  "slug": "2026-12-12-news-silksong-sea-of-sorrow",
+  "game": "Hollow Knight: Silksong (Team Cherry)",
+  "angle": "Dec 11 free Sea of Sorrow expansion: all platforms, version 1.1.33182, new Crest/tools/quests, Act 2 route (Clawline + Faydown Cloak, Pale Lake) and Act 3 route (The Forgotten Sea wish, Tipp and Pill), 253,276 Steam concurrent peak vs 587K base launch",
+  "slot": "2026-12-12T10:00:00-08:00",
+  "buffer": {
+   "instagram": "6b1d7a7a6424bceeb229e052",
+   "facebook": "6b1d7a7b6424bceeb229e054",
+   "tiktok": "6b1d7a7c669944ad5fe56c20"
+  }
+ },
+ {
+  "date": "2026-12-12",
+  "kind": "news",
+  "slug": "2026-12-12-news-marvel-rivals-season-11-5",
+  "game": "Marvel Rivals",
+  "angle": "Dec 11 Season 11.5 (version 20261211): Dracula joins as a Vanguard, balance changes to 27 heroes (Invisible Woman shield 200->150, Psylocke dash 50->40, Hela Soul Drainer 10s->12s, Cloak & Dagger dagger 18->20, Deadpool Upgrade XP -20%), free Gorr Holiday Horror costume (Merry Winter Night, to Jan 28, 2027), Avengers: Doomsday mode Dec 17, Doctor Doom playable Jan 8, 2027",
+  "slot": "2026-12-12T13:00:00-08:00",
+  "buffer": {
+   "instagram": "6b1da346669944ad5ff1d07a",
+   "facebook": "6b1da346bc9ba00e328500f9",
+   "tiktok": "6b1da347e4127730e17d0cf9"
+  }
+ },
+ {
+  "date": "2026-12-12",
+  "kind": "history",
+  "slug": "2026-12-12-history-psp-japan-launch",
+  "game": "PlayStation Portable (PSP) / Sony",
+  "angle": "Dec 12, 2004 Japan launch of PSP (22 years): 19,800 yen, 10 days after DS, 1,200+ queued at Yodobashi Camera, ~200,000 units; Ridge Racers, Lumines, Everybody's Golf day one; square button saga; 70M sold by Apr 2011; Japan shipments ended Jun 2014",
+  "slot": "2026-12-12T15:00:00-08:00",
+  "buffer": {
+   "instagram": "6b1dbebef30f22d706ed2b7c",
+   "facebook": "6b1dbebfbc9ba00e328c9531",
+   "tiktok": "6b1dbec0e4127730e184b640"
+  }
+ },
+ {
+  "date": "2026-12-12",
+  "kind": "history",
+  "slug": "2026-12-12-history-street-fighter-2-combos",
+  "game": "Street Fighter II (Capcom)",
+  "angle": "Fun fact: combos were never planned: producer Noritaka Funamizu told Edge (2002) he spotted a second hit while bug-checking the car bonus stage and left it as a hidden feature; lead designer Akira Nishitani (2013) says easier special-move inputs allowed cancels and 'I wouldn't call it a bug'; Super SF II (1993) scored combos; SNES SF II sold 6.3M (Capcom)",
+  "slot": "2026-12-12T18:00:00-08:00",
+  "buffer": {
+   "instagram": "6b1de6e92efac0defce85740",
+   "facebook": "6b1de6e94e5641fbcc90972b",
+   "tiktok": "6b1de6ea74fb1334092157f6"
+  }
+ },
+ {
+  "date": "2026-12-13",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-13-news-eve-online-breach",
+  "game": "EVE Online (Fenris Creations; also EVE Vanguard)",
+  "angle": "Account data breach (announced Dec 11, PC Gamer follow-up Dec 13 on spy/alt exposure): Dec 5 attacker used an exposed internal login-service credential to scrape emails, usernames, character names, plus full name + DOB on some mostly pre-June 2019 accounts; found/fixed Dec 9; no passwords, payment info or ISK; 2FA advice",
+  "slot": "2026-12-13T08:00:00-08:00",
+  "video_source": "footage",
+  "trailer": "EVE Online Universe (Steam app 8500)",
+  "music": "dark-2",
+  "buffer": {
+   "instagram": "6b1eace64e5641fbccca466b",
+   "facebook": "6b1eace7bee0e9daaee78c95",
+   "tiktok": "6b1eace72efac0defc21ae5c"
+  }
+ }
 ]
