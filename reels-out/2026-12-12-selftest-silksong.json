@@ -1,0 +1,22 @@
+{
+  "slug": "2026-12-12-selftest-silksong",
+  "job": "reels/2026-12-12-selftest-silksong.json",
+  "status": "ok",
+  "generated_at": "2026-12-13T06:04:49Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "video_source": "stills",
+  "file": "2026-12-12-selftest-silksong.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-12-selftest-silksong.mp4",
+  "duration": 15.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 1620301,
+  "has_audio": false,
+  "preview": "reels-out/2026-12-12-selftest-silksong.jpg"
+}
