@@ -1,11 +1,13 @@
 # Dime Plays Games: daily carousel playbook (shared rules)
 
+FORMAT NOTE (from 2026-12-13): NEWS runs now make a 9:16 news reel instead of a carousel: follow playbook/news.md and playbook/reel.md (they override the carousel-specific parts below for news). History / fun fact runs are unchanged and still make carousels.
+
 Goal: one 4:5 photo-background carousel per run, SCHEDULED IN BUFFER AT A FIXED BATCH TIME (see "Posting time slots" below), the same moment on every channel. Never use shareNow. These go live without human review, so the verification rules below are strict: if a story or fact cannot be verified in 2 sources, pick another or leave the post as a DRAFT (saveToDraft true) and say why in the report.
 
 ## Setup in a fresh session
 1. Attach the repo with add_repo (timetodime/news-cards, access "push"), clone it, and read state/posted.json.
 2. Never repeat a topic already in state/posted.json (check game + angle), and check Buffer list_posts for recent drafts too.
-3. Video shorts (yt-dlp clips) are a separate flow: read playbook/shorts.md. Card carousels keep following this file.
+3. Video shorts (yt-dlp clips) are a separate flow: read playbook/shorts.md. News reels: playbook/reel.md. Card carousels keep following this file.
 
 ## Job file -> cards
 Write jobs/<YYYY-MM-DD>-<kind>-<short-slug>.json, commit and push to main. A GitHub Action downloads the images and renders cards/<same-slug>/card1..N.png (takes ~40s; poll with `git pull` until the folder appears, up to 4 min; check `gh run list -R timetodime/news-cards -L 1`).
@@ -31,7 +33,7 @@ Every channel in a batch publishes at the SAME moment. Create all of the batch's
 - News batch 2: 1:00 PM
 - History / fun fact, afternoon run: 3:00 PM
 - History / fun fact, evening run: 6:00 PM
-That is 4 carousels a day: 2 news + 2 history / fun fact, each on its own slot.
+That is 4 posts a day: 2 news reels + 2 history / fun fact carousels, each on its own slot.
 Build dueAt from get_account (timezone and currentTime): take the UTC offset from currentTime (-08:00 in winter PST, -07:00 in summer PDT), never assume it. Example: 2026-12-08T10:00:00-08:00.
 Picking the slot:
 - News: use the first of 10:00 AM / 1:00 PM that is at least 20 minutes in the future and not already used by another news batch (check Buffer list_posts for scheduled posts at that dueAt, and state/posted.json). If neither is left today, use 10:00 AM tomorrow.

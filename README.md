@@ -5,6 +5,9 @@ Daily Dime Plays Games content pipeline. Agents write job files, GitHub Actions 
 ## Card carousels
 `jobs/<slug>.json` -> `.github/workflows/render.yml` -> `cards/<slug>/cardN.png`. See `playbook/common.md`, `news.md`, `history.md`.
 
+## News reels (news runs use these)
+`reels/<slug>.json` -> `.github/workflows/reel.yml` (`shorts/reel.py`) -> 9:16 MP4 on the `reels` release + `reels-out/<slug>.json` manifest and `.jpg` preview. Photo on top, one block of info, video at the bottom. See `playbook/reel.md`.
+
 ## Short-form video clips
 `videos/<slug>.json` -> `.github/workflows/clips.yml` -> 9:16 MP4s on the `clips` release + `clips/<slug>.json` manifest. See `playbook/shorts.md`.
 
