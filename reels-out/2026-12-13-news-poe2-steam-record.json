@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-13-news-poe2-steam-record",
+  "job": "reels/2026-12-13-news-poe2-steam-record.json",
+  "status": "ok",
+  "generated_at": "2026-12-13T16:36:36Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Path of Exile 2 - 1.0 Full Release Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/2694490/448308184/f5a86807fbafca52108f142b8ee7b9e0ec40d2b9/1797027314/hls_264_master.m3u8?t=1797030960",
+  "rights": "official-trailer",
+  "picked_start": 120.0,
+  "video_source": "footage",
+  "credit": "Footage: Grinding Gear Games",
+  "music": "hype-2",
+  "music_vibe": "hype",
+  "file": "2026-12-13-news-poe2-steam-record.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-13-news-poe2-steam-record.mp4",
+  "duration": 15.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 16150401,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-13-news-poe2-steam-record.jpg"
+}
