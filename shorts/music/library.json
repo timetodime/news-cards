@@ -2,6 +2,14 @@
  "source": "Eleven Music (ElevenLabs), generated on the owner's paid plan; organic social use only",
  "tracks": [
   {
+   "id": "chill-1",
+   "vibe": "chill",
+   "file": "chill-1.mp3",
+   "duration": 40.0,
+   "start": 0.0,
+   "prompt": "Relaxed lo-fi hip hop beat with vinyl crackle, mellow electric piano and a laid-back groove, 85 BPM"
+  },
+  {
    "id": "chill-2",
    "vibe": "chill",
    "file": "chill-2.mp3",
@@ -13,6 +21,14 @@
    "id": "dark-1",
    "vibe": "dark",
    "file": "dark-1.mp3",
+   "duration": 40.0,
+   "start": 0.0,
+   "prompt": "Dark tense synth score with pulsing low bass, eerie pads and ticking percussion, 100 BPM"
+  },
+  {
+   "id": "dark-2",
+   "vibe": "dark",
+   "file": "dark-2.mp3",
    "duration": 40.0,
    "start": 0.0,
    "prompt": "Dark tense synth score with pulsing low bass, eerie pads and ticking percussion, 100 BPM"
