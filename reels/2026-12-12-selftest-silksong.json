@@ -1,0 +1,35 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Team Cherry (Steam News)",
+    "url": "store.steampowered.com - Sea of Sorrow, free Dec 11"
+   },
+   {
+    "name": "PC Gamer",
+    "url": "pcgamer.com - Sea of Sorrow sends Silksong back up the Steam charts"
+   },
+   {
+    "name": "Nintendo Life",
+    "url": "nintendolife.com - How to access Silksong Sea of Sorrow DLC"
+   },
+   {
+    "name": "Gematsu",
+    "url": "gematsu.com - Sea of Sorrow launches December 11"
+   }
+  ]
+ },
+ "script": {
+  "kicker": "FREE DLC",
+  "headline": "*253,000* players dove back into Silksong",
+  "body": "Sea of Sorrow is out now and free for every Silksong owner on PC, Switch, Switch 2, PlayStation and Xbox. New Crest, new tools, new bosses. Update to v1.1.33182 first."
+ },
+ "photo": "https://www.gematsu.com/wp-content/uploads/2025/12/Hollow-Knight-Silksong-Expansion_12-15-25.jpg",
+ "images": [
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/2ebe4dc35ad33ad86b672f7cf9faed44c9b1668e/ss_2ebe4dc35ad33ad86b672f7cf9faed44c9b1668e.1920x1080.jpg",
+  "https://clan.fastly.steamstatic.com/images/34523478/9cef97c77dfc5e75368562c4c25333922512e37e.png",
+  "https://clan.fastly.steamstatic.com/images/34523478/718fbf0e6483ab7ad98082813f8cf59be57ce3df.png",
+  "https://clan.fastly.steamstatic.com/images/34523478/f83ae20e254bf7f756bf85eb7b4ddd515b958c33.png"
+ ],
+ "seconds": 15
+}

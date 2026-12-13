@@ -1,0 +1,70 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  :root{
+    --accent: {{ b.accent }}; --accent-text: {{ b.accent_text }};
+    --bg: {{ b.bg_dark }}; --mid: {{ b.bg_mid }};
+    --text: {{ b.text }}; --muted: {{ b.muted }};
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);
+    font-family:'{{ b.font_family }}','Inter','DejaVu Sans',sans-serif;color:var(--text)}
+  .frame{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--bg)}
+
+  /* 1. photo on top */
+  .photo{position:absolute;left:0;top:0;width:1080px;height:{{ L.photo_h }}px;
+    background-image:url('{{ photo }}');background-size:cover;background-position:center}
+  .photo:after{content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(0,0,0,.28) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 72%,rgba(11,13,18,.85) 100%)}
+
+  /* 2. one block of info */
+  .info{position:absolute;left:0;top:{{ L.photo_h }}px;width:1080px;height:{{ L.info_h }}px;
+    background:var(--bg);border-top:8px solid var(--accent);
+    padding:74px 64px 40px 64px;display:flex;flex-direction:column;justify-content:center}
+  .tag{position:absolute;left:64px;top:-32px;background:var(--accent);color:var(--accent-text);
+    font-weight:900;font-size:30px;letter-spacing:.08em;padding:12px 22px;border-radius:8px;text-transform:uppercase;
+    box-shadow:0 6px 24px rgba(0,0,0,.45)}
+  .brand{position:absolute;right:64px;top:-26px;font-weight:800;letter-spacing:.14em;font-size:24px;
+    text-transform:uppercase;background:rgba(11,13,18,.82);padding:10px 16px;border-radius:8px}
+  h1{font-size:{{ hsize }}px;font-weight:900;line-height:1.06;letter-spacing:-.01em;text-wrap:balance}
+  h1 em{font-style:normal;color:var(--accent)}
+  p{margin-top:24px;font-size:{{ bsize }}px;line-height:1.32;color:#D9DEE8;font-weight:500;padding-right:56px}
+  p em{font-style:normal;color:var(--accent);font-weight:800}
+
+  /* 3. video slot at the bottom (filled by ffmpeg) */
+  .slot{position:absolute;left:0;top:{{ L.video_y }}px;width:1080px;height:{{ L.video_h }}px;background:#000}
+  .foot{position:absolute;left:0;top:{{ L.foot_y }}px;width:1080px;height:{{ 1920 - L.foot_y }}px;
+    padding:30px 64px 0 64px;display:flex;justify-content:space-between;align-items:flex-start;
+    font-size:26px;font-weight:600;color:var(--muted)}
+  .foot .handle{color:var(--text);font-weight:800}
+  .foot .src{text-align:right;max-width:640px;line-height:1.35}
+</style></head>
+<body>
+<div class="frame">
+  <div class="photo"></div>
+  <div class="info" id="info">
+    <div class="tag">{{ kicker }}</div>
+    <div class="brand">{{ b.name }}</div>
+    <h1 id="h">{{ headline }}</h1>
+    {% if body %}<p id="p">{{ body }}</p>{% endif %}
+  </div>
+  <div class="slot"></div>
+  <div class="foot">
+    <div class="handle">{{ b.handle }}</div>
+    <div class="src">{{ footer }}</div>
+  </div>
+</div>
+<script>
+  // Shrink the text until the info block fits; never let it spill into the video.
+  (function(){
+    const box = document.getElementById('info'), h = document.getElementById('h'), p = document.getElementById('p');
+    let hs = parseFloat(getComputedStyle(h).fontSize), bs = p ? parseFloat(getComputedStyle(p).fontSize) : 0;
+    for (let i = 0; i < 40 && box.scrollHeight > box.clientHeight + 1; i++) {
+      if (hs > 50) { hs -= 3; h.style.fontSize = hs + 'px'; }
+      if (p && bs > 28) { bs -= 1.5; p.style.fontSize = bs + 'px'; }
+      if (hs <= 50 && bs <= 28) break;
+    }
+    document.body.dataset.overflow = box.scrollHeight > box.clientHeight + 1 ? '1' : '0';
+  })();
+</script>
+</body></html>
