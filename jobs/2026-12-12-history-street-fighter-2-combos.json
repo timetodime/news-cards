@@ -1,0 +1,33 @@
+{
+  "story": {
+    "sources": [
+      {"name": "Capcom IR", "url": "capcom.co.jp/ir - Platinum Titles (SNES SF II 6.3M)"},
+      {"name": "Wikipedia", "url": "Street Fighter II (cites Edge, 2002); Super SF II"},
+      {"name": "Game Informer", "url": "gameinformer.com - The History of Street Fighter"},
+      {"name": "Game Developer", "url": "gamedeveloper.com - SF II designer on cancels (2013)"},
+      {"name": "shmuplations", "url": "shmuplations.com - 1991 SF II developer interview"}
+    ]
+  },
+  "script": {
+    "headline": "Combos were never part of the plan",
+    "kicker": "FUN FACT",
+    "cover_subtext": "How Street Fighter II stumbled into the move that defines fighting games",
+    "slides": [
+      {"headline": "1991: enter Street Fighter II", "body": "Capcom's arcade fighter arrived with eight playable World Warriors. Stringing hits into combos was not part of the original plan."},
+      {"headline": "Spotted during a bug check", "body": "Producer Noritaka Funamizu said he was testing the car-smashing bonus stage when he saw precise timing could sneak in a second hit."},
+      {"headline": "Left in as a secret", "body": "He thought the timing was too hard for anyone to make real use of it, so the team left it in as a hidden feature."},
+      {"headline": "Bug or feature?", "body": "Designer Akira Nishitani says easier special-move inputs let them follow normal hits. Nobody expected it, but \"I wouldn't call it a bug.\""},
+      {"headline": "The accident gets scored", "body": "By 1993, Super Street Fighter II was tracking players' combos and paying out bonus points for them."},
+      {"headline": "Why it still matters", "body": "Combos became standard in fighting games, and SF II alone sold 6.3 million copies on SNES, per Capcom. What's your go-to combo?"}
+    ]
+  },
+  "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/586200/ss_5bc5867b0315072ec03ee98a22b8f6c61cbcce70.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/586200/ss_59e2a0a9b795daa662ff0aeeb3b241648120116c.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/586200/ss_4c7a03727337b0dc39f13d823fe135c7db3b2b43.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/586200/ss_23514c0ab2b463aac9c2e0e74b95275c73ccc206.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/586200/ss_6b666b8110403797f2afb75efe1ad08be2df3188.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/586200/ss_9f62b5f1573d20f0eb4703c2bf9a56b95a9faa8e.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/586200/ss_ed6635cf1013e67318eabf3cf1d09e831b4ba8ef.1920x1080.jpg"
+  ]
+}
