@@ -1,10 +1,26 @@
 {
  "story": {
   "sources": [
-   {"name": "Wikipedia", "url": "en.wikipedia.org - The Legend of Zelda: The Wind Waker (JP release Dec 13, 2002; Famitsu perfect score; 'Celda')"},
-   {"name": "Time Extension", "url": "timeextension.com - The most divisive Zelda is now 20 years old (JP launch Dec 13, 2002; Space World 2001 reveal)"},
-   {"name": "Nintendo Wire", "url": "nintendowire.com - Happy 20th anniversary to The Legend of Zelda: The Wind Waker (Dec 13, 2002)"},
-   {"name": "Nintendo World Report", "url": "nintendoworldreport.com - Zelda: Kaze no Takuto reviewed in Famitsu (10/10/10/10, 4th perfect score, Dec 10, 2002)"}
+   {
+    "name": "Wikipedia",
+    "url": "en.wikipedia.org - The Legend of Zelda: The Wind Waker (JP release Dec 13, 2002; Famitsu perfect score; 'Celda')"
+   },
+   {
+    "name": "Time Extension",
+    "url": "timeextension.com - The most divisive Zelda is now 20 years old (JP launch Dec 13, 2002; Space World 2001 reveal)"
+   },
+   {
+    "name": "Nintendo Wire",
+    "url": "nintendowire.com - Happy 20th anniversary to The Legend of Zelda: The Wind Waker (Dec 13, 2002)"
+   },
+   {
+    "name": "Nintendo World Report",
+    "url": "nintendoworldreport.com - Zelda: Kaze no Takuto reviewed in Famitsu (10/10/10/10, 4th perfect score, Dec 10, 2002)"
+   },
+   {
+    "name": "Nintendo (via Gematsu)",
+    "url": "gematsu.com - official Wind Waker HD screenshots (Nintendo press release, Jun 11, 2013)"
+   }
   ]
  },
  "script": {
@@ -12,15 +28,13 @@
   "tag": "Zelda: The Wind Waker",
   "body": "Zelda: The Wind Waker hit GameCube in Japan on Dec 13, 2002. Fans mocked its cel-shaded look as \"Celda\" after the 2001 reveal, but Famitsu gave it a *perfect 40/40*, only the 4th game ever."
  },
- "photo": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/wiiu_14/SI_WiiU_TheLegendofZeldaTheWindWakerHD_image1600w.jpg",
+ "photo": "https://www.gematsu.com/wp-content/uploads/2013/06/zp-238872_The-Legend-of-Zelda-The-Wind-Waker-HD_2013_06-11-13_001.jpg",
  "images": [
-  "https://www.zeldadungeon.net/wp-content/uploads/2013/06/WiiU_ZeldaWW_scrn01_E3.png",
-  "https://www.zeldadungeon.net/wp-content/uploads/2013/06/WiiU_ZeldaWW_scrn05_E3.png",
-  "https://www.zeldadungeon.net/wp-content/uploads/2013/06/WiiU_ZeldaWW_scrn08_E3.png",
-  "https://images.nintendolife.com/fbc9737a5fac5/zelda-the-wind-waker.1280x.jpg",
-  "https://www.zeldadungeon.net/wp-content/uploads/2013/06/WiiU_ZeldaWW_scrn02_E3-640x360.png"
+  "https://www.gematsu.com/wp-content/uploads/2013/06/zp-238877_The-Legend-of-Zelda-The-Wind-Waker-HD_2013_06-11-13_004.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2013/06/zp-238876_The-Legend-of-Zelda-The-Wind-Waker-HD_2013_06-11-13_007.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2013/06/zp-238882_The-Legend-of-Zelda-The-Wind-Waker-HD_2013_06-11-13_010.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2013/06/zp-238873_The-Legend-of-Zelda-The-Wind-Waker-HD_2013_06-11-13_013.jpg"
  ],
- "video": {"url": "https://www.youtube.com/watch?v=kmWn-ZOvtkU", "rights": "official-trailer"},
  "music": "epic",
  "seconds": 15
 }
