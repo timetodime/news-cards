@@ -1,12 +1,13 @@
-# Reels (short-form video): used by ALL four daily runs
+# Reels (short-form video): used by ALL six daily runs
 
-From 2026-12-13 every run makes one 9:16 reel instead of a card carousel: news batch 1 (10:00 AM), news batch 2 (1:00 PM), history / fun fact afternoon (3:00 PM) and evening (6:00 PM).
+From 2026-12-13 every run makes one 9:16 reel instead of a card carousel. Six a day: news 8:00 AM, 10:00 AM, 1:00 PM and 8:30 PM; history / fun fact 3:00 PM and 6:00 PM.
 Read playbook/common.md first: story/fact verification, the 2-source rule, time slots, channel IDs and state/posted.json all still apply. Then news.md or history.md for how to pick the topic.
 
 ## What it looks like (matches the owner's reference, GAMES.GG style)
 - Top (0-820 px): one official photo. On it, a BIG condensed all-caps headline (Anton font) and a yellow tag box under it (usually the game's name).
-- A rounded white card sits on the seam between photo and video: yellow header bar "DIME PLAYS GAMES", then the story in bold dark text (2-3 sentences). Footage credit in small grey text at the bottom of the card.
-- Bottom (820-1920 px): official trailer footage of the game with its own sound (fades in/out). If no footage can be had, a slow pan/zoom over 2-4 official screenshots instead.
+- A rounded white card sits on the seam between photo and video: yellow header bar "DIME PLAYS GAMES" (Orbitron font), then the story in bold dark text (2-3 sentences). Footage credit in small grey text at the bottom of the card.
+- Bottom (820-1920 px): official trailer footage of the game. If no footage can be had, a slow pan/zoom over 2-4 official screenshots instead.
+- Sound: a background music track that fits the vibe of the story (built into the video, see Music), with the trailer's own sound mixed in quietly underneath.
 
 ## On-screen copy
 - headline: the hook in 2-4 words, 22 characters max, shown in caps: a number, deadline, stake or bold claim. Examples: "570,000 PLAYERS", "FREE THIS WEEK", "DELAYED TO 2027", "22 YEARS AGO TODAY", "IT WAS A BUG". Follow anthropic-skills:gaming-news-carousel-hooks (slide 1 rules) for what makes a strong hook.
@@ -23,6 +24,16 @@ Order of preference:
 - Leave out "start" and the renderer picks the liveliest stretch of the trailer (skips logos and end cards). Set "start" ("1:05") only if you know a better moment from the trailer's description or chapters. "duration" defaults to "seconds" (15).
 - If the footage fails, the reel still renders with screenshots (manifest video_source "stills", clip_error says why). That is fine; say so in the report.
 
+## Music (pick a vibe for every reel)
+The repo has a library of original instrumental tracks made with Eleven Music on the owner's paid ElevenLabs plan (licensed for organic social posts, not for paid ads). Set "music" in the job to the vibe that fits the story; the renderer picks a track of that vibe and mixes it in:
+- "hype": big numbers and records, player counts, launches, release dates, esports, shooters, sports games.
+- "epic": AAA reveals and big trailers, fantasy / action RPGs, huge expansions, legendary-game anniversaries.
+- "chill": cozy and indie games, life sims, quality-of-life patches, sales and discounts, calm news.
+- "dark": horror and survival games, delays, layoffs, studio closures, shutdowns, controversies.
+- "retro": history posts about classic games (8/16-bit, arcade, early 3D), remasters of old games, console launch anniversaries.
+- "fun": fun facts and quirky stories, platformers, party / family games, free games and freebies.
+"footage_volume" (default 0.15) is how loud the trailer's own sound plays under the music; set 0 to mute it (e.g. trailer with a vocal song), or set "music":"none" and "footage_volume":1 only when the trailer's own audio IS the point (a reveal trailer people want to hear). Never add music from anywhere else.
+
 ## Job file -> reel
 Write reels/<YYYY-MM-DD>-<kind>-<short-slug>.json (kind = news or history), commit and push to main. The "Render news reels" Action (about 1-4 min) renders the MP4, attaches it to the `reels` GitHub release and commits reels-out/<slug>.json (manifest) plus reels-out/<slug>.jpg (preview frame). Poll with `git pull` until the manifest appears (up to 8 min; `gh run list -R timetodime/news-cards -L 3`).
 {"story":{"sources":[{"name":"Outlet","url":"short-url-text"}]},
@@ -30,6 +41,7 @@ Write reels/<YYYY-MM-DD>-<kind>-<short-slug>.json (kind = news or history), comm
  "photo":"https://direct-url-of-the-best-official-key-art",
  "images":["https://official-screenshot-1","https://official-screenshot-2","https://official-screenshot-3"],
  "video":{"steam_appid":2694490},
+ "music":"hype",
  "seconds":15}
 - photo: landscape official key art or screenshot, as large as possible (sourcing rules in common.md "Images"). It is cropped to 1080x820 and the headline sits on its upper half, so pick art with the subject in the middle and not too busy at the top.
 - images: 2-4 DIFFERENT official screenshots (not the photo again). Only used if the footage fails, but always include them.
@@ -42,10 +54,10 @@ If the reel fails twice, fall back to a normal card carousel for this slot (jobs
 ## Buffer posts for a reel
 1. upload_asset with url = the manifest "url" (name "<slug>.mp4"). If status is "processing", poll list_assets every ~20 s until "ready" (up to 5 min). If it fails, retry once, then fall back to the carousel.
 2. Create 3 posts (Instagram, Facebook, TikTok), mode customScheduled, the run's identical dueAt from common.md "Posting time slots", saveToDraft false, assets [{"video":{"id":"<asset id>"}}]:
-   - Instagram dimeplaysgames 6b1637285ead0a865d3e7d17: schedulingType "notification" (the owner can swap in a trending sound in the app before posting), metadata {"instagram":{"type":"reel","shouldShareToFeed":true,"isAiGenerated":true}}. Caption: hook restated, 2 short lines of detail, the take, a question, 4-6 hashtags.
+   - Instagram dimeplaysgames 6b1637285ead0a865d3e7d17: schedulingType "automatic", metadata {"instagram":{"type":"reel","shouldShareToFeed":true,"isAiGenerated":true}}. Caption: hook restated, 2 short lines of detail, the take, a question, 4-6 hashtags.
    - Facebook Dime MLB 6b1636495ead0a865d3e769b: schedulingType "automatic", metadata {"facebook":{"type":"reel"}}. 2-3 conversational sentences ending with a question, no hashtags.
-   - TikTok time_to_dime 67c2d2f73b85969eafd66ccf: schedulingType "notification", metadata {"tiktok":{"title":"<under 90 chars>"}}. Short caption + question + 2-3 hashtags.
+   - TikTok time_to_dime 67c2d2f73b85969eafd66ccf: schedulingType "automatic", metadata {"tiktok":{"title":"<under 90 chars>"}}. Short caption + question + 2-3 hashtags.
    Never write identical captions across platforms. When video_source is "footage", end every caption with the credit line (e.g. "Footage: Team Cherry"). Credit the outlets in the caption ("via PC Gamer, Gematsu").
-3. Check each returned post: status scheduled, identical dueAt, Instagram and TikTok schedulingType "notification", Facebook "automatic" (edit_post back if a reschedule reset it).
-4. Append {date, kind, format:"reel", slug, game, angle, slot, video_source, buffer:{instagram, facebook, tiktok}} to state/posted.json, commit, push.
-Final report (short): topic, what was verified, video_source (and trailer name), Buffer post IDs and scheduled times, anything weak.
+3. Check each returned post: status scheduled, identical dueAt, schedulingType "automatic" on all three.
+4. Append {date, kind, format:"reel", slug, game, angle, slot, video_source, music, buffer:{instagram, facebook, tiktok}} to state/posted.json, commit, push.
+Final report (short): topic, what was verified, video_source (and trailer name), music vibe/track, Buffer post IDs and scheduled times, anything weak.

@@ -1,6 +1,6 @@
 # Dime Plays Games: daily carousel playbook (shared rules)
 
-FORMAT NOTE (from 2026-12-13): ALL runs (news and history / fun fact) now make a 9:16 reel instead of a carousel: follow playbook/reel.md (it overrides the carousel-specific parts below: job file, cards, Buffer post format). Carousels are only the fallback when a reel fails twice.
+FORMAT NOTE (from 2026-12-13): ALL six daily runs (4 news + 2 history / fun fact) make a 9:16 reel with built-in background music instead of a carousel, and reels auto-publish on every channel: follow playbook/reel.md (it overrides the carousel-specific parts below: job file, cards, Buffer post format, schedulingType). Carousels are only the fallback when a reel fails twice.
 
 Goal: one 4:5 photo-background carousel per run, SCHEDULED IN BUFFER AT A FIXED BATCH TIME (see "Posting time slots" below), the same moment on every channel. Never use shareNow. These go live without human review, so the verification rules below are strict: if a story or fact cannot be verified in 2 sources, pick another or leave the post as a DRAFT (saveToDraft true) and say why in the report.
 
@@ -29,19 +29,22 @@ Order of preference: Steam store art/screenshots (WebSearch the Steam page, WebF
 
 ## Posting time slots (America/Los_Angeles)
 Every channel in a batch publishes at the SAME moment. Create all of the batch's posts with mode customScheduled and one identical dueAt (never addToQueue, never shareNow). This overrides any task prompt that says addToQueue or "next slots".
+- News early: 8:00 AM
 - News batch 1: 10:00 AM
 - News batch 2: 1:00 PM
 - History / fun fact, afternoon run: 3:00 PM
 - History / fun fact, evening run: 6:00 PM
-That is 4 reels a day: 2 news + 2 history / fun fact, each on its own slot.
+- News evening: 8:30 PM
+That is 6 reels a day: 4 news + 2 history / fun fact, each on its own slot.
 Build dueAt from get_account (timezone and currentTime): take the UTC offset from currentTime (-08:00 in winter PST, -07:00 in summer PDT), never assume it. Example: 2026-12-08T10:00:00-08:00.
 Picking the slot:
-- News: use the first of 10:00 AM / 1:00 PM that is at least 20 minutes in the future and not already used by another news batch (check Buffer list_posts for scheduled posts at that dueAt, and state/posted.json). If neither is left today, use 10:00 AM tomorrow.
+- News: use the slot the task prompt names. If it is less than 20 minutes away or already held by another post (check Buffer list_posts for scheduled posts at that dueAt, and state/posted.json), use the next free news slot today (8:00 AM, 10:00 AM, 1:00 PM, 8:30 PM) that is at least 20 minutes away; if none is left today, use 8:00 AM tomorrow.
+- Every news story must be clearly different from every other news story posted or scheduled today and yesterday evening (check state/posted.json and Buffer).
 - History / fun fact: the afternoon run uses 3:00 PM and the evening run uses 6:00 PM. The task prompt says which run it is (a prompt that only says "the history/fun fact slot is 3:00 PM" is the afternoon run). If the prompt does not say, use 3:00 PM when state/posted.json has no history entry for today and 6:00 PM when it already has one. Use that slot today if it is at least 20 minutes away; otherwise the next quarter hour at least 20 minutes away, identical on every channel, and say so in the report. Never reuse a slot that another batch already holds (check Buffer list_posts and state/posted.json).
 - Posts saved as drafts (story could not be verified) get no dueAt.
-- Instagram and TikTok both use schedulingType "notification": the reminder arrives at the batch time and the owner posts it by hand and adds a music track (Buffer cannot attach music to an auto-published Instagram carousel, and carousels only reach the Reels feed with a track). Facebook stays automatic.
+- Reels (all runs since 2026-12-13) auto-publish on every channel: schedulingType "automatic" for Instagram, Facebook and TikTok; the background music is built into the video (playbook/reel.md). Only a fallback card carousel still uses schedulingType "notification" for Instagram and TikTok (the owner adds a track by hand, because a carousel only reaches the Reels feed with music).
 
-## Buffer posts
+## Buffer posts (fallback card carousels only; reels use playbook/reel.md)
 X/Twitter has been removed as a channel. Do NOT write any X/Twitter copy or create any X post, in any run.
 After the cards exist, create 3 posts (Instagram, Facebook, TikTok) with mode customScheduled and the batch dueAt (NOT addToQueue), saveToDraft false, schedulingType automatic for Facebook only (Instagram and TikTok use "notification", see below), image URLs https://raw.githubusercontent.com/timetodime/news-cards/main/cards/<slug>/cardN.png:
 - Instagram dimeplaysgames 6b1637285ead0a865d3e7d17: use schedulingType "notification" (NOT automatic) with mode customScheduled and the same batch dueAt, so Buffer sends the owner a reminder and they add a music track in the Instagram app before posting (a carousel only shows in the Reels feed with music). All cards, metadata {"instagram":{"type":"post","shouldShareToFeed":true,"isAiGenerated":true}}; 2-4 sentence caption, a question, 4-6 hashtags.

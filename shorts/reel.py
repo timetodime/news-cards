@@ -18,6 +18,8 @@ Job file (reels/<slug>.json):
                  "start": "0:42", "duration": 15,             # optional; without start a lively stretch is picked
                  "rights": "official-trailer",                # default for steam_appid
                  "credit": "Footage: Grinding Gear Games"},   # optional; Steam fills in the publisher
+      "music": "hype",          # background music vibe: hype | epic | chill | dark | retro | fun (or a track id, or "none")
+      "footage_volume": 0.15,   # optional: trailer sound level under the music (0 = mute, 1 = full when music is "none")
       "seconds": 15
     }
 
@@ -128,10 +130,10 @@ def render_overlay(job: dict, photo: Path, dst: Path) -> dict:
     body = sc.get("body") or sc.get("cover_subtext") or ""
     n = len(headline)
     hsize = 150 if n <= 12 else 132 if n <= 18 else 116 if n <= 26 else 100
-    anton = "data:font/ttf;base64," + base64.b64encode((HERE / "fonts" / "Anton-Regular.ttf").read_bytes()).decode()
+    font = lambda f: "data:font/ttf;base64," + base64.b64encode((HERE / "fonts" / f).read_bytes()).decode()
     env = Environment(loader=FileSystemLoader(str(HERE / "templates")), autoescape=True)
     html = env.get_template("reel.html").render(
-        b=b, L=L, anton=anton, photo=data_uri(photo, (W, L["photo_h"])), headline=headline, tag=tag,
+        b=b, L=L, anton=font("Anton-Regular.ttf"), orbitron=font("Orbitron.ttf"), photo=data_uri(photo, (W, L["photo_h"])), headline=headline, tag=tag,
         body=Markup(mark(body)), credit=(job.get("_credit") or "").strip(), hsize=hsize, tsize=60, bsize=44)
     with sync_playwright() as p:
         exe = os.environ.get("CHROME_PATH") or None
@@ -252,6 +254,36 @@ def get_footage(v: dict, tmp: Path, want: float, res: dict):
     return media, start, dur, meta["has_audio"], credit
 
 
+# ------------------------------------------------------------------ background music
+MUSIC_DIR = HERE / "music"
+MUSIC_VOLUME_FOOTAGE = 0.15   # trailer sound under the music (sound effects texture, no clashing score)
+
+
+def pick_music(choice, slug: str, res: dict):
+    """choice: a vibe ("hype"), a track id ("hype-2"), "none", or empty (-> hype). Returns (path, start) or None."""
+    if str(choice or "").lower() in ("none", "off", "false"):
+        return None
+    try:
+        lib = json.loads((MUSIC_DIR / "library.json").read_text())["tracks"]
+    except Exception as e:
+        res["warnings"].append(f"music library missing: {e}")
+        return None
+    want = str(choice or "hype").lower().strip()
+    exact = [t for t in lib if t["id"] == want]
+    pool = exact or [t for t in lib if t["vibe"] == want]
+    if not pool:
+        res["warnings"].append(f"unknown music '{want}', used hype")
+        pool = [t for t in lib if t["vibe"] == "hype"] or lib
+    import hashlib
+    t = pool[int(hashlib.sha1(slug.encode()).hexdigest(), 16) % len(pool)]
+    path = MUSIC_DIR / t["file"]
+    if not path.is_file():
+        res["warnings"].append(f"music file missing: {t['file']}")
+        return None
+    res.update(music=t["id"], music_vibe=t["vibe"])
+    return path, float(t.get("start", 0))
+
+
 # ------------------------------------------------------------------ bottom video from stills
 def ease(t: float) -> float:
     return t * t * (3 - 2 * t)
@@ -300,7 +332,7 @@ def stills_frames(paths: list[Path], seconds: float):
 
 # ------------------------------------------------------------------ compose
 def compose(overlay: Path, dst: Path, seconds: float, media: Path | None, start: float,
-            has_audio: bool, stills: list[Path] | None):
+            has_audio: bool, stills: list[Path] | None, music=None, footage_volume: float | None = None):
     cmd = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error"]
     if media:
         cmd += ["-ss", clips.num(start), "-i", str(media)]
@@ -308,13 +340,25 @@ def compose(overlay: Path, dst: Path, seconds: float, media: Path | None, start:
         cmd += ["-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{SLOT[0]}x{SLOT[1]}", "-r", str(FPS), "-i", "-"]
     cmd += ["-loop", "1", "-framerate", str(FPS), "-i", str(overlay),
             "-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
+    if music:
+        cmd += ["-ss", clips.num(music[1]), "-i", str(music[0])]
     fc = (f"[0:v]fps={FPS},scale={SLOT[0]}:{SLOT[1]}:force_original_aspect_ratio=increase:flags=lanczos,"
           f"crop={SLOT[0]}:{SLOT[1]},setsar=1,pad={W}:{H}:0:{SLOT_Y}:black[bg];"
           f"[bg][1:v]overlay=0:0:shortest=1,format=yuv420p[v]")
-    if media and has_audio:
-        fo = max(0.0, seconds - 0.8)
-        fc += (f";[0:a:0]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100,"
-               f"afade=t=in:d=0.3,afade=t=out:st={fo:.2f}:d=0.8[a]")
+    fo = max(0.0, seconds - 1.0)
+    fades = f"afade=t=in:d=0.25,afade=t=out:st={fo:.2f}:d=1.0"
+    vol = footage_volume if footage_volume is not None else (MUSIC_VOLUME_FOOTAGE if music else 1.0)
+    use_footage = bool(media and has_audio and vol > 0)
+    if music and use_footage:
+        fc += (f";[3:a:0]loudnorm=I=-15:TP=-1.5:LRA=11,aresample=44100,aformat=channel_layouts=stereo[m];"
+               f"[0:a:0]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100,aformat=channel_layouts=stereo,volume={vol:.3f}[f];"
+               f"[m][f]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.89,{fades}[a]")
+        amap = "[a]"
+    elif music:
+        fc += f";[3:a:0]loudnorm=I=-15:TP=-1.5:LRA=11,aresample=44100,aformat=channel_layouts=stereo,{fades}[a]"
+        amap = "[a]"
+    elif use_footage:
+        fc += (f";[0:a:0]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100,volume={min(vol, 1.0):.3f},{fades}[a]")
         amap = "[a]"
     else:
         amap = "2:a"
@@ -409,15 +453,18 @@ def main() -> int:
         o = render_overlay(job, photo, overlay)
         if o["overflow"]:
             res["warnings"].append("text still too long after shrinking: shorten 'headline' or 'body'")
-        log(f"  compose {seconds:g}s ({res['video_source']})")
+        music = pick_music(job.get("music"), slug, res)
+        log(f"  compose {seconds:g}s ({res['video_source']}, music {res.get('music', 'none')})")
         fname = f"{slug}.mp4"
         dst = outdir / fname
-        compose(overlay, dst, seconds, media, start, has_audio, stills)
+        fv = job.get("footage_volume")
+        compose(overlay, dst, seconds, media, start, has_audio, stills, music,
+                float(fv) if fv is not None else None)
         out = clips.probe(dst)
         preview(dst, mdir / f"{slug}.jpg", min(3.0, out["duration"] / 2))
         res.update(status="ok", file=fname, url=public_url(fname), duration=round(out["duration"], 2),
                    width=out["width"], height=out["height"], bytes=dst.stat().st_size,
-                   has_audio=bool(media and has_audio), preview=f"{mdir.name}/{slug}.jpg")
+                   has_audio=bool(music or (media and has_audio)), preview=f"{mdir.name}/{slug}.jpg")
         log(f"  ok {out['duration']:.1f}s {dst.stat().st_size / 1e6:.1f} MB -> {dst}")
     except Exception as e:
         res["error"] = f"{type(e).__name__}: {e}"
