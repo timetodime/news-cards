@@ -54,7 +54,7 @@ If the reel fails twice, fall back to a normal card carousel for this slot (jobs
 ## Buffer posts for a reel
 1. upload_asset with url = the manifest "url" (name "<slug>.mp4"). If status is "processing", poll list_assets every ~20 s until "ready" (up to 5 min). If it fails, retry once, then fall back to the carousel.
 2. Create 3 posts (Instagram, Facebook, TikTok), mode customScheduled, the run's identical dueAt from common.md "Posting time slots", saveToDraft false, assets [{"video":{"id":"<asset id>"}}]:
-   - Instagram dimeplaysgames 6b1637285ead0a865d3e7d17: schedulingType "automatic", metadata {"instagram":{"type":"reel","shouldShareToFeed":true,"isAiGenerated":true}}. Caption: hook restated, 2 short lines of detail, the take, a question, 4-6 hashtags.
+   - Instagram dimeplaysgames 6b1637285ead0a865d3e7d17: schedulingType "automatic", metadata {"instagram":{"type":"reel","shouldShareToFeed":true,"isAiGenerated":false}} (isAiGenerated must be false: the owner sets the AI label himself in the Instagram app after the post goes live). Caption: hook restated, 2 short lines of detail, the take, a question, 4-6 hashtags.
    - Facebook Dime MLB 6b1636495ead0a865d3e769b: schedulingType "automatic", metadata {"facebook":{"type":"reel"}}. 2-3 conversational sentences ending with a question, no hashtags.
    - TikTok time_to_dime 67c2d2f73b85969eafd66ccf: schedulingType "automatic", metadata {"tiktok":{"title":"<under 90 chars>"}}. Short caption + question + 2-3 hashtags.
    Never write identical captions across platforms. When video_source is "footage", end every caption with the credit line (e.g. "Footage: Team Cherry"). Credit the outlets in the caption ("via PC Gamer, Gematsu").
