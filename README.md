@@ -5,8 +5,8 @@ Daily Dime Plays Games content pipeline. Agents write job files, GitHub Actions 
 ## Card carousels
 `jobs/<slug>.json` -> `.github/workflows/render.yml` -> `cards/<slug>/cardN.png`. See `playbook/common.md`, `news.md`, `history.md`.
 
-## News reels (news runs use these)
-`reels/<slug>.json` -> `.github/workflows/reel.yml` (`shorts/reel.py`) -> 9:16 MP4 on the `reels` release + `reels-out/<slug>.json` manifest and `.jpg` preview. Photo on top, one block of info, video at the bottom. See `playbook/reel.md`.
+## Reels (all four daily runs use these)
+`reels/<slug>.json` -> `.github/workflows/reel.yml` (`shorts/reel.py`) -> 9:16 MP4 on the `reels` release + `reels-out/<slug>.json` manifest and `.jpg` preview. Photo with a big headline on top, rounded info card, official trailer footage at the bottom (Steam store trailer by app id, or an official link). See `playbook/reel.md`. Headline font: Anton (SIL OFL, `shorts/fonts/OFL.txt`).
 
 ## Short-form video clips
 `videos/<slug>.json` -> `.github/workflows/clips.yml` -> 9:16 MP4s on the `clips` release + `clips/<slug>.json` manifest. See `playbook/shorts.md`.

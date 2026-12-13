@@ -313,7 +313,8 @@ def compose(overlay: Path, dst: Path, seconds: float, media: Path | None, start:
           f"[bg][1:v]overlay=0:0:shortest=1,format=yuv420p[v]")
     if media and has_audio:
         fo = max(0.0, seconds - 0.8)
-        fc += f";[0:a:0]afade=t=in:d=0.3,afade=t=out:st={fo:.2f}:d=0.8[a]"
+        fc += (f";[0:a:0]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100,"
+               f"afade=t=in:d=0.3,afade=t=out:st={fo:.2f}:d=0.8[a]")
         amap = "[a]"
     else:
         amap = "2:a"
