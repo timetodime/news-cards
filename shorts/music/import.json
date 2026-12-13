@@ -1,0 +1,16 @@
+{
+ "tracks": [
+  {
+   "id": "chill-1",
+   "vibe": "chill",
+   "url": "https://elevenlabsusercontent.com/database/workspace/36c2336acc1746cd876d0c18b8c2fdf5/content_generation/RhSvUgSOeWr9O9Qir7WZ/RlLnOYHEt8uKlQ0powWU/content.mp3?Expires=1797152400&KeyName=assets-cdn-key-1&Signature=PneXXhnhZ_4ABhXwOSknUFNt8WE=",
+   "prompt": "Relaxed lo-fi hip hop beat with vinyl crackle, mellow electric piano and a laid-back groove, 85 BPM"
+  },
+  {
+   "id": "dark-2",
+   "vibe": "dark",
+   "url": "https://elevenlabsusercontent.com/database/workspace/36c2336acc1746cd876d0c18b8c2fdf5/content_generation/gftCf4TPdzaa57zHOMna/5SJN1aDMIaSWHcp1HLXq/content.mp3?Expires=1797152400&KeyName=assets-cdn-key-1&Signature=NePAlAqAQDHAHUW3patO0dbkjvE=",
+   "prompt": "Dark tense synth score with pulsing low bass, eerie pads and ticking percussion, 100 BPM"
+  }
+ ]
+}
