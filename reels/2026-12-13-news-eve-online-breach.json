@@ -1,0 +1,35 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "EVE Online (official)",
+    "url": "eveonline.com - Important EVE Online Security Update, 11 December 2026"
+   },
+   {
+    "name": "Massively OP",
+    "url": "massivelyop.com - EVE Online and EVE Vanguard alert players to a security breach"
+   },
+   {
+    "name": "PC Gamer",
+    "url": "pcgamer.com - EVE Online suffers data breach, community worries for spy networks"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Alts can be linked",
+  "tag": "EVE Online",
+  "body": "An attacker scraped EVE Online account data on Dec 5: emails, usernames and character names, plus real names and birth dates on some pre-2019 accounts. Passwords and payment info are safe. *Turn on 2FA* now."
+ },
+ "photo": "https://images.ctfassets.net/7lhcm73ukv5p/1WJs2V6tAIfgPZYphQv9aG/eddfae7640b38801bfc5cd8e6649e602/Screenshot_NoCopy_NoLogo_1920x1080.jpg?fm=jpg&w=1920",
+ "images": [
+  "https://images.ctfassets.net/7lhcm73ukv5p/6USmE3v2r7qwYJRrWi3yXD/4c6eacefe70c99385a4e26e941bc080d/Screenshot_Copy_1920x1080.jpg?fm=jpg&w=1920",
+  "https://images.ctfassets.net/7lhcm73ukv5p/VHFJF5jGCwpIKKER7FQYY/49087bf758b5ebb13519d8cea6f61365/Screenshot-Copy_1920x1080.jpg?fm=jpg&w=1920",
+  "https://images.ctfassets.net/7lhcm73ukv5p/7152GoC5temctTgwJ8K5su/173d16b13a0ccd00a208f7a9f29b3919/Screenshot__1920x1080.jpg?fm=jpg&w=1920",
+  "https://images.ctfassets.net/7lhcm73ukv5p/4K4q8BjM6dwLpcSzsvU8oc/752163d3ba646c674a2de7ad596f8dd6/Screenshot_Copy_3840x2160.jpg?fm=jpg&w=1920"
+ ],
+ "video": {
+  "steam_appid": 8500
+ },
+ "music": "dark",
+ "seconds": 15
+}
