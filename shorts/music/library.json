@@ -1,0 +1,85 @@
+{
+ "source": "Eleven Music (ElevenLabs), generated on the owner's paid plan; organic social use only",
+ "tracks": [
+  {
+   "id": "chill-2",
+   "vibe": "chill",
+   "file": "chill-2.mp3",
+   "duration": 40.0,
+   "start": 0.0,
+   "prompt": "Relaxed lo-fi hip hop beat with vinyl crackle, mellow electric piano and a laid-back groove, 85 BPM"
+  },
+  {
+   "id": "dark-1",
+   "vibe": "dark",
+   "file": "dark-1.mp3",
+   "duration": 40.0,
+   "start": 0.0,
+   "prompt": "Dark tense synth score with pulsing low bass, eerie pads and ticking percussion, 100 BPM"
+  },
+  {
+   "id": "epic-1",
+   "vibe": "epic",
+   "file": "epic-1.mp3",
+   "duration": 40.0,
+   "start": 0.0,
+   "prompt": "Epic hybrid orchestral trailer music with taiko drums, soaring strings, brass hits and synth bass, 120 BPM"
+  },
+  {
+   "id": "epic-2",
+   "vibe": "epic",
+   "file": "epic-2.mp3",
+   "duration": 40.0,
+   "start": 0.0,
+   "prompt": "Epic hybrid orchestral trailer music with taiko drums, soaring strings, brass hits and synth bass, 120 BPM"
+  },
+  {
+   "id": "fun-1",
+   "vibe": "fun",
+   "file": "fun-1.mp3",
+   "duration": 40.0,
+   "start": 0.0,
+   "prompt": "Bright playful funk-pop groove with slap bass, wah guitar, handclaps and a synth hook, 115 BPM"
+  },
+  {
+   "id": "fun-2",
+   "vibe": "fun",
+   "file": "fun-2.mp3",
+   "duration": 40.0,
+   "start": 0.0,
+   "prompt": "Bright playful funk-pop groove with slap bass, wah guitar, handclaps and a synth hook, 115 BPM"
+  },
+  {
+   "id": "hype-1",
+   "vibe": "hype",
+   "file": "hype-1.mp3",
+   "duration": 40.0,
+   "start": 0.0,
+   "prompt": "High-energy modern trap beat with punchy 808 bass, crisp rolling hi-hats and bright synth stabs, 140 BPM"
+  },
+  {
+   "id": "hype-2",
+   "vibe": "hype",
+   "file": "hype-2.mp3",
+   "duration": 40.0,
+   "start": 0.0,
+   "prompt": "High-energy modern trap beat with punchy 808 bass, crisp rolling hi-hats and bright synth stabs, 140 BPM"
+  },
+  {
+   "id": "retro-1",
+   "vibe": "retro",
+   "file": "retro-1.mp3",
+   "duration": 40.0,
+   "start": 0.0,
+   "prompt": "Upbeat 8-bit chiptune with square-wave lead, bouncy arpeggios and retro drums, 150 BPM"
+  },
+  {
+   "id": "retro-2",
+   "vibe": "retro",
+   "file": "retro-2.mp3",
+   "duration": 40.0,
+   "start": 0.0,
+   "prompt": "Upbeat 8-bit chiptune with square-wave lead, bouncy arpeggios and retro drums, 150 BPM"
+  }
+ ]
+}
