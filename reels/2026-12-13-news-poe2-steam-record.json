@@ -1,0 +1,26 @@
+{
+ "story": {
+  "sources": [
+   {"name": "SteamDB", "url": "steamdb.info - Path of Exile 2 charts, all-time peak 629,372 (Dec 12, 2026)"},
+   {"name": "Steam (Grinding Gear Games)", "url": "store.steampowered.com - Path of Exile 2, Free To Play, released Dec 11, 2026"},
+   {"name": "GamesRadar+", "url": "gamesradar.com - Path of Exile 2's 1.0 free-to-play launch reaches almost 630,000 concurrent players on Steam"},
+   {"name": "MMOHuts", "url": "mmohuts.com - Path of Exile 2 hits new Steam peak after free-to-play launch"},
+   {"name": "GameFragger", "url": "gamefragger.com - PoE2 1.0 peaks at 573,331 Steam players on launch day"},
+   {"name": "Wccftech", "url": "wccftech.com - Path of Exile 2 director hopes to surpass 1 million Steam players at 1.0"}
+  ]
+ },
+ "script": {
+  "headline": "629,372 players",
+  "tag": "Path of Exile 2",
+  "body": "Path of Exile 2 left early access and went *free-to-play* on Dec 11. A day later it hit 629,372 players on Steam, beating its 2024 record of 578,569. PS5, Xbox and standalone players aren't counted."
+ },
+ "photo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/38d0e2e13e32f2f140fdda780b66fd02c850db76/library_hero_2x.jpg?t=1797031047",
+ "images": [
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257551408/9e555ce89e0de1b0d65f28b5521e0d6a2aa364ac/movie_full.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257512453/c935082be3f9a09769d60a607126c9f578650de1/movie_full.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257512436/983926585d6d0991e8ced2faf122308e08b7661d/movie_full.jpg"
+ ],
+ "video": {"steam_appid": 2694490},
+ "music": "hype",
+ "seconds": 15
+}
