@@ -1,28 +1,30 @@
 #!/usr/bin/env python3
-"""News reel: one 9:16 short-form video per story. Photo on top, one block of info, video at the bottom.
+"""Reel: one 9:16 short-form video per story (news AND history / fun fact runs).
+Photo on top with a big headline and a game tag, a rounded info card on the seam, trailer footage underneath.
 
     python shorts/reel.py reels/<slug>.json [--out dist] [--manifest-dir reels-out] [--local-images DIR]
 
 Job file (reels/<slug>.json):
     {
       "story":  {"sources": [{"name": "Outlet", "url": "short text"}]},
-      "script": {"kicker": "PATCH NOTES",
-                 "headline": "Silksong's free DLC pulled in *253,000* players",   # *word* = yellow
-                 "body": "2-3 short sentences with the facts that matter (<= ~260 chars)."},
-      "photo":  "https://... official key art for the top (optional, default images[0])",
-      "images": ["https://... official screenshots", "..."],   # used for the bottom video when there is no clip
-      "video":  {"url": "https://...", "start": "0:12", "duration": 14,       # optional real footage
-                 "rights": "press-kit", "credit": "Footage: Team Cherry"},    # same rights gate as clips.py
-      "seconds": 15                                                           # length when there is no clip
+      "script": {"headline": "570,000 players",        # big text on the photo, 2-4 words, shown in caps
+                 "tag": "Path of Exile 2",             # yellow box under the headline (usually the game)
+                 "body": "Path of Exile 2 went free to play yesterday, and *570,000* people ..."},  # the card
+      "photo":  "https://... official key art / screenshot for the top",
+      "images": ["https://... official screenshots"],         # fallback for the bottom video
+      "video":  {"steam_appid": 2694490,                      # official Steam store trailer (preferred), or
+                 "url": "https://www.youtube.com/watch?v=...", # an official trailer link (publisher/platform channel)
+                 "trailer": 0,                                # Steam: index or part of the trailer's name
+                 "start": "0:42", "duration": 15,             # optional; without start a lively stretch is picked
+                 "rights": "official-trailer",                # default for steam_appid
+                 "credit": "Footage: Grinding Gear Games"},   # optional; Steam fills in the publisher
+      "seconds": 15
     }
 
-Bottom video: the job's `video` clip when it passes the rights gate and downloads; otherwise a slow pan/zoom
-over the official screenshots (never fails because of a clip). The info block auto-shrinks to fit.
+If the footage cannot be found or downloaded, the bottom becomes a slow pan/zoom over `images` and the reel still renders.
 
-Outputs:
-    <out>/<slug>/<slug>.mp4           1080x1920, 30 fps, H.264 + AAC (uploaded to the "reels" release by the workflow)
-    <manifest-dir>/<slug>.json        status, public URL, duration, which bottom video was used, warnings
-    <manifest-dir>/<slug>.jpg         540x960 preview frame
+Outputs: <out>/<slug>/<slug>.mp4 (1080x1920 H.264+AAC, uploaded to the "reels" release by the workflow),
+         <manifest-dir>/<slug>.json (manifest) and <manifest-dir>/<slug>.jpg (540x960 preview frame).
 """
 from __future__ import annotations
 
@@ -48,16 +50,19 @@ sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(ROOT / "render"))
 os.environ.setdefault("DATA_DIR", "/tmp/cardsdata")
 
-import clips  # noqa: E402  (rights gate, yt-dlp download, ffprobe helpers)
+import clips  # noqa: E402  (yt-dlp download, ffprobe helpers, time parsing)
 
 W, H, FPS = 1080, 1920, 30
-# layout: photo 0..660, info block 660..1112, video 1112..1720 (16:9), footer 1720..1920
-L = {"photo_h": 660, "info_h": 452, "video_y": 1112, "video_h": 608, "foot_y": 1720}
-SLOT = (W, L["video_h"])
-BAR_H = 8
+# photo 0..820 (headline + tag on it), video 820..1920, card centred on the seam (max 640 tall)
+L = {"photo_h": 820, "head_y": 232, "card_w": 820, "card_max_h": 640}
+SLOT_Y = L["photo_h"]
+SLOT = (W, H - SLOT_Y)
 DEFAULT_SECONDS, MIN_SECONDS, MAX_SECONDS = 15.0, 8.0, 30.0
+# own / licensed / press-kit / creative-commons / public-domain (clips.py) + the publisher's official trailer
+RIGHTS = set(clips.ALLOWED_RIGHTS) | {"official-trailer"}
 RELEASE_TAG = "reels"
 DEFAULT_REPO = "timetodime/news-cards"
+UA = {"User-Agent": "Mozilla/5.0 (compatible; DimeReels/1.0)"}
 
 
 def log(msg: str) -> None:
@@ -66,24 +71,24 @@ def log(msg: str) -> None:
 
 # ------------------------------------------------------------------ images
 def fetch_images(urls: list[str], local_dir: Path | None) -> list[Path]:
-    import assets  # render/assets.py (needs network; not imported for local tests)
     out = []
     for u in urls:
-        p = None
         if local_dir and not re.match(r"^https?://", u):
             p = local_dir / u if (local_dir / u).exists() else None
         else:
+            import assets  # render/assets.py
             p = assets.download(u)
         log(f"  image {u[:90]} -> {'OK' if p else 'FAILED'}")
-        if p:
-            try:
-                with Image.open(p) as im:
-                    if min(im.size) < 360:
-                        log("    (skipped: too small)")
-                        continue
-            except Exception:
-                continue
-            out.append(p)
+        if not p:
+            continue
+        try:
+            with Image.open(p) as im:
+                if min(im.size) < 360:
+                    log("    (skipped: too small)")
+                    continue
+        except Exception:
+            continue
+        out.append(p)
     return out
 
 
@@ -103,12 +108,11 @@ def data_uri(path: Path, size: tuple[int, int]) -> str:
     return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
 
 
-# ------------------------------------------------------------------ overlay (photo + info + footer)
+# ------------------------------------------------------------------ overlay (photo, headline, tag, card)
 def mark(text: str) -> str:
-    """HTML-escape, then *word* -> <em>word</em> (yellow)."""
+    """HTML-escape, then *word* -> <em>word</em> (yellow marker)."""
     from markupsafe import escape
-    s = str(escape(text or ""))
-    return re.sub(r"\*([^*]+)\*", r"<em>\1</em>", s)
+    return re.sub(r"\*([^*]+)\*", r"<em>\1</em>", str(escape(text or "")))
 
 
 def render_overlay(job: dict, photo: Path, dst: Path) -> dict:
@@ -119,33 +123,136 @@ def render_overlay(job: dict, photo: Path, dst: Path) -> dict:
 
     b = load_brand()
     sc = job.get("script") or {}
-    headline = sc.get("headline") or ""
+    headline = re.sub(r"\*", "", sc.get("headline") or "")
+    tag = sc.get("tag") or sc.get("kicker") or ""
     body = sc.get("body") or sc.get("cover_subtext") or ""
-    srcs = [s.get("name") for s in (job.get("story") or {}).get("sources", []) if s.get("name")]
-    footer = sc.get("footer") or ("Sources: " + ", ".join(srcs[:3]) if srcs else "")
-    credit = (job.get("_credit") or "").strip()
-    if credit:
-        footer = f"{credit} · {footer}" if footer else credit
-    n = len(re.sub(r"\*", "", headline))
-    hsize = 74 if n < 45 else 66 if n < 70 else 58
+    n = len(headline)
+    hsize = 150 if n <= 12 else 132 if n <= 18 else 116 if n <= 26 else 100
+    anton = "data:font/ttf;base64," + base64.b64encode((HERE / "fonts" / "Anton-Regular.ttf").read_bytes()).decode()
     env = Environment(loader=FileSystemLoader(str(HERE / "templates")), autoescape=True)
     html = env.get_template("reel.html").render(
-        b=b, L=L, photo=data_uri(photo, (W, L["photo_h"])), kicker=sc.get("kicker") or b["kicker_default"],
-        headline=Markup(mark(headline)), body=Markup(mark(body)), footer=footer, hsize=hsize, bsize=38)
+        b=b, L=L, anton=anton, photo=data_uri(photo, (W, L["photo_h"])), headline=headline, tag=tag,
+        body=Markup(mark(body)), credit=(job.get("_credit") or "").strip(), hsize=hsize, tsize=60, bsize=44)
     with sync_playwright() as p:
         exe = os.environ.get("CHROME_PATH") or None
         browser = p.chromium.launch(executable_path=exe, args=["--no-sandbox"])
         page = browser.new_page(viewport={"width": W, "height": H})
         page.set_content(html, wait_until="load")
         page.evaluate("document.fonts.ready")
-        page.wait_for_timeout(150)
+        page.wait_for_timeout(200)
         overflow = page.evaluate("document.body.dataset.overflow") == "1"
-        page.screenshot(path=str(dst), clip={"x": 0, "y": 0, "width": W, "height": H})
+        page.screenshot(path=str(dst), clip={"x": 0, "y": 0, "width": W, "height": H}, omit_background=True)
         browser.close()
-    return {"overflow": overflow, "accent": b["accent"]}
+    return {"overflow": overflow}
 
 
-# ------------------------------------------------------------------ bottom video: stills with motion
+# ------------------------------------------------------------------ official footage
+def steam_trailer(appid, pick=None) -> tuple[str, str, str]:
+    """(url, trailer name, publisher) of an official trailer from the Steam store API."""
+    import requests
+    r = requests.get("https://store.steampowered.com/api/appdetails",
+                     params={"appids": str(appid), "l": "en", "cc": "us"}, headers=UA, timeout=20)
+    data = (r.json().get(str(appid)) or {}).get("data") or {}
+    movies = data.get("movies") or []
+    if not movies:
+        raise clips.ClipError(f"Steam app {appid} has no trailers")
+    m = None
+    if isinstance(pick, int) and 0 <= pick < len(movies):
+        m = movies[pick]
+    elif isinstance(pick, str) and pick.strip():
+        m = next((x for x in movies if pick.lower() in (x.get("name") or "").lower()), None)
+    if m is None:
+        m = next((x for x in movies if x.get("highlight")), movies[0])
+    url = ((m.get("mp4") or {}).get("max") or (m.get("mp4") or {}).get("480") or m.get("hls_h264")
+           or m.get("dash_h264") or (m.get("webm") or {}).get("max") or m.get("dash_av1"))
+    if not url:
+        raise clips.ClipError(f"Steam trailer '{m.get('name')}' has no downloadable stream")
+    pub = ", ".join((data.get("publishers") or data.get("developers") or [])[:1]) or data.get("name") or "publisher"
+    return url.replace("http://", "https://"), m.get("name") or "trailer", pub
+
+
+def download_full(url: str, tmp: Path, cookies: str | None) -> Path:
+    clips.clean_src(tmp)
+    p = subprocess.run(clips.ytdlp_base(tmp, cookies) + [url], capture_output=True, text=True)
+    media = clips.find_media(tmp)
+    if p.returncode != 0 or not media:
+        last = clips.tail(p.stderr or p.stdout)
+        hint = " (YouTube blocked GitHub's server: add a YT_COOKIES secret or use steam_appid)" \
+            if ("not a bot" in last.lower() or "sign in" in last.lower()) else ""
+        raise clips.ClipError(f"download failed: {last}{hint}")
+    return media
+
+
+def pick_window(media: Path, duration: float, seconds: float) -> float:
+    """Start time of the liveliest bright stretch, skipping logos at the start and end cards at the end."""
+    sw, sh, rate = 64, 36, 2
+    p = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-i", str(media), "-an",
+                        "-vf", f"fps={rate},scale={sw}:{sh},format=gray", "-f", "rawvideo", "-"],
+                       capture_output=True)
+    fr = np.frombuffer(p.stdout, np.uint8)
+    n = fr.size // (sw * sh)
+    lo, hi = max(4.0, duration * 0.12), duration * 0.88 - seconds
+    if n < 4 or hi <= lo:
+        return max(0.0, min(duration * 0.25, duration - seconds))
+    fr = fr[: n * sw * sh].reshape(n, sh, sw).astype(np.float32)
+    bright = fr.mean(axis=(1, 2))
+    motion = np.r_[0, np.abs(np.diff(fr, axis=0)).mean(axis=(1, 2))]
+    motion = np.minimum(motion, np.percentile(motion, 90))  # hard cuts do not count as action
+    score = motion * (bright > 28)
+    win = int(seconds * rate)
+    best, best_t = -1.0, lo
+    for i in range(int(lo * rate), int(hi * rate) + 1):
+        s = score[i:i + win]
+        if len(s) < win:
+            break
+        v = float(s.mean()) - 2.0 * float((bright[i:i + win] < 20).mean())
+        if v > best:
+            best, best_t = v, i / rate
+    return round(best_t, 2)
+
+
+def get_footage(v: dict, tmp: Path, want: float, res: dict):
+    """Returns (media, trim_start, seconds, has_audio, credit)."""
+    rights = v.get("rights") or ("official-trailer" if v.get("steam_appid") else None)
+    if rights not in RIGHTS:
+        raise clips.ClipError(f"'rights' must be one of {sorted(RIGHTS)}")
+    cookies = os.environ.get("YTDLP_COOKIES")
+    url, credit = v.get("url"), v.get("credit")
+    if v.get("steam_appid") and not url:
+        url, name, pub = steam_trailer(v["steam_appid"], v.get("trailer"))
+        credit = credit or f"Footage: {pub}"
+        res["trailer_name"] = name
+    if not url or not re.match(r"^https?://", str(url)):
+        raise clips.ClipError("video needs steam_appid or an http(s) url")
+    res.update(clip_url=url, rights=rights)
+    dur = clips.parse_time(v.get("duration"), "duration") or want
+    dur = max(MIN_SECONDS, min(MAX_SECONDS, dur))
+    start = clips.parse_time(v.get("start"), "start")
+    log(f"  footage {url[:100]}")
+    media = download_full(url, tmp, cookies)
+    meta = clips.probe(media)
+    total = meta["duration"] or 0
+    if total and total < MIN_SECONDS + 1:
+        raise clips.ClipError(f"footage is only {total:.1f}s long")
+    if start is None:
+        start = pick_window(media, total, dur)
+        res["picked_start"] = start
+    if total:
+        start = min(start, max(0.0, total - dur))
+        dur = min(dur, total - start)
+    info = {}
+    ip = tmp / "src.info.json"
+    if ip.is_file():
+        info = json.loads(ip.read_text() or "{}")
+    if not credit:
+        credit = clips.credit_line({**v, "rights": rights}, info)
+    if meta["height"] and meta["height"] < 720:
+        res["warnings"].append(f"low-resolution footage ({meta['width']}x{meta['height']})")
+    log(f"  footage ok: {total:.0f}s long, using {start:g}-{start + dur:g}s")
+    return media, start, dur, meta["has_audio"], credit
+
+
+# ------------------------------------------------------------------ bottom video from stills
 def ease(t: float) -> float:
     return t * t * (3 - 2 * t)
 
@@ -155,31 +262,26 @@ def stills_frames(paths: list[Path], seconds: float):
     import cv2
     sw, sh = SLOT
     base_w, base_h = int(sw * 1.18), int(sh * 1.18)
-    bases = []
-    for p in paths:
-        im = cover(Image.open(p).convert("RGB"), (base_w, base_h))
-        bases.append(cv2.cvtColor(np.asarray(im), cv2.COLOR_RGB2BGR))
+    bases = [cv2.cvtColor(np.asarray(cover(Image.open(p).convert("RGB"), (base_w, base_h))), cv2.COLOR_RGB2BGR)
+             for p in paths]
     total = int(round(seconds * FPS))
     k = len(bases)
     fade = int(0.5 * FPS)
-    seg = (total + fade * (k - 1)) / k  # frames per still, overlapping by `fade`
-    moves = [("in", 0, 0), ("pan", 1, 0), ("out", 0, 0), ("pan", -1, 0)]
+    seg = (total + fade * (k - 1)) / k
+    moves = [("in", 0), ("pan", 1), ("out", 0), ("pan", -1)]
 
     def frame(i: int, f: float):
-        kind, dx, _ = moves[i % len(moves)]
+        kind, dx = moves[i % len(moves)]
         t = ease(min(max(f, 0.0), 1.0))
         if kind == "in":
-            z = 1.0 + 0.10 * t; cx = cy = 0.5
+            z, cx = 1.0 + 0.10 * t, 0.5
         elif kind == "out":
-            z = 1.10 - 0.10 * t; cx = cy = 0.5
+            z, cx = 1.10 - 0.10 * t, 0.5
         else:
-            z = 1.06; cx = 0.5 + dx * (t - 0.5) * 0.5; cy = 0.5
-        # output pixel (x,y) samples source at (x0 + x/s, y0 + y/s), s = scale from source to output
-        s = z  # 1 source px = 1 output px at z=1 (the base is 18% larger than the slot)
-        vis_w, vis_h = sw / s, sh / s
-        x0 = (base_w - vis_w) * cx
-        y0 = (base_h - vis_h) * cy
-        M = np.float32([[s, 0, -x0 * s], [0, s, -y0 * s]])
+            z, cx = 1.06, 0.5 + dx * (t - 0.5) * 0.5
+        vis_w, vis_h = sw / z, sh / z
+        x0, y0 = (base_w - vis_w) * cx, (base_h - vis_h) * 0.5
+        M = np.float32([[z, 0, -x0 * z], [0, z, -y0 * z]])
         return cv2.warpAffine(bases[i], M, (sw, sh), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
 
     starts = [round(i * (seg - fade)) for i in range(k)]
@@ -197,30 +299,29 @@ def stills_frames(paths: list[Path], seconds: float):
 
 
 # ------------------------------------------------------------------ compose
-def compose(overlay: Path, dst: Path, seconds: float, accent: str, clip_path: Path | None,
-            trim, has_audio: bool, stills: list[Path] | None):
-    acc = "0x" + accent.lstrip("#")
-    vy, vh, fy = L["video_y"], L["video_h"], L["foot_y"]
-    cmd = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
-           "-loop", "1", "-framerate", str(FPS), "-i", str(overlay)]
-    if clip_path:
-        if trim:
-            cmd += ["-ss", clips.num(trim[0])]
-        cmd += ["-i", str(clip_path)]
+def compose(overlay: Path, dst: Path, seconds: float, media: Path | None, start: float,
+            has_audio: bool, stills: list[Path] | None):
+    cmd = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error"]
+    if media:
+        cmd += ["-ss", clips.num(start), "-i", str(media)]
     else:
         cmd += ["-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{SLOT[0]}x{SLOT[1]}", "-r", str(FPS), "-i", "-"]
-    cmd += ["-f", "lavfi", "-i", f"color=c={acc}:s={W}x{BAR_H}:r={FPS}",
+    cmd += ["-loop", "1", "-framerate", str(FPS), "-i", str(overlay),
             "-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
-    slot = (f"[1:v]fps={FPS},scale={SLOT[0]}:{SLOT[1]}:force_original_aspect_ratio=increase:flags=lanczos,"
-            f"crop={SLOT[0]}:{SLOT[1]},setsar=1[slot]")
-    fc = (f"{slot};[0:v][slot]overlay=0:{vy}:shortest=1[a];"
-          f"[a][2:v]overlay=x='-W+W*t/{seconds:.3f}':y={fy - BAR_H}:shortest=1,format=yuv420p[v]")
-    amap = "1:a:0" if (clip_path and has_audio) else "3:a"
+    fc = (f"[0:v]fps={FPS},scale={SLOT[0]}:{SLOT[1]}:force_original_aspect_ratio=increase:flags=lanczos,"
+          f"crop={SLOT[0]}:{SLOT[1]},setsar=1,pad={W}:{H}:0:{SLOT_Y}:black[bg];"
+          f"[bg][1:v]overlay=0:0:shortest=1,format=yuv420p[v]")
+    if media and has_audio:
+        fo = max(0.0, seconds - 0.8)
+        fc += f";[0:a:0]afade=t=in:d=0.3,afade=t=out:st={fo:.2f}:d=0.8[a]"
+        amap = "[a]"
+    else:
+        amap = "2:a"
     cmd += ["-filter_complex", fc, "-map", "[v]", "-map", amap, "-t", f"{seconds:.3f}",
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", "8M", "-bufsize", "16M",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", "10M", "-bufsize", "20M",
             "-profile:v", "high", "-pix_fmt", "yuv420p", "-r", str(FPS),
-            "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-movflags", "+faststart", str(dst)]
-    if clip_path:
+            "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-movflags", "+faststart", str(dst)]
+    if media:
         p = subprocess.run(cmd, capture_output=True, text=True)
         err = p.stderr
     else:
@@ -273,48 +374,30 @@ def main() -> int:
     tmp = Path(tempfile.mkdtemp(prefix="reel-"))
     try:
         log(f"{slug}: images")
-        urls = [u for u in ([job.get("photo")] + list(job.get("images") or [])) if u]
-        seen, uniq = set(), []
-        for u in urls:
-            if u not in seen:
-                seen.add(u); uniq.append(u)
-        imgs = fetch_images(uniq, local)
+        urls, seen = [], set()
+        for u in [job.get("photo")] + list(job.get("images") or []):
+            if u and u not in seen:
+                seen.add(u)
+                urls.append(u)
+        imgs = fetch_images(urls, local)
         if not imgs:
             raise RuntimeError("no images downloaded; add working official art URLs to 'photo'/'images'")
-        photo = imgs[0]
-        stills = imgs[1:] or imgs[:1]
-        stills = stills[:4]
+        photo, stills = imgs[0], (imgs[1:] or imgs[:1])[:4]
 
-        # optional real footage, through the same rights gate as shorts/clips.py
-        clip_path, trim, has_audio, seconds = None, None, False, float(job.get("seconds") or DEFAULT_SECONDS)
+        want = max(MIN_SECONDS, min(MAX_SECONDS, float(job.get("seconds") or DEFAULT_SECONDS)))
+        media, start, seconds, has_audio = None, 0.0, want, False
         v = job.get("video")
-        if v and v.get("url"):
+        if v and (v.get("url") or v.get("steam_appid")):
             try:
-                if v.get("rights") not in clips.ALLOWED_RIGHTS:
-                    raise clips.ClipError(f"'rights' must be one of {sorted(clips.ALLOWED_RIGHTS)}")
-                start, end, w = clips.resolve_window(v, MAX_SECONDS)
-                res["warnings"] += w
-                log(f"  clip {v['url'][:90]} {start:g}-{end:g}s")
-                media, trim = clips.download(v["url"], tmp, start, end, os.environ.get("YTDLP_COOKIES"))
-                meta = clips.probe(media)
-                avail = (trim[1] if trim else meta["duration"]) or (end - start)
-                seconds = max(MIN_SECONDS, min(MAX_SECONDS, end - start, avail if avail > 1 else end - start))
-                clip_path, has_audio = media, meta["has_audio"]
-                info = {}
-                ip = tmp / "src.info.json"
-                if ip.is_file():
-                    info = json.loads(ip.read_text() or "{}")
-                job["_credit"] = clips.credit_line(v, info)
-                res.update(video_source="clip", clip_url=v["url"], rights=v["rights"], credit=job["_credit"])
-                if meta["height"] and meta["height"] < 720:
-                    res["warnings"].append(f"low-resolution clip ({meta['width']}x{meta['height']})")
-            except Exception as e:  # never lose the post because of a clip: fall back to stills
+                media, start, seconds, has_audio, credit = get_footage(v, tmp, want, res)
+                job["_credit"] = credit
+                res.update(video_source="footage", credit=credit)
+            except Exception as e:  # never lose the post because of footage: fall back to stills
                 res["clip_error"] = str(e)
-                res["warnings"].append("clip failed, used animated screenshots instead")
-                log(f"  clip FAILED -> stills: {e}")
-                clip_path, trim = None, None
-                seconds = float(job.get("seconds") or DEFAULT_SECONDS)
-        if not clip_path:
+                res["warnings"].append("footage failed, used animated screenshots instead")
+                log(f"  footage FAILED -> stills: {e}")
+                media, start, seconds = None, 0.0, want
+        if not media:
             res["video_source"] = "stills"
             if len(stills) < 2:
                 res["warnings"].append(f"only {len(stills)} screenshot(s) for the bottom video; add 2-4 different ones")
@@ -324,16 +407,16 @@ def main() -> int:
         overlay = tmp / "overlay.png"
         o = render_overlay(job, photo, overlay)
         if o["overflow"]:
-            res["warnings"].append("info text still too long after shrinking: shorten 'body'")
+            res["warnings"].append("text still too long after shrinking: shorten 'headline' or 'body'")
         log(f"  compose {seconds:g}s ({res['video_source']})")
         fname = f"{slug}.mp4"
         dst = outdir / fname
-        compose(overlay, dst, seconds, o["accent"], clip_path, trim, has_audio, stills)
+        compose(overlay, dst, seconds, media, start, has_audio, stills)
         out = clips.probe(dst)
         preview(dst, mdir / f"{slug}.jpg", min(3.0, out["duration"] / 2))
         res.update(status="ok", file=fname, url=public_url(fname), duration=round(out["duration"], 2),
                    width=out["width"], height=out["height"], bytes=dst.stat().st_size,
-                   has_audio=bool(clip_path and has_audio), preview=f"{mdir.name}/{slug}.jpg")
+                   has_audio=bool(media and has_audio), preview=f"{mdir.name}/{slug}.jpg")
         log(f"  ok {out['duration']:.1f}s {dst.stat().st_size / 1e6:.1f} MB -> {dst}")
     except Exception as e:
         res["error"] = f"{type(e).__name__}: {e}"

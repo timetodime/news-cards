@@ -20,9 +20,9 @@
   ]
  },
  "script": {
-  "kicker": "FREE DLC",
-  "headline": "*253,000* players dove back into Silksong",
-  "body": "Sea of Sorrow is out now and free for every Silksong owner on PC, Switch, Switch 2, PlayStation and Xbox. New Crest, new tools, new bosses. Update to v1.1.33182 first."
+  "headline": "253,000 players",
+  "tag": "Hollow Knight: Silksong",
+  "body": "Silksong's free Sea of Sorrow update is out on PC, Switch, Switch 2, PlayStation and Xbox, and *253,000* players jumped back in on Steam. Update to v1.1.33182 first."
  },
  "photo": "https://www.gematsu.com/wp-content/uploads/2025/12/Hollow-Knight-Silksong-Expansion_12-15-25.jpg",
  "images": [
@@ -31,5 +31,8 @@
   "https://clan.fastly.steamstatic.com/images/34523478/718fbf0e6483ab7ad98082813f8cf59be57ce3df.png",
   "https://clan.fastly.steamstatic.com/images/34523478/f83ae20e254bf7f756bf85eb7b4ddd515b958c33.png"
  ],
- "seconds": 15
+ "seconds": 15,
+ "video": {
+  "steam_appid": 1030300
+ }
 }
