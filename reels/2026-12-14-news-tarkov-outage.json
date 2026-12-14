@@ -1,0 +1,25 @@
+{
+ "story": {
+  "sources": [
+   {"name": "PC Gamer", "url": "pcgamer.com - Escape from Tarkov servers down 'indefinitely' as unscheduled maintenance lasts over 12 hours (Dec 14, 2026)"},
+   {"name": "Kotaku", "url": "kotaku.com - Escape From Tarkov has been offline for almost a day, with downtime 'extended indefinitely' (Dec 14, 2026)"},
+   {"name": "Dexerto", "url": "dexerto.com - Escape from Tarkov dev responds as game taken offline 'indefinitely' (Dec 14, 2026)"},
+   {"name": "Notebookcheck", "url": "notebookcheck.net - Escape from Tarkov down indefinitely as maintenance overruns (Dec 14, 2026)"},
+   {"name": "Battlestate Games", "url": "x.com/bstategames (maintenance notices, Dec 13, 2026)"}
+  ]
+ },
+ "script": {
+  "headline": "Offline almost a day",
+  "tag": "Escape from Tarkov",
+  "body": "Battlestate took Escape from Tarkov offline Sunday for planned 6-hour maintenance, then extended it *indefinitely*. Studio head Nikita Buyanov blames backend issues and says profiles are safe. Every player gets compensation."
+ },
+ "photo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3932890/library_hero.jpg",
+ "images": [
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3932890/page_bg_raw.jpg",
+  "https://www.gamespark.jp/imgs/p/cbe0fou6BQcOzQcnkNZDfsMLtAUOBQQDAgEA/1167995.jpg",
+  "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1168001.jpg",
+  "https://www.dsogaming.com/wp-content/uploads/2016/10/14681021_1610996685861312_8042725037964393722_o.jpg"
+ ],
+ "video": {"steam_appid": 3932890},
+ "music": "dark"
+}
