@@ -1,10 +1,22 @@
 {
  "story": {
   "sources": [
-   {"name": "Gematsu", "url": "gematsu.com - Divinity gameplay reveal set for PAX East 2027 (Dec 14, 2026; Larian press release)"},
-   {"name": "VGC", "url": "videogameschronicle.com - Larian sets Divinity gameplay reveal, says it 'makes Baldur's Gate 3 look like a linear game' (Dec 14, 2026)"},
-   {"name": "PC Gamer", "url": "pcgamer.com - Larian will reveal Divinity gameplay at PAX East (Dec 14, 2026)"},
-   {"name": "Final Weapon", "url": "finalweapon.net - Divinity Gameplay Reveal Set for PAX East 2027 on April 22 (Dec 14, 2026)"}
+   {
+    "name": "Gematsu",
+    "url": "gematsu.com - Divinity gameplay reveal set for PAX East 2027 (Dec 14, 2026; Larian press release)"
+   },
+   {
+    "name": "VGC",
+    "url": "videogameschronicle.com - Larian sets Divinity gameplay reveal, says it 'makes Baldur's Gate 3 look like a linear game' (Dec 14, 2026)"
+   },
+   {
+    "name": "PC Gamer",
+    "url": "pcgamer.com - Larian will reveal Divinity gameplay at PAX East (Dec 14, 2026)"
+   },
+   {
+    "name": "Final Weapon",
+    "url": "finalweapon.net - Divinity Gameplay Reveal Set for PAX East 2027 on April 22 (Dec 14, 2026)"
+   }
   ]
  },
  "script": {
@@ -12,15 +24,19 @@
   "tag": "Larian's Divinity",
   "body": "Larian will show *90 minutes* of live Divinity gameplay at PAX East in Boston on April 22, 2027, and stream it online. Swen Vincke says its choices make Baldur's Gate 3 look like a linear game."
  },
- "photo": "https://www.gematsu.com/wp-content/uploads/2026/12/Divinity-Pax-East_12-14-26.jpg",
+ "photo": "https://www.gematsu.com/wp-content/uploads/2025/12/Divinity_2025_12-11-25_001.jpg",
  "images": [
-  "https://www.gematsu.com/wp-content/uploads/2025/12/Divinity_2025_12-11-25_001.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Divinity-Pax-East_12-14-26.jpg",
   "https://www.gematsu.com/wp-content/uploads/2025/12/Divinity_2025_12-11-25_003.jpg",
   "https://www.gematsu.com/wp-content/uploads/2025/12/Divinity_2025_12-11-25_005.jpg",
   "https://www.gematsu.com/wp-content/uploads/2025/12/Divinity_2025_12-11-25_007.jpg",
   "https://mnd-assets.mynewsdesk.com/image/upload/f_auto,t_limit_1000/naetw4fz6di6z8h31ix3f0.jpg",
   "https://mnd-assets.mynewsdesk.com/image/upload/f_auto,t_limit_1000/6a0mcc87zplpvv3czm56k5.jpg"
  ],
- "video": {"url": "https://www.youtube.com/watch?v=VxzyVeAG00w", "rights": "official-trailer", "credit": "Footage: Larian Studios"},
+ "video": {
+  "url": "https://www.youtube.com/watch?v=VxzyVeAG00w",
+  "rights": "official-trailer",
+  "credit": "Footage: Larian Studios"
+ },
  "music": "epic"
 }
