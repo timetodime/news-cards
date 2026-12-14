@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-13-news-sega-universe-vote",
+  "job": "reels/2026-12-13-news-sega-universe-vote.json",
+  "status": "ok",
+  "generated_at": "2026-12-14T03:06:45Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "SMDC_Launch_Trailer_ESRB",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/34270/165299/4a8d8e42dc5a4f2ffc95d20a952925924a22e294/1751246201/hls_264_master.m3u8?t=1527604022",
+  "rights": "official-trailer",
+  "picked_start": 59.0,
+  "video_source": "footage",
+  "credit": "Footage: SEGA",
+  "music": "retro-1",
+  "music_vibe": "retro",
+  "file": "2026-12-13-news-sega-universe-vote.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-13-news-sega-universe-vote.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 34609047,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-13-news-sega-universe-vote.jpg"
+}
