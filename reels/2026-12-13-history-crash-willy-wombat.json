@@ -1,0 +1,36 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Activision (official newsroom)",
+    "url": "newsroom.activisionblizzard.com - A brief history of Crash Bandicoot (Willy the Wombat; bandicoot from an Australian wildlife guide; Rubin: 'we called it Sonic's Ass')"
+   },
+   {
+    "name": "Wikipedia",
+    "url": "en.wikipedia.org - Crash Bandicoot (character) (codenamed 'Sonic's Ass Game'; Willy the Wombat temporary name; field guide: wombat, potoroo, bandicoot)"
+   },
+   {
+    "name": "GamesRadar+",
+    "url": "gamesradar.com - Crash Bandicoot turns 25: how Naughty Dog transformed Willie the Wombat into a PlayStation icon (behind-the-character camera; 1996)"
+   },
+   {
+    "name": "Activision (via Gematsu)",
+    "url": "gematsu.com - official Crash Bandicoot N. Sane Trilogy screenshots (Dec 3, 2016)"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Crash was a wombat",
+  "tag": "Crash Bandicoot",
+  "body": "Before he was Crash, Naughty Dog's 1996 PlayStation hero was a placeholder called *Willy the Wombat*. The team found the bandicoot in a wildlife field guide and nicknamed the project \"Sonic's Ass Game\" for its behind-the-back camera."
+ },
+ "photo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/731490/library_hero_2x.jpg?t=1742399696",
+ "images": [
+  "https://www.gematsu.com/wp-content/uploads/2016/12/zp-54604_Crash-Bandicoot-N-Sane-Trilogy_2016_12-03-16_001.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2016/12/zp-54612_Crash-Bandicoot-N-Sane-Trilogy_2016_12-03-16_002.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2016/12/zp-54606_Crash-Bandicoot-N-Sane-Trilogy_2016_12-03-16_003.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2016/12/zp-54611_Crash-Bandicoot-N-Sane-Trilogy_2016_12-03-16_004.jpg"
+ ],
+ "video": {"steam_appid": 731490},
+ "music": "fun"
+}
