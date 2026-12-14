@@ -1,6 +1,6 @@
 # Dime Plays Games: daily carousel playbook (shared rules)
 
-FORMAT NOTE (from 2026-12-13): ALL six daily runs (4 news + 2 history / fun fact) make a 9:16 reel with built-in background music instead of a carousel, and reels auto-publish on every channel: follow playbook/reel.md (it overrides the carousel-specific parts below: job file, cards, Buffer post format, schedulingType). Carousels are only the fallback when a reel fails twice.
+FORMAT NOTE (from 2026-12-13): ALL six daily runs (4 news + 2 history / fun fact) make a 9:16 reel (at least 62 seconds) with built-in background music instead of a carousel, and reels auto-publish on every channel, YouTube Shorts included: follow playbook/reel.md (it overrides the carousel-specific parts below: job file, cards, Buffer post format, schedulingType). Carousels are only the fallback when a reel fails twice.
 
 Goal: one 4:5 photo-background carousel per run, SCHEDULED IN BUFFER AT A FIXED BATCH TIME (see "Posting time slots" below), the same moment on every channel. Never use shareNow. These go live without human review, so the verification rules below are strict: if a story or fact cannot be verified in 2 sources, pick another or leave the post as a DRAFT (saveToDraft true) and say why in the report.
 
@@ -42,7 +42,7 @@ Picking the slot:
 - Every news story must be clearly different from every other news story posted or scheduled today and yesterday evening (check state/posted.json and Buffer).
 - History / fun fact: the afternoon run uses 3:00 PM and the evening run uses 6:00 PM. The task prompt says which run it is (a prompt that only says "the history/fun fact slot is 3:00 PM" is the afternoon run). If the prompt does not say, use 3:00 PM when state/posted.json has no history entry for today and 6:00 PM when it already has one. Use that slot today if it is at least 20 minutes away; otherwise the next quarter hour at least 20 minutes away, identical on every channel, and say so in the report. Never reuse a slot that another batch already holds (check Buffer list_posts and state/posted.json).
 - Posts saved as drafts (story could not be verified) get no dueAt.
-- Reels (all runs since 2026-12-13) auto-publish on every channel: schedulingType "automatic" for Instagram, Facebook and TikTok; the background music is built into the video (playbook/reel.md). Only a fallback card carousel still uses schedulingType "notification" for Instagram and TikTok (the owner adds a track by hand, because a carousel only reaches the Reels feed with music).
+- Reels (all runs since 2026-12-13) auto-publish on every channel: schedulingType "automatic" for Instagram, Facebook, TikTok and YouTube (channel Dime 6b1f2fcace80d47a49a61777, added 2026-12-13); the background music is built into the video (playbook/reel.md). Only a fallback card carousel still uses schedulingType "notification" for Instagram and TikTok (the owner adds a track by hand, because a carousel only reaches the Reels feed with music).
 
 ## Buffer posts (fallback card carousels only; reels use playbook/reel.md)
 X/Twitter has been removed as a channel. Do NOT write any X/Twitter copy or create any X post, in any run.

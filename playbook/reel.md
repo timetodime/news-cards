@@ -1,6 +1,6 @@
 # Reels (short-form video): used by ALL six daily runs
 
-From 2026-12-13 every run makes one 9:16 reel instead of a card carousel. Six a day: news 8:00 AM, 10:00 AM, 1:00 PM and 8:30 PM; history / fun fact 3:00 PM and 6:00 PM.
+From 2026-12-13 every run makes one 9:16 reel instead of a card carousel. Six a day: news 8:00 AM, 10:00 AM, 1:00 PM and 8:30 PM; history / fun fact 3:00 PM and 6:00 PM. Each one is at least 62 seconds long and goes to Instagram, Facebook, TikTok and YouTube Shorts.
 Read playbook/common.md first: story/fact verification, the 2-source rule, time slots, channel IDs and state/posted.json all still apply. Then news.md or history.md for how to pick the topic.
 
 ## What it looks like (matches the owner's reference, GAMES.GG style)
@@ -41,11 +41,10 @@ Write reels/<YYYY-MM-DD>-<kind>-<short-slug>.json (kind = news or history), comm
  "photo":"https://direct-url-of-the-best-official-key-art",
  "images":["https://official-screenshot-1","https://official-screenshot-2","https://official-screenshot-3"],
  "video":{"steam_appid":2694490},
- "music":"hype",
- "seconds":15}
+ "music":"hype"}
 - photo: landscape official key art or screenshot, as large as possible (sourcing rules in common.md "Images"). It is cropped to 1080x820 and the headline sits on its upper half, so pick art with the subject in the middle and not too busy at the top.
 - images: 2-4 DIFFERENT official screenshots (not the photo again). Only used if the footage fails, but always include them.
-- seconds: 12-18 (default 15).
+- seconds: leave it out. Every reel is at least 62 seconds (the owner's monetization rule; the renderer enforces 62-90 s): the trailer keeps playing under the card, two music tracks of the vibe are crossfaded, and screenshots cycle if there is no footage. Keep the card text the same length as before; it stays on screen the whole time.
 
 ## Check the render
 Read the manifest: status must be "ok". Open reels-out/<slug>.jpg with the Read tool and check: the headline and tag are readable and correct, the card text is complete, the photo shows the game, the bottom shows the right game (video_source "footage" means real trailer footage). If something is off, fix the job and push again; the Action re-renders on every change.
@@ -53,11 +52,12 @@ If the reel fails twice, fall back to a normal card carousel for this slot (jobs
 
 ## Buffer posts for a reel
 1. upload_asset with url = the manifest "url" (name "<slug>.mp4"). If status is "processing", poll list_assets every ~20 s until "ready" (up to 5 min). If it fails, retry once, then fall back to the carousel.
-2. Create 3 posts (Instagram, Facebook, TikTok), mode customScheduled, the run's identical dueAt from common.md "Posting time slots", saveToDraft false, assets [{"video":{"id":"<asset id>"}}]:
+2. Create 4 posts (Instagram, Facebook, TikTok, YouTube), mode customScheduled, the run's identical dueAt from common.md "Posting time slots", saveToDraft false, assets [{"video":{"id":"<asset id>"}}]:
    - Instagram dimeplaysgames 6b1637285ead0a865d3e7d17: schedulingType "automatic", metadata {"instagram":{"type":"reel","shouldShareToFeed":true,"isAiGenerated":false}} (isAiGenerated must be false: the owner sets the AI label himself in the Instagram app after the post goes live). Caption: hook restated, 2 short lines of detail, the take, a question, 4-6 hashtags.
    - Facebook Dime MLB 6b1636495ead0a865d3e769b: schedulingType "automatic", metadata {"facebook":{"type":"reel"}}. 2-3 conversational sentences ending with a question, no hashtags.
    - TikTok time_to_dime 67c2d2f73b85969eafd66ccf: schedulingType "automatic", metadata {"tiktok":{"title":"<under 90 chars>"}}. Short caption + question + 2-3 hashtags.
+   - YouTube Dime 6b1f2fcace80d47a49a61777 (YouTube Shorts, added 2026-12-13): schedulingType "automatic", metadata {"youtube":{"type":"short","title":"<hook, under 90 chars, ends with #Shorts>","categoryId":"20","privacy":"public","madeForKids":false,"notifySubscribers":true,"embeddable":true,"license":"youtube","isAiGenerated":false}} (category 20 = Gaming). Text = the description: 2-3 sentences of detail, a question, the sources line, the footage credit, then 3-5 hashtags.
    Never write identical captions across platforms. When video_source is "footage", end every caption with the credit line (e.g. "Footage: Team Cherry"). Credit the outlets in the caption ("via PC Gamer, Gematsu").
-3. Check each returned post: status scheduled, identical dueAt, schedulingType "automatic" on all three.
-4. Append {date, kind, format:"reel", slug, game, angle, slot, video_source, music, buffer:{instagram, facebook, tiktok}} to state/posted.json, commit, push.
+3. Check each returned post: status scheduled, identical dueAt, schedulingType "automatic" on all four.
+4. Append {date, kind, format:"reel", slug, game, angle, slot, video_source, music, buffer:{instagram, facebook, tiktok, youtube}} to state/posted.json, commit, push.
 Final report (short): topic, what was verified, video_source (and trailer name), music vibe/track, Buffer post IDs and scheduled times, anything weak.
