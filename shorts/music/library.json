@@ -7,7 +7,8 @@
    "file": "chill-1.mp3",
    "duration": 40.0,
    "start": 0.0,
-   "prompt": "Relaxed lo-fi hip hop beat with vinyl crackle, mellow electric piano and a laid-back groove, 85 BPM"
+   "prompt": "Relaxed lo-fi hip hop beat with vinyl crackle, mellow electric piano and a laid-back groove, 85 BPM",
+   "end": 35.0
   },
   {
    "id": "chill-2",
@@ -15,7 +16,8 @@
    "file": "chill-2.mp3",
    "duration": 40.0,
    "start": 10.0,
-   "prompt": "Relaxed lo-fi hip hop beat with vinyl crackle, mellow electric piano and a laid-back groove, 85 BPM"
+   "prompt": "Relaxed lo-fi hip hop beat with vinyl crackle, mellow electric piano and a laid-back groove, 85 BPM",
+   "end": 36.0
   },
   {
    "id": "dark-1",
@@ -23,7 +25,8 @@
    "file": "dark-1.mp3",
    "duration": 40.0,
    "start": 4.0,
-   "prompt": "Dark tense synth score with pulsing low bass, eerie pads and ticking percussion, 100 BPM"
+   "prompt": "Dark tense synth score with pulsing low bass, eerie pads and ticking percussion, 100 BPM",
+   "end": 35.0
   },
   {
    "id": "dark-2",
@@ -31,7 +34,8 @@
    "file": "dark-2.mp3",
    "duration": 40.0,
    "start": 0.0,
-   "prompt": "Dark tense synth score with pulsing low bass, eerie pads and ticking percussion, 100 BPM"
+   "prompt": "Dark tense synth score with pulsing low bass, eerie pads and ticking percussion, 100 BPM",
+   "end": 33.0
   },
   {
    "id": "epic-1",
@@ -39,7 +43,8 @@
    "file": "epic-1.mp3",
    "duration": 40.0,
    "start": 0.0,
-   "prompt": "Epic hybrid orchestral trailer music with taiko drums, soaring strings, brass hits and synth bass, 120 BPM"
+   "prompt": "Epic hybrid orchestral trailer music with taiko drums, soaring strings, brass hits and synth bass, 120 BPM",
+   "end": 34.0
   },
   {
    "id": "epic-2",
@@ -47,7 +52,8 @@
    "file": "epic-2.mp3",
    "duration": 40.0,
    "start": 6.0,
-   "prompt": "Epic hybrid orchestral trailer music with taiko drums, soaring strings, brass hits and synth bass, 120 BPM"
+   "prompt": "Epic hybrid orchestral trailer music with taiko drums, soaring strings, brass hits and synth bass, 120 BPM",
+   "end": 40.0
   },
   {
    "id": "fun-1",
@@ -55,7 +61,8 @@
    "file": "fun-1.mp3",
    "duration": 40.0,
    "start": 0.0,
-   "prompt": "Bright playful funk-pop groove with slap bass, wah guitar, handclaps and a synth hook, 115 BPM"
+   "prompt": "Bright playful funk-pop groove with slap bass, wah guitar, handclaps and a synth hook, 115 BPM",
+   "end": 40.0
   },
   {
    "id": "fun-2",
@@ -63,7 +70,8 @@
    "file": "fun-2.mp3",
    "duration": 40.0,
    "start": 0.0,
-   "prompt": "Bright playful funk-pop groove with slap bass, wah guitar, handclaps and a synth hook, 115 BPM"
+   "prompt": "Bright playful funk-pop groove with slap bass, wah guitar, handclaps and a synth hook, 115 BPM",
+   "end": 40.0
   },
   {
    "id": "hype-1",
@@ -71,7 +79,8 @@
    "file": "hype-1.mp3",
    "duration": 40.0,
    "start": 6.0,
-   "prompt": "High-energy modern trap beat with punchy 808 bass, crisp rolling hi-hats and bright synth stabs, 140 BPM"
+   "prompt": "High-energy modern trap beat with punchy 808 bass, crisp rolling hi-hats and bright synth stabs, 140 BPM",
+   "end": 35.0
   },
   {
    "id": "hype-2",
@@ -79,7 +88,8 @@
    "file": "hype-2.mp3",
    "duration": 40.0,
    "start": 0.0,
-   "prompt": "High-energy modern trap beat with punchy 808 bass, crisp rolling hi-hats and bright synth stabs, 140 BPM"
+   "prompt": "High-energy modern trap beat with punchy 808 bass, crisp rolling hi-hats and bright synth stabs, 140 BPM",
+   "end": 40.0
   },
   {
    "id": "retro-1",
@@ -87,7 +97,8 @@
    "file": "retro-1.mp3",
    "duration": 40.0,
    "start": 0.0,
-   "prompt": "Upbeat 8-bit chiptune with square-wave lead, bouncy arpeggios and retro drums, 150 BPM"
+   "prompt": "Upbeat 8-bit chiptune with square-wave lead, bouncy arpeggios and retro drums, 150 BPM",
+   "end": 39.0
   },
   {
    "id": "retro-2",
@@ -95,7 +106,8 @@
    "file": "retro-2.mp3",
    "duration": 40.0,
    "start": 0.0,
-   "prompt": "Upbeat 8-bit chiptune with square-wave lead, bouncy arpeggios and retro drums, 150 BPM"
+   "prompt": "Upbeat 8-bit chiptune with square-wave lead, bouncy arpeggios and retro drums, 150 BPM",
+   "end": 39.0
   }
  ]
 }

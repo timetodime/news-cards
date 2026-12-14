@@ -59,7 +59,8 @@ W, H, FPS = 1080, 1920, 30
 L = {"photo_h": 820, "head_y": 232, "card_w": 820, "card_max_h": 640}
 SLOT_Y = L["photo_h"]
 SLOT = (W, H - SLOT_Y)
-DEFAULT_SECONDS, MIN_SECONDS, MAX_SECONDS = 15.0, 8.0, 30.0
+# every reel is at least 62 s (owner's monetization rule); Facebook reels max out at 90 s
+DEFAULT_SECONDS, MIN_SECONDS, MAX_SECONDS = 62.0, 62.0, 90.0
 # own / licensed / press-kit / creative-commons / public-domain (clips.py) + the publisher's official trailer
 RIGHTS = set(clips.ALLOWED_RIGHTS) | {"official-trailer"}
 RELEASE_TAG = "reels"
@@ -187,6 +188,8 @@ def download_full(url: str, tmp: Path, cookies: str | None) -> Path:
 
 def pick_window(media: Path, duration: float, seconds: float) -> float:
     """Start time of the liveliest bright stretch, skipping logos at the start and end cards at the end."""
+    if duration and duration <= seconds + 4:
+        return 0.0  # whole trailer (looped) is needed anyway
     sw, sh, rate = 64, 36, 2
     p = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-i", str(media), "-an",
                         "-vf", f"fps={rate},scale={sw}:{sh},format=gray", "-f", "rawvideo", "-"],
@@ -234,14 +237,15 @@ def get_footage(v: dict, tmp: Path, want: float, res: dict):
     media = download_full(url, tmp, cookies)
     meta = clips.probe(media)
     total = meta["duration"] or 0
-    if total and total < MIN_SECONDS + 1:
+    if total and total < 6:
         raise clips.ClipError(f"footage is only {total:.1f}s long")
     if start is None:
         start = pick_window(media, total, dur)
         res["picked_start"] = start
     if total:
         start = min(start, max(0.0, total - dur))
-        dur = min(dur, total - start)
+        if total - start < dur:  # trailer shorter than the reel: loop it
+            res["footage_looped"] = True
     info = {}
     ip = tmp / "src.info.json"
     if ip.is_file():
@@ -275,13 +279,28 @@ def pick_music(choice, slug: str, res: dict):
         res["warnings"].append(f"unknown music '{want}', used hype")
         pool = [t for t in lib if t["vibe"] == "hype"] or lib
     import hashlib
-    t = pool[int(hashlib.sha1(slug.encode()).hexdigest(), 16) % len(pool)]
-    path = MUSIC_DIR / t["file"]
-    if not path.is_file():
-        res["warnings"].append(f"music file missing: {t['file']}")
+    first = int(hashlib.sha1(slug.encode()).hexdigest(), 16) % len(pool)
+    order = pool[first:] + pool[:first]
+    order = [t for t in order if (MUSIC_DIR / t["file"]).is_file()]
+    if not order:
+        res["warnings"].append("music files missing")
         return None
-    res.update(music=t["id"], music_vibe=t["vibe"])
-    return path, float(t.get("start", 0))
+    res.update(music=order[0]["id"], music_vibe=order[0]["vibe"])
+    # (path, start, end, id): end trims the track's fade-out tail so crossfades never dip
+    return [(MUSIC_DIR / t["file"], float(t.get("start", 0)), float(t.get("end", t.get("duration", 40))), t["id"])
+            for t in order]
+
+
+def music_chain(tracks, seconds: float, xfade: float = 1.5):
+    """Repeat the vibe's tracks (crossfaded) until the chain covers the reel."""
+    chain, total = [], 0.0
+    i = 0
+    while total < seconds + 1.0 and i < 12:
+        t = tracks[i % len(tracks)]
+        chain.append(t)
+        total += max(4.0, t[2] - t[1]) - (xfade if len(chain) > 1 else 0)
+        i += 1
+    return chain
 
 
 # ------------------------------------------------------------------ bottom video from stills
@@ -297,6 +316,8 @@ def stills_frames(paths: list[Path], seconds: float):
     bases = [cv2.cvtColor(np.asarray(cover(Image.open(p).convert("RGB"), (base_w, base_h))), cv2.COLOR_RGB2BGR)
              for p in paths]
     total = int(round(seconds * FPS))
+    nseg = max(len(bases), int(round(seconds / 6.0)))  # about 6 s per shot, cycling the screenshots
+    bases = [bases[i % len(bases)] for i in range(nseg)]
     k = len(bases)
     fade = int(0.5 * FPS)
     seg = (total + fade * (k - 1)) / k
@@ -332,16 +353,20 @@ def stills_frames(paths: list[Path], seconds: float):
 
 # ------------------------------------------------------------------ compose
 def compose(overlay: Path, dst: Path, seconds: float, media: Path | None, start: float,
-            has_audio: bool, stills: list[Path] | None, music=None, footage_volume: float | None = None):
+            has_audio: bool, stills: list[Path] | None, music=None, footage_volume: float | None = None,
+            loop_footage: bool = False):
     cmd = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error"]
     if media:
+        if loop_footage:
+            cmd += ["-stream_loop", "-1"]
         cmd += ["-ss", clips.num(start), "-i", str(media)]
     else:
         cmd += ["-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{SLOT[0]}x{SLOT[1]}", "-r", str(FPS), "-i", "-"]
     cmd += ["-loop", "1", "-framerate", str(FPS), "-i", str(overlay),
             "-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
-    if music:
-        cmd += ["-ss", clips.num(music[1]), "-i", str(music[0])]
+    chain = music_chain(music, seconds) if music else []
+    for path, mstart, mend, _ in chain:
+        cmd += ["-ss", clips.num(mstart), "-t", clips.num(max(4.0, mend - mstart)), "-i", str(path)]
     fc = (f"[0:v]fps={FPS},scale={SLOT[0]}:{SLOT[1]}:force_original_aspect_ratio=increase:flags=lanczos,"
           f"crop={SLOT[0]}:{SLOT[1]},setsar=1,pad={W}:{H}:0:{SLOT_Y}:black[bg];"
           f"[bg][1:v]overlay=0:0:shortest=1,format=yuv420p[v]")
@@ -349,13 +374,21 @@ def compose(overlay: Path, dst: Path, seconds: float, media: Path | None, start:
     fades = f"afade=t=in:d=0.25,afade=t=out:st={fo:.2f}:d=1.0"
     vol = footage_volume if footage_volume is not None else (MUSIC_VOLUME_FOOTAGE if music else 1.0)
     use_footage = bool(media and has_audio and vol > 0)
+    if chain:
+        fmt = "aresample=44100,aformat=sample_fmts=fltp:channel_layouts=stereo"
+        fc += "".join(f";[{3 + j}:a:0]{fmt}[mi{j}]" for j in range(len(chain)))
+        prev = "mi0"
+        for j in range(1, len(chain)):
+            fc += f";[{prev}][mi{j}]acrossfade=d=1.5:c1=tri:c2=tri[mx{j}]"
+            prev = f"mx{j}"
+        fc += f";[{prev}]atrim=0:{seconds + 0.5:.2f},asetpts=N/SR/TB[mus]"
     if music and use_footage:
-        fc += (f";[3:a:0]loudnorm=I=-15:TP=-1.5:LRA=11,aresample=44100,aformat=channel_layouts=stereo[m];"
+        fc += (f";[mus]loudnorm=I=-15:TP=-1.5:LRA=11,aresample=44100,aformat=channel_layouts=stereo[m];"
                f"[0:a:0]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100,aformat=channel_layouts=stereo,volume={vol:.3f}[f];"
                f"[m][f]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.89,{fades}[a]")
         amap = "[a]"
     elif music:
-        fc += f";[3:a:0]loudnorm=I=-15:TP=-1.5:LRA=11,aresample=44100,aformat=channel_layouts=stereo,{fades}[a]"
+        fc += f";[mus]loudnorm=I=-15:TP=-1.5:LRA=11,aresample=44100,aformat=channel_layouts=stereo,{fades}[a]"
         amap = "[a]"
     elif use_footage:
         fc += (f";[0:a:0]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100,volume={min(vol, 1.0):.3f},{fades}[a]")
@@ -363,7 +396,7 @@ def compose(overlay: Path, dst: Path, seconds: float, media: Path | None, start:
     else:
         amap = "2:a"
     cmd += ["-filter_complex", fc, "-map", "[v]", "-map", amap, "-t", f"{seconds:.3f}",
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", "10M", "-bufsize", "20M",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", "6M", "-bufsize", "12M",
             "-profile:v", "high", "-pix_fmt", "yuv420p", "-r", str(FPS),
             "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-movflags", "+faststart", str(dst)]
     if media:
@@ -459,7 +492,7 @@ def main() -> int:
         dst = outdir / fname
         fv = job.get("footage_volume")
         compose(overlay, dst, seconds, media, start, has_audio, stills, music,
-                float(fv) if fv is not None else None)
+                float(fv) if fv is not None else None, bool(res.get("footage_looped")))
         out = clips.probe(dst)
         preview(dst, mdir / f"{slug}.jpg", min(3.0, out["duration"] / 2))
         res.update(status="ok", file=fname, url=public_url(fname), duration=round(out["duration"], 2),
