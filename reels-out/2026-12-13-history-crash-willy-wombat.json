@@ -1,0 +1,30 @@
+{
+  "slug": "2026-12-13-history-crash-willy-wombat",
+  "job": "reels/2026-12-13-history-crash-willy-wombat.json",
+  "status": "ok",
+  "generated_at": "2026-12-14T00:25:20Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Crash Bandicoot™ N. Sane Trilogy - Future Tense Launch Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/731490/168644/083060a44fc3814e69c738aa78372e95b9e4eefe/1750576400/hls_264_master.m3u8?t=1529112486",
+  "rights": "official-trailer",
+  "picked_start": 0.0,
+  "footage_looped": true,
+  "video_source": "footage",
+  "credit": "Footage: Activision",
+  "music": "fun-1",
+  "music_vibe": "fun",
+  "file": "2026-12-13-history-crash-willy-wombat.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-13-history-crash-willy-wombat.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 28767330,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-13-history-crash-willy-wombat.jpg"
+}
