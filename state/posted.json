@@ -457,5 +457,24 @@
    "tiktok": "6b201a9b1dbe0d41261cf6e9",
    "youtube": "6b201a9b0a7a3b3299f62ede"
   }
+ },
+ {
+  "date": "2026-12-14",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-14-news-divinity-pax-east-reveal",
+  "game": "Divinity (Larian Studios)",
+  "angle": "Dec 14 announcement: first Divinity gameplay = 90-minute live, unedited stage demo at PAX East Boston on Thursday Apr 22, 2027, Swen Vincke presenting, livestreamed; behind-closed-doors alt permutations for attendees; Vincke: choice and consequence make BG3 'look like it was a linear game' (Gematsu, VGC, PC Gamer, Final Weapon)",
+  "slot": "2026-12-14T13:00:00-08:00",
+  "video_source": "stills",
+  "trailer": "none: official YouTube reveal trailer (VxzyVeAG00w) blocked on GitHub; no Steam page; animated official screenshots via Gematsu/Larian press kit",
+  "music": "epic-2",
+  "duration": 62.0,
+  "buffer": {
+   "instagram": "6b2047d0583f0f5cc8903f30",
+   "facebook": "6b2047d1583f0f5cc8903f32",
+   "tiktok": "6b2047d237086d87090f7081",
+   "youtube": "6b2047d3583f0f5cc8903f34"
+  }
  }
 ]
