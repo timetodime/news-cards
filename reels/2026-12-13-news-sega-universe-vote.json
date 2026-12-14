@@ -1,0 +1,23 @@
+{
+ "story": {
+  "sources": [
+   {"name": "PC Gamer", "url": "pcgamer.com - Sega wants you to vote on which games will be brought back into the spotlight in the Sega Universe (Dec 13, 2026)"},
+   {"name": "My Nintendo News", "url": "mynintendonews.com - Vote for classic SEGA titles you want brought back to the spotlight with SEGA Universe (Dec 13, 2026)"},
+   {"name": "GameLoop", "url": "gameloop.gg - Sega Universe 2027 vote puts classic series revivals in fans' hands (cites Eurogamer, Time Extension)"},
+   {"name": "SEGA", "url": "cpn.sega-account.com/vote"}
+  ]
+ },
+ "script": {
+  "headline": "36 series, 10 spots",
+  "tag": "SEGA Universe",
+  "body": "Sega opened a fan vote for its SEGA Universe push: pick up to 3 of 36 classic series a day, from Shinobi to Panzer Dragoon. The *top 10* join the 2027 lineup, and voting closes Jan 5."
+ },
+ "photo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/34270/library_hero.jpg",
+ "images": [
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/34270/page_bg_raw.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/34270/header.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/34270/capsule_616x353.jpg"
+ ],
+ "video": {"steam_appid": 34270},
+ "music": "retro"
+}
