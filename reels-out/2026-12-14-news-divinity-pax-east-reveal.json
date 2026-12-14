@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-14-news-divinity-pax-east-reveal",
+  "job": "reels/2026-12-14-news-divinity-pax-east-reveal.json",
+  "status": "ok",
+  "generated_at": "2026-12-14T19:43:31Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [
+    "footage failed, used animated screenshots instead"
+  ],
+  "clip_url": "https://www.youtube.com/watch?v=VxzyVeAG00w",
+  "rights": "official-trailer",
+  "clip_error": "download failed: ERROR: [youtube] VxzyVeAG00w: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies (YouTube blocked GitHub's server: add a YT_COOKIES secret or use steam_appid)",
+  "video_source": "stills",
+  "music": "epic-2",
+  "music_vibe": "epic",
+  "file": "2026-12-14-news-divinity-pax-east-reveal.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-14-news-divinity-pax-east-reveal.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 9852380,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-14-news-divinity-pax-east-reveal.jpg"
+}
