@@ -438,5 +438,24 @@
    "tiktok": "6b1fffc68f81ea77ce77bc4f",
    "youtube": "6b1fffc619a737144a6422d8"
   }
+ },
+ {
+  "date": "2026-12-14",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-14-news-furia-major-singapore",
+  "game": "Counter-Strike 2 esports (FURIA, PGL Major Singapore 2026)",
+  "angle": "Dec 13 PGL Major Singapore grand final: FURIA beat NAVI 3-1 (Dust2 13-5, Ancient 13-7, Inferno 8-13, Cache 13-4), FURIA's first Major as an organisation; captain FalleN's third Major (after MLG Columbus + ESL One Cologne 2016) and first in 10+ years; FalleN reversed his planned end-of-2026 retirement and plays 2027 (Strafe, Hotspawn, Insider Gaming)",
+  "slot": "2026-12-14T10:00:00-08:00",
+  "video_source": "footage",
+  "trailer": "Launch Trailer (Counter-Strike 2, Steam 730)",
+  "music": "hype-1",
+  "duration": 62.0,
+  "buffer": {
+   "instagram": "6b201a99cc1963c6cca0a140",
+   "facebook": "6b201a9ab8cec1aefa9f3cfe",
+   "tiktok": "6b201a9b1dbe0d41261cf6e9",
+   "youtube": "6b201a9b0a7a3b3299f62ede"
+  }
  }
 ]
