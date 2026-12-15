@@ -1,0 +1,42 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Nintendo (press release)",
+    "url": "nintendo.co.jp/corporate/release/2016/161221.html - Super Mario Run launched Dec 15, 2016 (PST) on iPhone/iPad; 40 million downloads in 4 days; No. 1 free game in 140 countries/regions; one-time $9.99 unlock"
+   },
+   {
+    "name": "Gematsu",
+    "url": "gematsu.com/2016/12/super-mario-run-tops-40-million-downloads-four-days - launched Dec 15; 40M downloads in four days; top free game in 140 countries; $9.99 one-time payment"
+   },
+   {
+    "name": "Wikipedia",
+    "url": "en.wikipedia.org/wiki/Super_Mario_Run - iOS Dec 15, 2016; Android Mar 22-23, 2017; announced by Miyamoto at Apple's Sept 7, 2016 event; 2.85M day-one downloads; always-online criticism"
+   },
+   {
+    "name": "Nintendo UK",
+    "url": "nintendo.com/en-gb/News/2016/December/Out-now-Super-Mario-Run-1167932.html - first mobile game featuring Mario; auto-running, one-finger jump controls"
+   }
+  ]
+ },
+ "script": {
+  "headline": "10 years ago today",
+  "tag": "Super Mario Run",
+  "body": "On Dec 15, 2016, Nintendo put Mario on the iPhone with Super Mario Run, his first smartphone game. Mario ran on his own and you tapped to jump. It hit *40 million downloads in 4 days*."
+ },
+ "photo": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/smart_device_3/H2x1_SmartDevice_SuperMarioRun_HereWeGo.jpg",
+ "images": [
+  "https://assets.nintendo.com.au/image/upload/f_auto,q_auto/v1624929743/NAL/Mobile/Super%20Mario%20Run/screenshot01",
+  "https://assets.nintendo.com.au/image/upload/f_auto,q_auto/v1624929743/NAL/Mobile/Super%20Mario%20Run/screenshot02",
+  "https://assets.nintendo.com.au/image/upload/f_auto,q_auto/v1624929742/NAL/Mobile/Super%20Mario%20Run/screenshot03",
+  "https://assets.nintendo.com.au/image/upload/f_auto,q_auto/v1624929743/NAL/Mobile/Super%20Mario%20Run/screenshot04",
+  "https://assets.nintendo.com.au/image/upload/f_auto,q_auto/v1624929742/NAL/Mobile/Super%20Mario%20Run/screenshot05",
+  "https://assets.nintendo.com.au/image/upload/f_auto,q_auto/v1624929626/NAL/Mobile/Super%20Mario%20Run/H2x1_SmartDevice_SuperMarioRun_image1600w"
+ ],
+ "video": {
+  "url": "https://www.youtube.com/watch?v=WeJt-OzlVh8",
+  "rights": "official-trailer",
+  "credit": "Footage: Nintendo Mobile"
+ },
+ "music": "fun"
+}
