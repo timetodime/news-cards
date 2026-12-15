@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-14-news-halo-firefight",
+  "job": "reels/2026-12-14-news-halo-firefight.json",
+  "status": "ok",
+  "generated_at": "2026-12-15T03:02:51Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Available Now",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/2806050/338882186/d3f05679f6ee82624f1accd5fdc1707e224f6724/1785342448/hls_264_master.m3u8?t=1785367742",
+  "rights": "official-trailer",
+  "picked_start": 31.5,
+  "video_source": "footage",
+  "credit": "Footage: Xbox Game Studios",
+  "music": "hype-2",
+  "music_vibe": "hype",
+  "file": "2026-12-14-news-halo-firefight.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-14-news-halo-firefight.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 43803617,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-14-news-halo-firefight.jpg"
+}
