@@ -1,0 +1,39 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Pocketpair (Steam)",
+    "url": "store.steampowered.com/news/app/1623730 - Palworld v1.1 Side by Side patch notes (Dec 15, 2026; official)"
+   },
+   {
+    "name": "Destructoid",
+    "url": "destructoid.com - Palworld Side by Side patch notes (Dec 15, 2026)"
+   },
+   {
+    "name": "GosuGamers",
+    "url": "gosugamers.net - Palworld 1.1 Side by Side update is out now (Dec 15, 2026)"
+   },
+   {
+    "name": "Siliconera",
+    "url": "siliconera.com - Palworld Side by Side update adds human tower boss recruitment (Dec 4, 2026)"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Recruit tower bosses",
+  "tag": "Palworld: Side by Side",
+  "body": "Palworld's free v1.1 Side by Side update is out now, and *every Tower Boss can join your team* once you finish their backstory missions. It also adds 22 Pal skins and stamina-free swimming."
+ },
+ "photo": "https://storage.ghost.io/c/50/c6/50c61f91-0165-4605-93bc-f8598149e466/content/images/2026/12/steam-1623730-shot-04-1.jpg",
+ "images": [
+  "https://storage.ghost.io/c/50/c6/50c61f91-0165-4605-93bc-f8598149e466/content/images/2026/12/steam-1623730-shot-12-1.jpg",
+  "https://storage.ghost.io/c/50/c6/50c61f91-0165-4605-93bc-f8598149e466/content/images/2026/12/steam-1623730-shot-09-1.jpg",
+  "https://storage.ghost.io/c/50/c6/50c61f91-0165-4605-93bc-f8598149e466/content/images/2026/12/steam-1623730-shot-07-1.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1623730/2d3bef9d1a0ad28c0ea002ec4522e12e7218fbff/library_hero.jpg"
+ ],
+ "video": {
+  "steam_appid": 1623730,
+  "trailer": "Side by Side Update Launch"
+ },
+ "music": "fun"
+}
