@@ -1,0 +1,23 @@
+{
+ "story": {
+  "sources": [
+   {"name": "Xbox Wire", "url": "news.xbox.com - Grab Your Fireteam: Firefight Is Back in Halo: Campaign Evolved on December 15 (Dec 14, 2026; official)"},
+   {"name": "Gematsu", "url": "gematsu.com - Halo: Campaign Evolved 'Firefight' update launches December 15 (Dec 12, 2026)"},
+   {"name": "Playday", "url": "playday.one - Halo: Campaign Evolved Firefight update gets release date (Dec 12, 2026)"}
+  ]
+ },
+ "script": {
+  "headline": "Firefight tomorrow",
+  "tag": "Halo: Campaign Evolved",
+  "body": "Halo: Campaign Evolved gets Firefight in a *free update tomorrow*, Dec 15 at 10 AM PT. Up to four players can team up across Xbox, PC and PS5 to survive waves on 10 maps in 9 modes."
+ },
+ "photo": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Touchdown_1-161d7456e1b2bd448682.jpg",
+ "images": [
+  "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Deliverance_1-17b6d5f5966a72948bd6-1024x576.jpg",
+  "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Backwater_3-4761d92082b9f7d8b296-1024x576.jpg",
+  "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Touchdown_1-161d7456e1b2bd448682-1024x576.jpg",
+  "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Zero-Four_map-738a16c7b188d39a6ecf-1024x576.jpg"
+ ],
+ "video": {"steam_appid": 2806050, "trailer": "Firefight"},
+ "music": "hype"
+}
