@@ -26,11 +26,17 @@
  },
  "photo": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/smart_device_3/H2x1_SmartDevice_SuperMarioRun_HereWeGo.jpg",
  "images": [
-  "https://assets.nintendo.com.au/image/upload/f_auto,q_auto/v1624929743/NAL/Mobile/Super%20Mario%20Run/screenshot01",
-  "https://assets.nintendo.com.au/image/upload/f_auto,q_auto/v1624929743/NAL/Mobile/Super%20Mario%20Run/screenshot02",
-  "https://assets.nintendo.com.au/image/upload/f_auto,q_auto/v1624929742/NAL/Mobile/Super%20Mario%20Run/screenshot03",
-  "https://assets.nintendo.com.au/image/upload/f_auto,q_auto/v1624929743/NAL/Mobile/Super%20Mario%20Run/screenshot04",
-  "https://assets.nintendo.com.au/image/upload/f_auto,q_auto/v1624929742/NAL/Mobile/Super%20Mario%20Run/screenshot05",
+  "https://supermariorun.com/assets/img/sec1/sec1_img_display01_pc.jpg",
+  "https://supermariorun.com/assets/img/sec1/sec1_img_display02_pc.jpg",
+  "https://supermariorun.com/assets/img/sec1/sec1_img_display03_pc.jpg",
+  "https://supermariorun.com/assets/img/sec1/sec1_img_display04_pc.jpg",
+  "https://supermariorun.com/assets/img/sec1/sec1_img_display05_pc.jpg",
+  "https://supermariorun.com/assets/img/sec1/sec1_img_display06_pc.jpg",
+  "https://supermariorun.com/assets/img/sec1/sec1_img_display07_pc.jpg",
+  "https://supermariorun.com/assets/img/sec1/sec1_img_display08_pc.jpg",
+  "https://supermariorun.com/assets/img/stage/stage1_img01.png",
+  "https://supermariorun.com/assets/img/stage/stage2_img01.png",
+  "https://supermariorun.com/assets/img/stage/stage3_img01.png",
   "https://assets.nintendo.com.au/image/upload/f_auto,q_auto/v1624929626/NAL/Mobile/Super%20Mario%20Run/H2x1_SmartDevice_SuperMarioRun_image1600w"
  ],
  "video": {
