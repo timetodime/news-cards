@@ -1,0 +1,30 @@
+{
+  "slug": "2026-12-15-news-hl2-raising-the-bar",
+  "job": "reels/2026-12-15-news-hl2-raising-the-bar.json",
+  "status": "ok",
+  "generated_at": "2026-12-15T16:43:39Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Half-Life 2 Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/220/786885/faaab313be3601c35e8790f0eb2f6b32e5eda63b/1749861546/hls_264_master.m3u8?t=1732069594",
+  "rights": "official-trailer",
+  "picked_start": 0.0,
+  "footage_looped": true,
+  "video_source": "footage",
+  "credit": "Footage: Valve",
+  "music": "epic-2",
+  "music_vibe": "epic",
+  "file": "2026-12-15-news-hl2-raising-the-bar.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-15-news-hl2-raising-the-bar.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 36035334,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-15-news-hl2-raising-the-bar.jpg"
+}
