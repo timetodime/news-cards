@@ -1,0 +1,30 @@
+{
+  "slug": "2026-12-15-history-super-mario-run",
+  "job": "reels/2026-12-15-history-super-mario-run.json",
+  "status": "ok",
+  "generated_at": "2026-12-15T21:23:18Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [
+    "footage failed, used animated screenshots instead",
+    "only 1 screenshot(s) for the bottom video; add 2-4 different ones"
+  ],
+  "clip_url": "https://www.youtube.com/watch?v=WeJt-OzlVh8",
+  "rights": "official-trailer",
+  "clip_error": "download failed: ERROR: [youtube] WeJt-OzlVh8: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies (YouTube blocked GitHub's server: add a YT_COOKIES secret or use steam_appid)",
+  "video_source": "stills",
+  "music": "fun-2",
+  "music_vibe": "fun",
+  "file": "2026-12-15-history-super-mario-run.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-15-history-super-mario-run.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 7876373,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-15-history-super-mario-run.jpg"
+}
