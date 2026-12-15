@@ -1,0 +1,24 @@
+{
+ "story": {
+  "sources": [
+   {"name": "SWTOR (official patch notes)", "url": "swtor.com/patchnotes - Game Update 8.0 'Masters of the Force' (12/15/2026)"},
+   {"name": "Massively OP", "url": "massivelyop.com - Star Wars: The Old Republic gives an in-depth overview of this month's Update 8.0 (Dec 4, 2026)"},
+   {"name": "Vulkk", "url": "vulkk.com - SWTOR 8.0 Masters of the Force patch notes (Dec 15, 2026)"},
+   {"name": "SWTOR (official)", "url": "swtor.com/info/news/article/20260813 - Game Update 8.0: Masters of the Force Revealed"}
+  ]
+ },
+ "script": {
+  "headline": "Level cap 85",
+  "tag": "Star Wars The Old Republic",
+  "body": "SWTOR's Update 8.0 Masters of the Force is out today. The level cap rises to *85*, the Twi'lek homeworld Ryloth arrives with 40+ dynamic encounters, and the new 8-player Children of Nul operation opens."
+ },
+ "photo": "https://cdn-www.swtor.com/sites/all/files/en/promos/2026/MotF_Announcement/Ryloth_Concept.jpg",
+ "images": [
+  "https://cdn-www.swtor.com/sites/all/files/en/promos/2026/MotF_Announcement/NulMachine.jpg",
+  "https://cdn-www.swtor.com/sites/all/files/en/promos/2026/MotF_Announcement/ChildrenofNul.png",
+  "https://cdn-www.swtor.com/sites/all/files/en/promos/2026/MotF_Announcement/swtor_motf_1920x690.png",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1286830/page_bg_raw.jpg?t=1791993603"
+ ],
+ "video": {"steam_appid": 1286830},
+ "music": "epic"
+}
