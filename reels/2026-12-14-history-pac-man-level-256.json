@@ -1,0 +1,26 @@
+{
+ "story": {
+  "sources": [
+   {"name": "The Cutting Room Floor", "url": "tcrf.net/Bugs:Pac-Man_(Arcade) - level 256 split screen: 0-based level byte 0xFF wraps to 0 in the fruit routine, loop overruns into maze memory, 244 dots needed but too few left, level can't be completed"},
+   {"name": "TechRaptor", "url": "techraptor.net/content/35-years-pac-man-kill-screen - 8-bit counter overflow at level 256, fruit routine draws 256 fruit, half the screen garbage; perfect game 3,333,360"},
+   {"name": "Bandai Namco Entertainment", "url": "bandainamcoent.com/news/pac-man-256-live - PAC-MAN 256 (Hipster Whale) on PS4/Xbox One/Steam, glitch from the unbeatable 256th level of the arcade original"},
+   {"name": "GamesBeat", "url": "gamesbeat.com - Pac-Man 256 is the new glitch-inspired game from Crossy Road developer Hipster Whale (May 22, 2015)"},
+   {"name": "Guinness World Records", "url": "guinnessworldrecords.com - First perfect score on PAC-Man: 3,333,360 points (3 July 1999)"}
+  ]
+ },
+ "script": {
+  "headline": "Level 256 is broken",
+  "tag": "Pac-Man (Namco, 1980)",
+  "body": "Pac-Man keeps its level count in one byte, so at *level 256* it rolls over to zero. The fruit-drawing code then floods the right half of the maze with garbage, and the level can't be cleared. Pac-Man 256 later turned the bug into a game."
+ },
+ "photo": "https://www.gematsu.com/wp-content/uploads/2016/05/Pac-Man-256-PS4-XBO-PC-Ann.jpg",
+ "images": [
+  "https://www.gematsu.com/wp-content/uploads/2016/05/zp-77440_Pac-Man-256_2016_05-23-16_001.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2016/05/zp-77444_Pac-Man-256_2016_05-23-16_002.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2016/05/zp-77443_Pac-Man-256_2016_05-23-16_003.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2016/05/zp-77445_Pac-Man-256_2016_05-23-16_004.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2021/11/Pac-Man-Museum-Plus_2021_11-19-21_001.jpg"
+ ],
+ "video": {"steam_appid": 455400},
+ "music": "fun"
+}
