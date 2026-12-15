@@ -493,5 +493,23 @@
    "tiktok": "6b205f4d716257528ba207b7",
    "youtube": "6b205f4d93f8a271d93a77b9"
   }
+ },
+ {
+  "date": "2026-12-14",
+  "kind": "history",
+  "format": "reel",
+  "slug": "2026-12-14-history-pac-man-level-256",
+  "game": "Pac-Man (Namco arcade, 1980); footage/art from PAC-MAN 256 (Bandai Namco / Hipster Whale)",
+  "angle": "Fun fact: the level-256 kill screen is a bug. The one-byte level counter wraps to 0 in the fruit-drawing routine, the loop overruns and garbles the right half of the maze, and too few dots remain (244 needed) to clear it. Perfect game = 3,333,360 points. Bandai Namco/Hipster Whale built PAC-MAN 256 (2015 mobile, 2016 PS4/Xbox One/Steam) around the glitch (TCRF, TechRaptor, Bandai Namco, GamesBeat, Guinness)",
+  "slot": "2026-12-14T18:00:00-08:00",
+  "video_source": "footage",
+  "trailer": "PAC-MAN 256 - Launch Trailer (ESRB) (Steam 455400)",
+  "music": "fun-1",
+  "buffer": {
+   "instagram": "6b2089658f61f5c2da4147eb",
+   "facebook": "6b208966cc963722843c75f6",
+   "tiktok": "6b208966de170f7913bca761",
+   "youtube": "6b20896748a3319c55093659"
+  }
  }
 ]
