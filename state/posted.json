@@ -648,5 +648,23 @@
       "tiktok": "6b22a2cfa6454a97727ae0de",
       "youtube": "6b22a2d0a6454a97727ae439"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "kind": "news",
+    "format": "reel",
+    "slug": "2026-12-16-news-squadron-42-june-30",
+    "game": "Squadron 42 (Cloud Imperium Games / Roberts Space Industries; Steam 4045720)",
+    "angle": "Release date set Dec 16 (official CIG press release via Gamespress): June 30, 2027 worldwide, PC only via Steam and RSI Platform, full VR support at launch, performance-captured cast (Mark Hamill, Gary Oldman, Gillian Anderson, Henry Cavill, Andy Serkis, Ben Mendelsohn...); Steam page still says Q2 2027; in development since Star Citizen's 2012 crowdfunding (PC Gamer, GamesBeat, DSOGaming, MonsterVine, VGTimes)",
+    "slot": "2026-12-16T10:00:00-08:00",
+    "video_source": "footage",
+    "trailer": "Squadron 42: Official Release Date Trailer (Steam)",
+    "music": "epic-2",
+    "buffer": {
+      "instagram": "6b22bffbf082642e832c40b7",
+      "facebook": "6b22bffba1a061ab95c264fb",
+      "tiktok": "6b22bffcf082642e832c40d0",
+      "youtube": "6b22bffc382a1f277297b53e"
+    }
   }
 ]
