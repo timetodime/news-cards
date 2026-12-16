@@ -596,5 +596,23 @@
    "tiktok": "6b21b1869c2749b1efa1ed2b",
    "youtube": "6b21b18786bbc70fbb406327"
   }
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "history",
+  "format": "reel",
+  "slug": "2026-12-15-history-dmc-was-re4",
+  "game": "Devil May Cry (Capcom, PS2 2001); footage/art from Devil May Cry HD Collection (Steam 631510)",
+  "angle": "Fun fact: Devil May Cry began as Hideki Kamiya's Resident Evil 4 prototype for PS2 (~1999); Shinji Mikami felt the fast, stylish action clashed with survival horror and had it made a separate game (JP Aug 23 / NA Oct 2001). The air-juggle combat came from an Onimusha (Warlords) bug that kept enemies airborne under repeated slashes; story rewritten around Dante's Divine Comedy (Wikipedia, Siliconera on Kamiya's 2021 tweets, GOG blog)",
+  "slot": "2026-12-15T18:00:00-08:00",
+  "video_source": "footage",
+  "trailer": "DMCHD123_Trailer_ESRB_Steam (Steam 631510, start 3.5 s to skip the ESRB card)",
+  "music": "epic-1",
+  "buffer": {
+   "instagram": "6b21da2c12bc60aa18bf8a20",
+   "facebook": "6b21da2c12bc60aa18bf8a21",
+   "tiktok": "6b21da2deef6e307abf0ad7c",
+   "youtube": "6b21da2dbd344c45272833bd"
+  }
  }
 ]
