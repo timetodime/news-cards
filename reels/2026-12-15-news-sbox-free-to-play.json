@@ -1,0 +1,42 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Facepunch (official)",
+    "url": "sbox.game/news/aurora-borealis - Aurora Borealis (Dec 8, 2026): free to play Dec 15, Borealis renderer, early supporter rewards"
+   },
+   {
+    "name": "Steam",
+    "url": "store.steampowered.com/app/590830 - s&box listed Free to Play (checked Dec 15, 2026)"
+   },
+   {
+    "name": "Output Lag",
+    "url": "outputlag.com - Garry's Mod successor s&box is now free (Dec 15, 2026)"
+   },
+   {
+    "name": "GamingOnLinux",
+    "url": "gamingonlinux.com - s&box from Facepunch Studios goes free to play on December 15 (Dec 9, 2026)"
+   },
+   {
+    "name": "Online Tech Tips",
+    "url": "online-tech-tips.com - Facepunch will make s&box free-to-play on December 15 (Dec 15, 2026)"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Free to play today",
+  "tag": "s&box by Facepunch",
+  "body": "Garry's Mod successor s&box went *free to play* on Steam today. Facepunch also swapped Source 2's renderer for Borealis, its own open-source Vulkan renderer, and early owners get exclusive clothes and skins."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590830/8804096c9801a8129d53fcfc14faa49aae080a00/ss_8804096c9801a8129d53fcfc14faa49aae080a00.1920x1080.jpg?t=1797350395",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590830/9dcce252e84e1b93bda51a505bffbfc223caaf19/ss_9dcce252e84e1b93bda51a505bffbfc223caaf19.1920x1080.jpg?t=1797350395",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590830/1dc85ae7a9ebdb24a97f4c2efceae4980bf125ef/ss_1dc85ae7a9ebdb24a97f4c2efceae4980bf125ef.1920x1080.jpg?t=1797350395",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590830/fa0001379cde042d727362df92782542cd591654/ss_fa0001379cde042d727362df92782542cd591654.1920x1080.jpg?t=1797350395",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590830/210c1a43dd788a87d67e6dc7956b8b9a5ee485e0/ss_210c1a43dd788a87d67e6dc7956b8b9a5ee485e0.1920x1080.jpg?t=1797350395"
+ ],
+ "video": {
+  "steam_appid": 590830
+ },
+ "music": "fun"
+}
