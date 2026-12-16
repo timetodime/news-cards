@@ -1,0 +1,46 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "poncle (official Steam announcement)",
+    "url": "steamcommunity.com/app/1794680 - FINAL UPDATE (Dec 15, 2026)"
+   },
+   {
+    "name": "Steam",
+    "url": "store.steampowered.com/app/5241360 - Vampire Survivors: Final Update"
+   },
+   {
+    "name": "Gematsu",
+    "url": "gematsu.com - Vampire Survivors 'Final' updates roadmap announced, including Terraria collaboration (Dec 15, 2026)"
+   },
+   {
+    "name": "PC Gamer",
+    "url": "pcgamer.com - Vampire Survivors has announced what its final update will be (Dec 16, 2026)"
+   },
+   {
+    "name": "Noisy Pixel",
+    "url": "noisypixel.net - Vampire Survivors announces Terraria crossover DLC for February 2027 (Dec 15, 2026)"
+   },
+   {
+    "name": "Rock, Paper, Shotgun",
+    "url": "rockpapershotgun.com - Vampire Survivors is getting its Final Update in February 2027 (Dec 15, 2026)"
+   }
+  ]
+ },
+ "script": {
+  "headline": "80+ Terraria weapons",
+  "tag": "Vampire Survivors",
+  "body": "Vampire Survivors' Terraria crossover is cheekily named Final Update: 30+ characters and *80+ weapons and evolutions* in a low-priced DLC due February 2027. Despite the name, three more updates follow."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5241360/51d50868b37a40cd7606682c4a82915b2d8384da/ss_51d50868b37a40cd7606682c4a82915b2d8384da.1920x1080.jpg?t=1797343292",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5241360/24591d653dd18d469efe94a14aecefcfe49f3a16/ss_24591d653dd18d469efe94a14aecefcfe49f3a16.1920x1080.jpg?t=1797343292",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5241360/c08acc8f73c11491d092d108f688c7bab6398b1b/ss_c08acc8f73c11491d092d108f688c7bab6398b1b.1920x1080.jpg?t=1797343292",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5241360/6fcfd70e2641a64e69bec68a24271443644fdd12/ss_6fcfd70e2641a64e69bec68a24271443644fdd12.1920x1080.jpg?t=1797343292",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5241360/cf5c88e34b8e27375f4a6ef73d786dc4db04a2ee/ss_cf5c88e34b8e27375f4a6ef73d786dc4db04a2ee.1920x1080.jpg?t=1797343292"
+ ],
+ "video": {
+  "steam_appid": 5241360
+ },
+ "music": "fun"
+}
