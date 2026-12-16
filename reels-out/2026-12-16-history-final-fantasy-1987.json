@@ -1,0 +1,30 @@
+{
+  "slug": "2026-12-16-history-final-fantasy-1987",
+  "job": "reels/2026-12-16-history-final-fantasy-1987.json",
+  "status": "ok",
+  "generated_at": "2026-12-16T21:20:49Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "ESRB EN - Trailer 2",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/1173770/391331/1d0f5ff16f94f0702630e5ff0d0ae580eaac300a/1750633498/hls_264_master.m3u8?t=1628530179",
+  "rights": "official-trailer",
+  "picked_start": 0.0,
+  "footage_looped": true,
+  "video_source": "footage",
+  "credit": "Footage: Square Enix",
+  "music": "retro-1",
+  "music_vibe": "retro",
+  "file": "2026-12-16-history-final-fantasy-1987.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-16-history-final-fantasy-1987.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 22737337,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-16-history-final-fantasy-1987.jpg"
+}
