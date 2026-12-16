@@ -1,0 +1,30 @@
+{
+  "slug": "2026-12-16-news-vampire-survivors-final-update",
+  "job": "reels/2026-12-16-news-vampire-survivors-final-update.json",
+  "status": "ok",
+  "generated_at": "2026-12-16T19:36:35Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Vampire Survivors: Final Update",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/5241360/288078330/fb0b3ca95333a86bbb9aa66c29b97a8545d8e024/1797330103/hls_264_master.m3u8?t=1797343291",
+  "rights": "official-trailer",
+  "picked_start": 0.0,
+  "footage_looped": true,
+  "video_source": "footage",
+  "credit": "Footage: poncle",
+  "music": "fun-1",
+  "music_vibe": "fun",
+  "file": "2026-12-16-news-vampire-survivors-final-update.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-16-news-vampire-survivors-final-update.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 27270528,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-16-news-vampire-survivors-final-update.jpg"
+}
