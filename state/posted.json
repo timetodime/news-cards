@@ -614,5 +614,22 @@
    "tiktok": "6b21da2deef6e307abf0ad7c",
    "youtube": "6b21da2dbd344c45272833bd"
   }
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-15-news-sbox-free-to-play",
+  "game": "s&box (Facepunch Studios; Garry's Mod successor, Steam 590830)",
+  "angle": "Went free to play on Steam Dec 15 (~8 AM PST; paid launch Apr 28, 2026): Borealis open-source GPU-driven Vulkan renderer replaces Source 2's (Construct nearly 2x faster per Facepunch), early owners keep exclusive clothing/player-model skins, reworked Sandbox mode",
+  "slot": "2026-12-15T20:30:00-08:00",
+  "video_source": "footage",
+  "music": "fun",
+  "buffer": {
+   "instagram": "6b21fe0f39263067903946fa",
+   "facebook": "6b21fe0fff6a69206465aaaa",
+   "tiktok": "6b21fe1015fab30c3c4faa64",
+   "youtube": "6b21fe1011a78920f85fe0ee"
+  }
  }
 ]
