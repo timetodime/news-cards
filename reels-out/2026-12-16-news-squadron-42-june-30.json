@@ -1,0 +1,30 @@
+{
+  "slug": "2026-12-16-news-squadron-42-june-30",
+  "job": "reels/2026-12-16-news-squadron-42-june-30.json",
+  "status": "ok",
+  "generated_at": "2026-12-16T16:42:37Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Squadron 42: Official Release Date Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/4045720/6717710/7f3d2a854d1b14d0cc2d378fa767614ec51fbfb0/1797437895/hls_264_master.m3u8?t=1797438659",
+  "rights": "official-trailer",
+  "picked_start": 0.0,
+  "footage_looped": true,
+  "video_source": "footage",
+  "credit": "Footage: Roberts Space Industries International Ltd",
+  "music": "epic-2",
+  "music_vibe": "epic",
+  "file": "2026-12-16-news-squadron-42-june-30.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-16-news-squadron-42-june-30.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 22580936,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-16-news-squadron-42-june-30.jpg"
+}
