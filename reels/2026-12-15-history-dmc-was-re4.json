@@ -1,0 +1,38 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "en.wikipedia.org/wiki/Devil_May_Cry_(video_game) - began as the earliest incarnation of Resident Evil 4 (directed by Hideki Kamiya); Shinji Mikami felt the stylish action clashed with survival horror and had it made a separate game; enemies kept in the air by slashing repeatedly found during test-play; hero named Dante after Dante Alighieri's Divine Comedy; JP Aug 23, 2001, NA Oct 17, 2001 (PS2)"
+   },
+   {
+    "name": "Siliconera",
+    "url": "siliconera.com/devil-may-cry-stylish-combat-was-the-result-of-an-onimusha-bug - Aug 23, 2021: Kamiya on Twitter: combat came from an Onimusha bug that sent enemies flying; programmer Kazunori Inoue built the system; DMC started as an RE4 prototype, Mikami encouraged making it its own title"
+   },
+   {
+    "name": "GOG (blog)",
+    "url": "gog.com/blog/devil-may-cry - Jun 18, 2025: around 1999 Capcom gave Kamiya Resident Evil 4 for PS2; Mikami had it made an independent game; Onimusha: Warlords playtest glitch kept enemies airborne -> launch-and-juggle; story rewritten around The Divine Comedy"
+   },
+   {
+    "name": "Steam / Capcom",
+    "url": "store.steampowered.com/app/631510 - Devil May Cry HD Collection (DMC 1, 2, 3 Special Edition), Capcom, Mar 13, 2018; official trailer DMCHD123_Trailer_ESRB_Steam"
+   }
+  ]
+ },
+ "script": {
+  "headline": "IT WAS RESIDENT EVIL 4",
+  "tag": "Devil May Cry (2001)",
+  "body": "Devil May Cry started life as Hideki Kamiya's *Resident Evil 4* for PS2. Shinji Mikami felt it was too fast and stylish for survival horror, so it became its own game in 2001. Even its air juggles came from an Onimusha bug."
+ },
+ "photo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/631510/library_hero.jpg",
+ "images": [
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/631510/ss_08ef9a3fac955209f95dc37f0fded968300a7cc1.1920x1080.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/631510/ss_e455163e63f879d25423745c017ddd355ca41436.1920x1080.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/631510/ss_574049131f1497b38a440d4f963bb5d02b6a1dbf.1920x1080.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/631510/ss_1f15356cacd05217af1ec75c5f410fea0f535f50.1920x1080.jpg"
+ ],
+ "video": {
+  "steam_appid": 631510
+ },
+ "music": "epic"
+}
