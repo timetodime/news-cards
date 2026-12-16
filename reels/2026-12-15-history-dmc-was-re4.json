@@ -20,7 +20,7 @@
   ]
  },
  "script": {
-  "headline": "IT WAS RESIDENT EVIL 4",
+  "headline": "IT WAS RESIDENT EVIL 4",
   "tag": "Devil May Cry (2001)",
   "body": "Devil May Cry started life as Hideki Kamiya's *Resident Evil 4* for PS2. Shinji Mikami felt it was too fast and stylish for survival horror, so it became its own game in 2001. Even its air juggles came from an Onimusha bug."
  },
@@ -32,7 +32,8 @@
   "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/631510/ss_1f15356cacd05217af1ec75c5f410fea0f535f50.1920x1080.jpg"
  ],
  "video": {
-  "steam_appid": 631510
+  "steam_appid": 631510,
+  "start": 3.5
  },
  "music": "epic"
 }
