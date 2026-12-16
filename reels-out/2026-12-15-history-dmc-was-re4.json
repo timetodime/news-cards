@@ -2,7 +2,7 @@
   "slug": "2026-12-15-history-dmc-was-re4",
   "job": "reels/2026-12-15-history-dmc-was-re4.json",
   "status": "ok",
-  "generated_at": "2026-12-16T00:19:01Z",
+  "generated_at": "2026-12-16T00:21:57Z",
   "spec": {
     "width": 1080,
     "height": 1920,
@@ -13,7 +13,6 @@
   "trailer_name": "DMCHD123_Trailer_ESRB_Steam",
   "clip_url": "https://video.akamai.steamstatic.com/store_trailers/631510/146385/7d07d2ebe2ed3aff95901f1e78d5b35e692e97d2/1750564352/hls_264_master.m3u8?t=1518545015",
   "rights": "official-trailer",
-  "picked_start": 0.0,
   "video_source": "footage",
   "credit": "Footage: CAPCOM Co., Ltd.",
   "music": "epic-1",
@@ -23,7 +22,7 @@
   "duration": 62.0,
   "width": 1080,
   "height": 1920,
-  "bytes": 21862928,
+  "bytes": 21946692,
   "has_audio": true,
   "preview": "reels-out/2026-12-15-history-dmc-was-re4.jpg"
 }
