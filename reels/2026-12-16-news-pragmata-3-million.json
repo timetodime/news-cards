@@ -1,0 +1,46 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Capcom (official IR)",
+    "url": "capcom.co.jp/ir/english/news/html/e261216.html - PRAGMATA sales top three million units (Dec 16, 2026 JST)"
+   },
+   {
+    "name": "Gematsu",
+    "url": "gematsu.com - PRAGMATA sales top three million (Dec 15, 2026, 9:30 PM EST)"
+   },
+   {
+    "name": "RPG Site",
+    "url": "rpgsite.net - Pragmata has sold over 3 million copies globally (Dec 16, 2026)"
+   },
+   {
+    "name": "Noisy Pixel",
+    "url": "noisypixel.net - Pragmata surpasses three million units sold worldwide (Dec 15, 2026)"
+   },
+   {
+    "name": "TwistedVoxel",
+    "url": "twistedvoxel.com - Pragmata reaches 3 million copies sold eight months after launch (Dec 16, 2026)"
+   },
+   {
+    "name": "Steam",
+    "url": "store.steampowered.com/app/3357650 - PRAGMATA (CAPCOM Co., Ltd.)"
+   }
+  ]
+ },
+ "script": {
+  "headline": "3 million sold",
+  "tag": "Pragmata by Capcom",
+  "body": "Capcom's new sci-fi IP Pragmata has topped *3 million sales* worldwide, eight months after its April 17 launch. It hit 1 million in 2 days and 2 million in 16. Out on PS5, Xbox Series, Switch 2 and PC."
+ },
+ "photo": "https://shared.fastly.steamstatic.com/community_assets/images/apps/3357650/5d35e316d15347f1bf378e756930909676d19054.jpg",
+ "images": [
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3357650/5ed21dc307cb775de7c6143b2222b423e6258067/page_bg_raw.jpg?t=1791454600",
+  "https://www.gematsu.com/wp-content/uploads/2026/12/PRAGMATA-Sales_12-15-26_Artwork.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3357650/341da3fa5338fad44ae87b2d14edfe6be80ff4c3/capsule_616x353.jpg?t=1791454600",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600"
+ ],
+ "video": {
+  "steam_appid": 3357650
+ },
+ "music": "hype"
+}
