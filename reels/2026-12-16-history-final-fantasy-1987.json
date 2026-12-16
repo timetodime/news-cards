@@ -1,0 +1,42 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "en.wikipedia.org/wiki/Final_Fantasy_(video_game) - JP release Dec 18, 1987 (Famicom), Square; dir. Hironobu Sakaguchi, music Nobuo Uematsu, art Yoshitaka Amano, programmer Nasir Gebelli; working title Fighting Fantasy changed to avoid conflict with the gamebook series; 200,000 copies planned, Sakaguchi asked for 400,000 to earn a sequel; Famicom shipped 520,000 in Japan; NA (NES) 1990"
+   },
+   {
+    "name": "Famitsu",
+    "url": "famitsu.com/article/202512/60728 - first Final Fantasy released Dec 18, 1987 (Famicom); originally planned as 'Fighting Fantasy'; Amano package art; Pixel Remaster on Switch/PS4/Xbox Series/PC/mobile"
+   },
+   {
+    "name": "Nintendo Life / Kotaku",
+    "url": "nintendolife.com/news/2015/05/final_fantasy_wasnt_named_for_the_reason_you_think - May 2015: Sakaguchi says original name Fighting Fantasy clashed with Steve Jackson / Ian Livingstone gamebooks; wanted 'FF' (efu efu); 'any word that started with F would've been fine'"
+   },
+   {
+    "name": "MCV/DEVELOP (Famitsu interview)",
+    "url": "mcvuk.com/development-news/sakaguchi-discusses-the-development-of-final-fantasy - Dec 13, 2007: Sakaguchi: initially only 200,000 copies were going to ship; he pleaded for 400,000 because at 200,000 there was no chance of a sequel; team of seven"
+   },
+   {
+    "name": "Steam / Square Enix",
+    "url": "store.steampowered.com/app/1173770 - FINAL FANTASY (Pixel Remaster), Square Enix, Jul 28, 2021; official trailers (ESRB EN - Trailer 2 / Out Now trailer / trailer)"
+   }
+  ]
+ },
+ "script": {
+  "headline": "39 years ago this week",
+  "tag": "Final Fantasy (1987)",
+  "body": "Square released Final Fantasy on the Famicom in Japan on Dec 18, 1987. It was almost called *Fighting Fantasy*, but a gamebook series had that name. Square planned 200,000 copies; Sakaguchi pushed for 400,000 so a sequel had a shot."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1173770/ss_d2d0f16f03c1d5808c7666768c0f4b3f822683c3.1920x1080.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1173770/ss_7e34ab09960bc0f761461c06433386e68c0a0174.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1173770/ss_270e296a9a7eb3d385eee10b5457b3529d793f78.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1173770/ss_d2737df16972378af59d067bf917efe0b1ee4749.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1173770/ss_52db92b8ee280b1ff1d6d3750e7f79f378bf2e38.1920x1080.jpg"
+ ],
+ "video": {
+  "steam_appid": 1173770
+ },
+ "music": "retro"
+}
