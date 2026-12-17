@@ -701,5 +701,22 @@
       "tiktok": "6b2301b2607d38ae5a46d506",
       "youtube": "6b2301b3d3b1d000f9e41999"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "kind": "history",
+    "format": "reel",
+    "slug": "2026-12-16-history-space-invaders-speedup",
+    "game": "Space Invaders (Taito arcade, 1978); footage/art from Space Invaders Extreme (Steam 744050, TAITO/KOMODO)",
+    "angle": "Fun fact: the aliens' speed-up was a hardware accident. Nishikado's Intel 8080 hardware couldn't move all 55 aliens at full speed; fewer aliens = less work per frame, so survivors moved faster, and he kept it as a gameplay mechanic instead of compensating",
+    "slot": "2026-12-16T18:00:00-08:00",
+    "video_source": "footage (Steam trailer 'SIE_Gameplay_Trailer_Final_Stage 5C_2018-02-13', Space Invaders Extreme, looped)",
+    "music": "retro (retro-2)",
+    "buffer": {
+      "instagram": "6b232b3b5124c03760f042f6",
+      "facebook": "6b232b3cb6be098f59430b77",
+      "tiktok": "6b232b3c5124c03760f04314",
+      "youtube": "6b232b3d5124c03760f04315"
+    }
   }
 ]
