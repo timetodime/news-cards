@@ -1,0 +1,44 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "en.wikipedia.org/wiki/Space_Invaders - Taito, Japan April 1978 (mass production July), Intel 8080 CPU, aliens start as five rows of eleven; processor rendered frames faster as aliens were destroyed; rather than compensate, Nishikado kept it as a gameplay mechanism (cited to Retro Gamer)"
+   },
+   {
+    "name": "IEEE Spectrum",
+    "url": "spectrum.ieee.org/space-invaders - Jan 29, 2022 reprint of Dec 1982 feature: Midway's Bill Adams says the hardware could only move a limited number of objects efficiently, so remaining invaders sped up as others were shot"
+   },
+   {
+    "name": "Tom's Hardware",
+    "url": "tomshardware.com/video-games/retro-gaming/space-invaders-arcade-game-ran-faster-as-enemies-died-due-to-intel-8080-bottleneck - Oct 26, 2025: no speed-up code in the source; fewer of the 55 aliens = less work per frame on the ~2 MHz Intel 8080, a 'hardware accident'"
+   },
+   {
+    "name": "GamesBeat",
+    "url": "gamesbeat.com/how-tomohiro-nishikado-created-space-invaders-46-years-ago-exclusive-interview - Sep 24, 2024: Nishikado built the game and its development tools in about 1.5 years; Taito released it in Japan April 1978; he wanted a game that gets harder to keep tension"
+   },
+   {
+    "name": "Steam / TAITO",
+    "url": "store.steampowered.com/app/744050 - Space Invaders Extreme (TAITO CORP., KOMODO), Feb 12, 2018; official trailer SIE_Gameplay_Trailer_Final_Stage 5C"
+   }
+  ]
+ },
+ "script": {
+  "headline": "THE CHIP WAS TOO SLOW",
+  "tag": "Space Invaders (1978)",
+  "body": "Tomohiro Nishikado built Space Invaders (1978) on hardware that couldn't move all 55 aliens at full speed. Every alien you shot lightened the load, so the rest moved *faster*. He kept the accident as a feature."
+ },
+ "photo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/744050/library_hero.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/744050/ss_6929c9fd1671aa3eff895fb21a936ad17b48e3dc.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/744050/ss_bcfcec8bc7c5ced8a656a718a9b687e75cb3753b.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/744050/ss_1b258497252c489048f9a3a9ff45d1d1a9b72ebf.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/744050/ss_28ea17a12a95d2934bc9e58d86dbdf9857b323f2.1920x1080.jpg"
+ ],
+ "video": {
+  "steam_appid": 744050,
+  "trailer": "Gameplay",
+  "credit": "Footage: TAITO / KOMODO"
+ },
+ "music": "retro"
+}
