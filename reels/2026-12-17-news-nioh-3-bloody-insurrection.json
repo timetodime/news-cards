@@ -1,0 +1,43 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Gematsu",
+    "url": "gematsu.com - Nioh 3 DLC Bloody Insurrection launches December 17; Complete Edition launches January 28, 2027 (Nov 23, 2026)"
+   },
+   {
+    "name": "Notebookcheck",
+    "url": "notebookcheck.net - Nioh 3 Bloody Insurrection launches before Xbox debut (Dec 4, 2026; PS5 + PC Dec 17, Nioh's Journey, Battlefield of Carnage)"
+   },
+   {
+    "name": "Wccftech",
+    "url": "wccftech.com - Nioh 3 Bloody Insurrection Battlefield of Carnage endgame (second and final DLC, PC/PS5 Dec 17)"
+   },
+   {
+    "name": "Noisy Pixel",
+    "url": "noisypixel.net - Nioh 3 Bloody Insurrection DLC launches December 17, Complete Edition January 28"
+   },
+   {
+    "name": "Steam",
+    "url": "store.steampowered.com/app/4003960 - Nioh 3 Bloody Insurrection (KOEI TECMO, release Dec 17, 2026); base game app 3681010"
+   }
+  ]
+ },
+ "script": {
+  "headline": "FINAL DLC OUT TODAY",
+  "tag": "Nioh 3 Bloody Insurrection",
+  "body": "Nioh 3's second and final DLC is out today on PS5 and PC: the 1638 Shimabara rebellion. It adds *a 4th difficulty, Nioh's Journey*, with Ethereal gear, plus the floor-by-floor Battlefield of Carnage endgame."
+ },
+ "photo": "https://www.gematsu.com/wp-content/uploads/2026/11/Nioh-3-DLC_11-23-26.jpg",
+ "images": [
+  "https://www.gematsu.com/wp-content/uploads/2026/11/Nioh-3_2026_11-23-26_001.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2026/11/Nioh-3_2026_11-23-26_005.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2026/11/Nioh-3_2026_11-23-26_010.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2026/11/Nioh-3_2026_11-23-26_015.jpg"
+ ],
+ "video": {
+  "steam_appid": 4003960,
+  "trailer": "Bloody Insurrection"
+ },
+ "music": "epic"
+}
