@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-17-news-nioh-3-bloody-insurrection",
+  "job": "reels/2026-12-17-news-nioh-3-bloody-insurrection.json",
+  "status": "ok",
+  "generated_at": "2026-12-17T19:36:32Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Nioh 3 - Bloody Insurrection DLC Vol. 2 Launch Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/4003960/1745339585/2d84028104c6fbd2ea3847bf7c063dee8039f5a0/1797484126/hls_264_master.m3u8?t=1797485571",
+  "rights": "official-trailer",
+  "picked_start": 30.0,
+  "video_source": "footage",
+  "credit": "Footage: KOEI TECMO GAMES CO., LTD.",
+  "music": "epic-1",
+  "music_vibe": "epic",
+  "file": "2026-12-17-news-nioh-3-bloody-insurrection.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-17-news-nioh-3-bloody-insurrection.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 46378279,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-17-news-nioh-3-bloody-insurrection.jpg"
+}
