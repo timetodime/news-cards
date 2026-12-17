@@ -1,0 +1,50 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Famitsu",
+    "url": "famitsu.com/article/202512/60477 - first Rockman released on Famicom Dec 17, 1987; famitsu.com/article/202512/60479 - Rockman X released on Super Famicom Dec 17, 1993"
+   },
+   {
+    "name": "Time Extension",
+    "url": "timeextension.com/news/2022/12/anniversary-the-first-mega-man-game-released-35-years-ago-today - Rock Man launched in Japan Dec 17, 1987 on Famicom; built for home consoles, not an arcade port"
+   },
+   {
+    "name": "Game Informer",
+    "url": "gameinformer.com 2017/12/27 'Celebrating Mega Man's 30th anniversary' - six-person team led by Akira Kitamura; Kitamura's first robot was white; Inafune went blue because the NES had a greater range of blue hues; US name pushed by Capcom USA"
+   },
+   {
+    "name": "Siliconera / My Nintendo News",
+    "url": "siliconera.com 2013-08-31 (PAX Prime talk) - Inafune first found a blue hero 'gross'; team argued the Famicom/NES had more shades of blue than any other colour"
+   },
+   {
+    "name": "Inverse",
+    "url": "inverse.com/gaming/mega-man-x-anniversary-30-years-1993 - Mega Man X original release Dec 17, 1993"
+   },
+   {
+    "name": "Capcom IR / Rockman Corner",
+    "url": "capcom.co.jp/ir/english/business/salesdata.html - Mega Man series 45.0M units; rockman-corner.com 2026/01 - 44M units as of Dec 31, 2025"
+   },
+   {
+    "name": "Steam / Capcom",
+    "url": "store.steampowered.com/app/363440 - Mega Man Legacy Collection (Mega Man 1-6), Capcom, Aug 24, 2015; Announcement Trailer"
+   }
+  ]
+ },
+ "script": {
+  "headline": "39 years ago today",
+  "tag": "Mega Man (1987)",
+  "body": "Capcom released Rockman on the Famicom in Japan on Dec 17, 1987, a console original, not an arcade port. He's blue because the NES had *the most shades of blue*. Mega Man X hit Japan on the same date in 1993."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/363440/library_hero.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/363440/ss_fda7fd91ceb571c3939c29c35f484257901cc2d6.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/363440/ss_d09c314ebaeb228834810ecdb3b0ad2955743e0d.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/363440/ss_e627980a8daa5943cd935783fd1e2eec10cfc267.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/363440/ss_3f7d55643fd2f9913dc461c6e4f5a10d0d278f86.1920x1080.jpg"
+ ],
+ "video": {
+  "steam_appid": 363440
+ },
+ "music": "retro"
+}
