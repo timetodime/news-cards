@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-17-news-long-dark-2-first-gameplay",
+  "job": "reels/2026-12-17-news-long-dark-2-first-gameplay.json",
+  "status": "ok",
+  "generated_at": "2026-12-17T14:36:57Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "BLACKFROST Announcement Teaser",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/1586260/795794/b6447c6b11a410e09845cb9e763b6744af42c459/1751006602/hls_264_master.m3u8?t=1734054953",
+  "rights": "official-trailer",
+  "picked_start": 10.0,
+  "video_source": "footage",
+  "credit": "Footage: Hinterland Studio Inc.",
+  "music": "dark-1",
+  "music_vibe": "dark",
+  "file": "2026-12-17-news-long-dark-2-first-gameplay.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-17-news-long-dark-2-first-gameplay.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 20379721,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-17-news-long-dark-2-first-gameplay.jpg"
+}
