@@ -759,7 +759,7 @@
   "format": "reel",
   "slug": "2026-12-17-news-thief-vr-studio-administration",
   "game": "Thief VR: Legacy of Shadow (Maze Theory / Vertigo Games; Steam 2800080)",
-  "angle": "Studio finances: Maze Theory Games Ltd entered administration 8 May 2026 (Gazette notice 5135093, Cowgills); filings reported Dec 17 show it borrowed ~£800K against a game's forecast revenue, publisher reported ~£100K vs £2M expected (game unnamed in filings, PC Gamer: likely Thief VR); pre-pack sale of business + all 16 staff for £40K to lender-formed Maze Theory Games Studio Ltd; parent Maze Theory Games Group being wound up (Dec 10 vote). Project Hail Mary VR launched Nov 2026. Verified: PC Gamer, TalkEsport, The London Gazette, Steam",
+  "angle": "Studio finances: Maze Theory Games Ltd entered administration 8 May 2026 (Gazette notice 5135093, Cowgills); filings reported Dec 17 show it borrowed ~\u00a3800K against a game's forecast revenue, publisher reported ~\u00a3100K vs \u00a32M expected (game unnamed in filings, PC Gamer: likely Thief VR); pre-pack sale of business + all 16 staff for \u00a340K to lender-formed Maze Theory Games Studio Ltd; parent Maze Theory Games Group being wound up (Dec 10 vote). Project Hail Mary VR launched Nov 2026. Verified: PC Gamer, TalkEsport, The London Gazette, Steam",
   "slot": "2026-12-17T10:00:00-08:00",
   "video_source": "footage (Steam 'Launch Trailer')",
   "music": "dark (dark-2)",
@@ -768,6 +768,23 @@
    "facebook": "6b241064fc674e16fb8baeec",
    "tiktok": "6b241065419e5fc94184d128",
    "youtube": "6b2410666fe8550da15fe1d4"
+  }
+ },
+ {
+  "date": "2026-12-17",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-17-news-nioh-3-bloody-insurrection",
+  "game": "Nioh 3 (Team NINJA / KOEI TECMO) - Bloody Insurrection DLC (Steam 4003960; base 3681010)",
+  "angle": "DLC launch Dec 17 on PS5 + PC (Steam): second and final story DLC, 1638 Shimabara rebellion (castle town, caverns under Mount Unzen, Hara Castle; Amakusa Shiro, Tachibana Muneshige), new Martial Arts per weapon type, Ninjutsu, Onmyo Magic; Nioh's Journey = 4th difficulty with Ethereal gear (needs both DLCs + clearing Enlightened One's Journey); Battlefield of Carnage floor/war-front endgame; Complete Edition + Xbox Series debut Jan 28, 2027; Season Pass $39.99. Standalone $19.99 seen only on SteamRaw (left off card). Verified: Gematsu, Notebookcheck, Wccftech, Noisy Pixel, TheClick, Steam DLC listing",
+  "slot": "2026-12-17T13:00:00-08:00",
+  "video_source": "footage (Steam 'Nioh 3 - Bloody Insurrection DLC Vol. 2 Launch Trailer')",
+  "music": "epic (epic-1)",
+  "buffer": {
+   "instagram": "6b243a59b196dd4b84f89b2e",
+   "facebook": "6b243a5a755da3bd20f491ff",
+   "tiktok": "6b243a5a14222dcac6263eea",
+   "youtube": "6b243a5b755da3bd20f4924e"
   }
  }
 ]
