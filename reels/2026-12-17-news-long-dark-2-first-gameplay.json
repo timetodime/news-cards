@@ -1,0 +1,50 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Hinterland Studio (official YouTube)",
+    "url": "youtube.com/watch?v=KdKa-Pw_rzM - BLACKFROST: The Long Dark 2 first gameplay reveal (premiered Dec 17, 7:00 AM JST)"
+   },
+   {
+    "name": "Steam",
+    "url": "store.steampowered.com/app/1586260 - BLACKFROST: The Long Dark 2 (Early Access 2027, online co-op)"
+   },
+   {
+    "name": "GamingOnLinux",
+    "url": "gamingonlinux.com - See the first gameplay reveal of BLACKFROST: The Long Dark 2 (Dec 17, 2026)"
+   },
+   {
+    "name": "Gaming.net",
+    "url": "gaming.net - BLACKFROST Reveals First Gameplay and Early Access Plans (Dec 16, 2026)"
+   },
+   {
+    "name": "PC Gamer",
+    "url": "pcgamer.com - Hinterland just released the first gameplay footage of The Long Dark 2 (Dec 17, 2026)"
+   },
+   {
+    "name": "AltChar",
+    "url": "altchar.com - Blackfrost: The Long Dark 2's first gameplay (Dec 17, 2026)"
+   },
+   {
+    "name": "Game*Spark",
+    "url": "en.gamespark.jp - BLACKFROST gets first gameplay footage Dec. 17 (Dec 15, 2026)"
+   }
+  ]
+ },
+ "script": {
+  "headline": "20+ min of gameplay",
+  "tag": "The Long Dark 2",
+  "body": "Hinterland just showed BLACKFROST's first gameplay: 20+ minutes of reworked fire-building with fuel slots, rock rings and a visible heat radius, plus tree felling. Online co-op is in, and Steam Early Access lands *in 2027*."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586260/ss_64496beb07de3088513d094eb6d2927cc9069982.1920x1080.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586260/ss_e5378287fdd892338b443571a5a758374ae7739a.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586260/ss_ef4094f21a5901d9bb24e390e5856930970e5c60.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586260/page_bg_raw.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586260/ss_eaeb0c04df28e8506b90fdf59fc8d449856bbb67.1920x1080.jpg"
+ ],
+ "video": {
+  "steam_appid": 1586260
+ },
+ "music": "dark"
+}
