@@ -1,0 +1,44 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Gematsu",
+    "url": "gematsu.com - DokeV launches in 2028 for PS5, Xbox Series, and PC; gameplay trailer (Dec 16, 2026)"
+   },
+   {
+    "name": "GamingBolt",
+    "url": "gamingbolt.com - DokeV launches in 2028 for Xbox Series X/S, PS5, and PC, as new gameplay debuts (Dec 16, 2026)"
+   },
+   {
+    "name": "PlayStation LifeStyle",
+    "url": "playstationlifestyle.net - DokeV gameplay trailer, 2028 release (Dec 16, 2026)"
+   },
+   {
+    "name": "VGTimes",
+    "url": "vgtimes.com - DokeV gets new gameplay trailer, with release planned for 2028 (Dec 16, 2026)"
+   },
+   {
+    "name": "PlayStation (official YouTube)",
+    "url": "youtube.com/watch?v=1oZjwUUNIpU - DokeV - Development Update: 2026 Gameplay"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Back after 5 years",
+  "tag": "DokeV",
+  "body": "Pearl Abyss just showed DokeV's first gameplay in years: a Korean coastal city full of Dokebi creatures adults can't see, giant toy hammers and skateboarding. It launches *in 2028* on PS5, Xbox Series X|S and PC."
+ },
+ "photo": "https://www.gematsu.com/wp-content/uploads/2026/12/DokeV_2026_12-16-26_001.jpg",
+ "images": [
+  "https://www.gematsu.com/wp-content/uploads/2026/12/DokeV_2026_12-16-26_002.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2021/08/DokeV_2021_08-25-21_003.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2021/08/DokeV_2021_08-25-21_005.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2021/08/DokeV_2021_08-25-21_002.jpg"
+ ],
+ "video": {
+  "url": "https://www.youtube.com/watch?v=1oZjwUUNIpU",
+  "rights": "official-trailer",
+  "credit": "Footage: Pearl Abyss via PlayStation"
+ },
+ "music": "fun"
+}
