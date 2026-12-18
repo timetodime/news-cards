@@ -1,0 +1,27 @@
+{
+ "story": {
+  "sources": [
+   {"name": "My Nintendo News", "url": "mynintendonews.com - Dispatch uncensored update approved by Nintendo, coming soon to Switch & Switch 2 (Dec 18, 2026)"},
+   {"name": "GBAtemp / Nintendo Everything", "url": "gbatemp.net - AdHoc says Dispatch will be uncensored on Switch and Switch 2 (Dec 18, 2026; AdHoc statement via Nintendo Everything)"},
+   {"name": "GameLoop", "url": "gameloop.gg - Dispatch Uncensored Update Approved for Switch and Switch 2 (Dec 18, 2026)"},
+   {"name": "Nintendo Life", "url": "nintendolife.com - Dispatch Is Going Fully Uncensored On Switch 1 & 2 In An Upcoming Update (Dec 18, 2026)"},
+   {"name": "Gematsu", "url": "gematsu.com - Dispatch 'HR Violations' update addresses some censorship on Switch 2 and Switch (Jun 17, 2026)"},
+   {"name": "Steam", "url": "store.steampowered.com/app/2592160 - Dispatch (AdHoc Studio, Oct 22, 2025)"}
+  ]
+ },
+ "script": {
+  "headline": "UNCENSORED ON SWITCH",
+  "tag": "Dispatch",
+  "body": "AdHoc Studio says Nintendo approved a fully uncensored Dispatch for Switch and Switch 2, with *the same content as every other platform*. No date yet: it arrives after the holidays in the Americas, Europe, Australia and NZ."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/ss_3a9be55a630dc9c9553eda8a1ec5a91b7d46ae01.1920x1080.jpg?t=1796288533",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/ss_6aa03b03ee710fe218e3be4bc54975e4c34d7d8a.1920x1080.jpg?t=1796288533",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/ss_63fae45adf446403f79e87bd910a108b5738d21e.1920x1080.jpg?t=1796288533",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/ss_32dbaa5dabe09fbdef5373c229a1a1b76971328e.1920x1080.jpg?t=1796288533",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/ss_e821251aca2d2f5a6ac255b788cbf6c02904f379.1920x1080.jpg?t=1796288533"
+ ],
+ "video": {"steam_appid": 2592160, "trailer": "Release Date"},
+ "music": "fun",
+ "footage_volume": 0
+}
