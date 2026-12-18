@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-17-news-stranger-than-heaven-demo",
+  "job": "reels/2026-12-17-news-stranger-than-heaven-demo.json",
+  "status": "ok",
+  "generated_at": "2026-12-18T03:01:53Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": " STRANGER THAN HEAVEN | Cast & Story Reveal Trailer (EN)_202607",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/4260840/856039096/49b54c9b61e6d6f1ed834fb60a9cbcd86bc4d27e/1784791368/hls_264_master.m3u8?t=1784823062",
+  "rights": "official-trailer",
+  "picked_start": 195.0,
+  "video_source": "footage",
+  "credit": "Footage: SEGA",
+  "music": "hype-1",
+  "music_vibe": "hype",
+  "file": "2026-12-17-news-stranger-than-heaven-demo.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-17-news-stranger-than-heaven-demo.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 36299821,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-17-news-stranger-than-heaven-demo.jpg"
+}
