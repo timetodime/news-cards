@@ -1,0 +1,24 @@
+{
+ "story": {
+  "sources": [
+   {"name": "SEGA", "url": "sega.prezly.com - STRANGER THAN HEAVEN free Prologue Demo now available (press release, Dec 17, 2026)"},
+   {"name": "Gematsu", "url": "gematsu.com - STRANGER THAN HEAVEN 'Prologue Demo' now available for PS5, Xbox Series (Dec 17, 2026)"},
+   {"name": "Siliconera", "url": "siliconera.com - Try the Stranger than Heaven Prologue Demo on Consoles (Dec 17, 2026)"},
+   {"name": "Steam", "url": "store.steampowered.com/app/4260840 - STRANGER THAN HEAVEN (SEGA / RGG Studio, Jan 15, 2027)"}
+  ]
+ },
+ "script": {
+  "headline": "FREE DEMO OUT NOW",
+  "tag": "Stranger Than Heaven",
+  "body": "RGG Studio's Stranger Than Heaven has a free Prologue Demo out now on PS5 and Xbox Series: 1915 Kokura and its split-body combat. *Your save carries over* to the full game on Jan 15, plus a Bamboo Bokuto weapon."
+ },
+ "photo": "https://www.gematsu.com/wp-content/uploads/2026/12/STRANGER-HEAVEN-Demo_12-17-26.jpg",
+ "images": [
+  "https://xboxwire.thesourcemediaassets.com/sites/2/2026/06/06-6a01b6c52df722a8ad8e.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2026/12/STRANGER-THAN-HEAVEN_12-07-26.jpg",
+  "https://www.siliconera.com/wp-content/uploads/2026/08/ss-f65464e2f5e566b75133e70b66835eaa1426b3461920x1080.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4260840/3e40b76faf9a3eafb4397dd51308eb2e48ac3660/header.jpg?t=1797356011"
+ ],
+ "video": {"steam_appid": 4260840, "trailer": "Demo"},
+ "music": "hype"
+}
