@@ -1,0 +1,38 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Famitsu",
+    "url": "famitsu.com/news/202212/18286506.html + famitsu.com/article/202512/60729 - Grandia released Dec 18, 1997 on Sega Saturn, Game Arts; polygon backgrounds with 2D sprite characters; IP gauge, critical attacks hit enemy IP"
+   },
+   {
+    "name": "Wikipedia",
+    "url": "en.wikipedia.org/wiki/Grandia_(video_game) - Saturn JP Dec 18, 1997 (Game Arts / ESP); fully rotational camera; striking an enemy preparing an attack cancels it; PS1 NA Oct 26, 1999 (SCEA), EU Mar 31, 2000; HD Remaster Steam Oct 15, 2019"
+   },
+   {
+    "name": "Hardcore Gaming 101",
+    "url": "hardcoregaming101.net/grandia - fully 3D polygonal world with character sprites, 360 degree camera; critical attacks can cancel an enemy's action; no English release until the 1999 PlayStation port"
+   },
+   {
+    "name": "Steam / GungHo",
+    "url": "store.steampowered.com/app/1034860 - GRANDIA HD Remaster (GungHo Online Entertainment America; Game Arts, Sickhead Games), Oct 15, 2019; released for SEGA Saturn in 1997 and PlayStation in 1999; GRANDIA HD Remaster Trailer"
+   }
+  ]
+ },
+ "script": {
+  "headline": "29 years ago today",
+  "tag": "Grandia (1997)",
+  "body": "Game Arts released Grandia on the Sega Saturn in Japan on Dec 18, 1997: sprite heroes in a fully 3D world with a 360-degree camera. Its IP gauge let a critical hit *cancel enemy attacks*. The West got it on PS1 in 1999."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1034860/ss_ab62cb70aad86cea707b978a3d69fdf9fe30b713.1920x1080.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1034860/ss_543ad12788f51f3fc7541e078df0d66375f911b3.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1034860/ss_969b67608071a457fb1c8ce6ad2f908f0f00e34e.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1034860/ss_5ddfc7f95e7215563d9e5114688b717314fe0505.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1034860/ss_f0520401d63c134a73988001228d370c33290ec1.1920x1080.jpg"
+ ],
+ "video": {
+  "steam_appid": 1034860
+ },
+ "music": "retro"
+}
