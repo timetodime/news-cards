@@ -1,0 +1,39 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Gematsu",
+    "url": "gematsu.com - poncle announces four-player party game Vampire Party for PC, now available (Dec 18, 2026)"
+   },
+   {
+    "name": "GameSpot",
+    "url": "gamespot.com - Vampire Survivor Dev's New Party Game Is Free For A Limited Time (Dec 18, 2026)"
+   },
+   {
+    "name": "Insider Gaming",
+    "url": "insider-gaming.com - Vampire Survivors developer Shadow Drops New Game, Vampire Party (Dec 18, 2026)"
+   },
+   {
+    "name": "Steam",
+    "url": "store.steampowered.com/app/5711280 - Vampire Party (poncle; $1.99, 100% off)"
+   }
+  ]
+ },
+ "script": {
+  "headline": "FREE FOR 48 HOURS",
+  "tag": "Vampire Party",
+  "body": "Vampire Survivors studio poncle just shadow-dropped Vampire Party on Steam: up to 4 players throw rocks, missiles and each other. It's *free for its first 48 hours* (until Dec 20), then $1.99."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/e2ad6e261351835b837f82a72a1afebed954dfec/ss_e2ad6e261351835b837f82a72a1afebed954dfec.1920x1080.jpg?t=1797617979",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/d9c3f71245e6285944b9a7743730f711623e04ca/ss_d9c3f71245e6285944b9a7743730f711623e04ca.1920x1080.jpg?t=1797617979",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/3a491304fb08b523ddb37b632afe79c6173e2741/ss_3a491304fb08b523ddb37b632afe79c6173e2741.1920x1080.jpg?t=1797617979",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/fb09c561ff1b3ecabaa0167239af696cd1f9f144/ss_fb09c561ff1b3ecabaa0167239af696cd1f9f144.1920x1080.jpg?t=1797617979",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/ec9bc14da12260c1c1d17312efbf55a6c2154c03/ss_ec9bc14da12260c1c1d17312efbf55a6c2154c03.1920x1080.jpg?t=1797617979"
+ ],
+ "video": {
+  "steam_appid": 5711280,
+  "trailer": "Gameplay Trailer"
+ },
+ "music": "fun"
+}
