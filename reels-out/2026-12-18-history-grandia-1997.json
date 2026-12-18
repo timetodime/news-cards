@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-18-history-grandia-1997",
+  "job": "reels/2026-12-18-history-grandia-1997.json",
+  "status": "ok",
+  "generated_at": "2026-12-18T21:25:44Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "GRANDIA HD Remaster Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/1034860/239552/89a76b803669f7800b94348484452e664a11e3fb/1751179327/hls_264_master.m3u8?t=1571160825",
+  "rights": "official-trailer",
+  "picked_start": 17.406000000000006,
+  "video_source": "footage",
+  "credit": "Footage: GungHo Online Entertainment America, Inc.",
+  "music": "retro-2",
+  "music_vibe": "retro",
+  "file": "2026-12-18-history-grandia-1997.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-18-history-grandia-1997.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 25424491,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-18-history-grandia-1997.jpg"
+}
