@@ -1,0 +1,44 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "PC Gamer",
+    "url": "pcgamer.com/heres-whats-happening-inside-fallout-3s-metro-train - Phil Savage, Jul 22, 2015: GECK shows the moving Metro cab in Broken Steel is an arm armor item 'DLC03MetroCarArmor'; after repairing the train the player turns it on, a script equips the item and plays the 'LooseDLC03MetroCamera' animation; 'an ingenious workaround to an engine limitation'; corrects the 4chan 'NPC wearing a train hat' claim"
+   },
+   {
+    "name": "Kotaku",
+    "url": "kotaku.com/turns-out-fallout-3s-trains-were-actually-equipped-to-1719572837 - Nathan Grayson, Jul 22, 2015: it's the player, not an NPC; the train replaces the character's arm; Fallout 3 wasn't built to feature functional subway trains"
+   },
+   {
+    "name": "GameSkinny",
+    "url": "gameskinny.com/news/the-truth-behind-fallout-3s-presidential-metro - Ford James, Jul 22, 2015: the player character wears the train as an armor piece replacing the right hand; camera animation plays along the track"
+   },
+   {
+    "name": "Engadget / TechCrunch",
+    "url": "engadget.com/2009-04-21-broken-steel-dlc-makes-fallout-3-endless-on-may-5 - Broken Steel (third Fallout 3 DLC) released May 5, 2009 on Xbox 360 and PC"
+   },
+   {
+    "name": "Steam / Bethesda",
+    "url": "store.steampowered.com/app/22370 - Fallout 3: Game of the Year Edition (Bethesda Game Studios / Bethesda Softworks), includes Broken Steel; official 'Fallout 3 Broken Steel Trailer'"
+   }
+  ]
+ },
+ "script": {
+  "headline": "YOU ARE THE TRAIN",
+  "tag": "Fallout 3: Broken Steel",
+  "body": "Fallout 3's Broken Steel DLC (2009) fakes its Presidential Metro ride. Turn the train on and the game equips the car as armor that replaces *your right hand*, so you are the train. A 2015 dig in Bethesda's editor revealed it."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22370/ss_2405f21839a5cec01918a5f6fe7cae0b80422107.1920x1080.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22370/ss_bc45b3514bd9d10450e0f56cf6ca110d487ab9f1.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22370/ss_b37fe0d332ed8877e06a2b18efc95b1dab2a54af.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22370/ss_d770133d0a0c1b9b73fa31f20f29fe6617b73cfb.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22370/ss_18517b1865f2ea003836002dbdd4f88001a40913.1920x1080.jpg"
+ ],
+ "video": {
+  "steam_appid": 22370,
+  "trailer": "Broken Steel"
+ },
+ "music": "fun",
+ "footage_volume": 0
+}
