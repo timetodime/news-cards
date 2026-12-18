@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-18-news-vampire-party-free",
+  "job": "reels/2026-12-18-news-vampire-party-free.json",
+  "status": "ok",
+  "generated_at": "2026-12-18T19:36:13Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Gameplay Trailer 1",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/5711280/1851532690/522babf8387f45044f148ecbb0fa8429f7602f2c/1797589398/hls_264_master.m3u8?t=1797591494",
+  "rights": "official-trailer",
+  "picked_start": 18.155,
+  "video_source": "footage",
+  "credit": "Footage: poncle",
+  "music": "fun-2",
+  "music_vibe": "fun",
+  "file": "2026-12-18-news-vampire-party-free.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-18-news-vampire-party-free.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 31034480,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-18-news-vampire-party-free.jpg"
+}
