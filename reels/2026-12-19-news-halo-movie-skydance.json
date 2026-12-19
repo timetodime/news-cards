@@ -1,0 +1,24 @@
+{
+ "story": {
+  "sources": [
+   {"name": "Xbox Wire", "url": "news.xbox.com - Expanding the Worlds of Halo and Warcraft with Skydance (Dec 18, 2026; official)"},
+   {"name": "Skydance", "url": "skydance.com/news/press - Skydance and Xbox expand partnership with new Halo feature film and Warcraft television series (Dec 18, 2026; official)"},
+   {"name": "Kotaku", "url": "kotaku.com - Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way (Dec 18, 2026)"},
+   {"name": "Insider Gaming", "url": "insider-gaming.com - XBOX and Skydance Partner for Halo Film and Warcraft Series (Dec 19, 2026)"}
+  ]
+ },
+ "script": {
+  "headline": "Halo movie confirmed",
+  "tag": "Halo & Warcraft",
+  "body": "Xbox and Skydance confirmed the *first-ever Halo movie* and a Warcraft TV series from Fallout show producers Jonathan Nolan and Lisa Joy. No director, cast or release date for either yet."
+ },
+ "photo": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Deliverance_1-17b6d5f5966a72948bd6.jpg",
+ "images": [
+  "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Deliverance_1-17b6d5f5966a72948bd6-1024x576.jpg",
+  "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Backwater_3-4761d92082b9f7d8b296-1024x576.jpg",
+  "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Zero-Four_map-738a16c7b188d39a6ecf-1024x576.jpg",
+  "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Touchdown_1-161d7456e1b2bd448682.jpg"
+ ],
+ "video": {"steam_appid": 2806050},
+ "music": "epic"
+}
