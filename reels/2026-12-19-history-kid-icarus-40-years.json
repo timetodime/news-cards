@@ -1,0 +1,40 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Famitsu",
+    "url": "famitsu.com/news/202112/19244748.html - Hikari Shinwa: Palutena no Kagami (Kid Icarus) released Dec 19, 1986 (Showa 61) on Famicom Disk System; very hard; 3DS VC 2012, Nintendo Switch Online; Uprising 3DS Mar 22, 2012"
+   },
+   {
+    "name": "Wikipedia",
+    "url": "en.wikipedia.org/wiki/Kid_Icarus - FDS JP Dec 19, 1986; EU NES Feb 15, 1987; NA Jul 1987; Nintendo R&D1; Toru Osawa only staff member at the start, more staff after Metroid (Nintendo Dream #118, 2004); disk saves vs NES passwords; composer Hirokazu Tanaka; Pit in Brawl 2008; Nintendo Classics 2019"
+   },
+   {
+    "name": "Nintendo Life",
+    "url": "nintendolife.com/news/2016/12/video_happy_birthday_pit_-_the_30th_anniversary_of_kid_icarus - JP release 19 Dec 1986; Osawa largely alone in summer 1986 while Metroid staff vacationed; hidden experience system"
+   },
+   {
+    "name": "Nintendo Wire",
+    "url": "nintendowire.com/news/2016/12/19/shining-light-30th-anniversary-kid-icarus - released Dec 19, 1986; Metroid team moved on to help; Of Myths and Monsters 1991; Pit in Brawl 2008; Uprising 2012"
+   },
+   {
+    "name": "Nintendo UK (official)",
+    "url": "nintendo.com/en-gb/Games/Nintendo-3DS-download-software/3D-Classics-Kid-Icarus-275130.html - 'from the creators of Metroid'; 3D Classics remake"
+   }
+  ]
+ },
+ "script": {
+  "headline": "40 years ago today",
+  "tag": "Kid Icarus (1986)",
+  "body": "Nintendo launched Kid Icarus on the Famicom Disk System in Japan on Dec 19, 1986. Designer Toru Osawa began it *as a one-man project* before the Metroid team joined. Pit later returned in Smash Bros. and Uprising (2012)."
+ },
+ "photo": "https://images.nintendolife.com/2dd0b718db6c0/1280x720.jpg",
+ "images": [
+  "https://www.famitsu.com/images/000/244/748/y_61baa8a7d5217.jpg",
+  "https://www.famitsu.com/images/000/244/748/y_61baa8b551a2f.jpg",
+  "https://www.famitsu.com/images/000/244/748/y_61baa8aec9871.jpg",
+  "https://www.famitsu.com/images/000/244/748/y_61baa89f10080.jpg",
+  "https://assets.nintendo.com.au/image/upload/f_auto,q_auto/c_scale,dpr_1.5,w_1504/v1619133997/NAL/3DS/Kid%20Icarus:%20Uprising/Kid_Icarus_Uprising_image1600w"
+ ],
+ "music": "retro"
+}
