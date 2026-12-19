@@ -1003,5 +1003,22 @@
    "facebook": "6b26df87425e7504c4568beb",
    "tiktok": "6b26df87544619e160ba1e32"
   }
+ },
+ {
+  "date": "2026-12-19",
+  "kind": "history",
+  "format": "reel",
+  "slug": "2026-12-19-history-kid-icarus-40-years",
+  "game": "Kid Icarus / Hikari Shinwa: Palutena no Kagami (Nintendo R&D1, Famicom Disk System 1986)",
+  "angle": "40th anniversary: Japan FDS release Dec 19, 1986 (Famitsu, Wikipedia, Nintendo Life, Nintendo Wire); designer Toru Osawa started it as the only staff member before the Metroid team joined (Nintendo Dream #118 via Wikipedia; Nintendo Life; Nintendo Wire); NES EU Feb 15, 1987 / NA Jul 1987; disk saves vs NES passwords; music Hirokazu Tanaka; 1991 Game Boy sequel, Pit back in Brawl 2008 and Uprising 2012",
+  "slot": "2026-12-19T15:00:00-08:00",
+  "video_source": "stills (no Steam release; official Nintendo trailers are YouTube-only, which blocks GitHub's servers)",
+  "music": "retro (retro-1)",
+  "duration": 62.0,
+  "buffer": {
+   "instagram": "6b26f600c7a6e541bdee7179",
+   "facebook": "6b26f6018853afb10bea5be0",
+   "tiktok": "6b26f601425e7504c45f0dec"
+  }
  }
 ]
