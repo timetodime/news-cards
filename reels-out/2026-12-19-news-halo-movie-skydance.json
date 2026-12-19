@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-19-news-halo-movie-skydance",
+  "job": "reels/2026-12-19-news-halo-movie-skydance.json",
+  "status": "ok",
+  "generated_at": "2026-12-19T19:46:24Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Firefight",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/2806050/1316370712/c746d4efea0b4b2cff1b066e1ae2e5c7c2a15a4e/1796935393/hls_264_master.m3u8?t=1797357604",
+  "rights": "official-trailer",
+  "picked_start": 10.010000000000005,
+  "video_source": "footage",
+  "credit": "Footage: Xbox Game Studios",
+  "music": "epic-1",
+  "music_vibe": "epic",
+  "file": "2026-12-19-news-halo-movie-skydance.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-19-news-halo-movie-skydance.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 42749582,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-19-news-halo-movie-skydance.jpg"
+}
