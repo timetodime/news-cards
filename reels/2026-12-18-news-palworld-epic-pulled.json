@@ -1,0 +1,43 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Epic Games",
+    "url": "x.com - Epic Games Store statement on Palworld and the Depresso outfit (Dec 17, 2026)"
+   },
+   {
+    "name": "Kotaku",
+    "url": "kotaku.com - Fortnite Abruptly Cancels Planned Palworld Collaboration: 'We Messed Something Up' (Dec 18, 2026)"
+   },
+   {
+    "name": "PC Gamer",
+    "url": "pcgamer.com - 'We messed something up,' Epic says as it removes Palworld from its store just 3 days after launch (Dec 18, 2026)"
+   },
+   {
+    "name": "Massively OP",
+    "url": "massivelyop.com - Epic Games unceremoniously removes Palworld from its game store and cancels its Fortnite pre-order skin (Dec 18, 2026)"
+   },
+   {
+    "name": "Output Lag",
+    "url": "outputlag.com - Epic is refunding every Palworld buyer and giving them the game free (Dec 18, 2026)"
+   }
+  ]
+ },
+ "script": {
+  "headline": "EPIC PULLED PALWORLD",
+  "tag": "Fortnite x Palworld",
+  "body": "Palworld vanished from the Epic Games Store days after its Dec 15 debut there, and the free Fortnite Depresso skin is cancelled. Epic says it *messed something up*: buyers get a refund and keep the game free."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_f81b7c4f20be3b99f76a1415c4cdb9b444c99b97.1920x1080.jpg?t=1797307552",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/e2c34987fa3f3893480afed747b0c2ede52e5a31/ss_e2c34987fa3f3893480afed747b0c2ede52e5a31.1920x1080.jpg?t=1797307552",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_b3cea7c9f04a67d784d4c6a0c157a11d6268b189.1920x1080.jpg?t=1797307552",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/efec2f6aaaca15d66e30455e3b57383fdaa246c5/ss_efec2f6aaaca15d66e30455e3b57383fdaa246c5.1920x1080.jpg?t=1797307552",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_1e6f7cf3c58086df2a3e9b13a988c2681d372b2d.1920x1080.jpg?t=1797307552"
+ ],
+ "video": {
+  "steam_appid": 1623730,
+  "trailer": "Side by Side Update Launch"
+ },
+ "music": "dark"
+}
