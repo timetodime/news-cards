@@ -1,0 +1,35 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Steam (Redbeet Interactive)",
+    "url": "store.steampowered.com/news/app/648800 - Raft: The Deep - Expansion Coming Early 2027 (Dec 18, 2026)"
+   },
+   {
+    "name": "PC Gamer",
+    "url": "pcgamer.com - Four years since it left early access, popular survival sim Raft is getting its first expansion (Dec 19, 2026)"
+   },
+   {
+    "name": "VGTimes",
+    "url": "vgtimes.com - Raft: The Deep Trailer Reveals an Ocean-Depth Expansion Coming in 2027 (Dec 18, 2026)"
+   }
+  ]
+ },
+ "script": {
+  "headline": "FIRST EXPANSION EVER",
+  "tag": "Raft: The Deep",
+  "body": "Raft is finally heading below the waves: its first expansion, The Deep, adds a *diving bell* for exploring sunken ruins, puzzles and new story. It lands in early 2027, over four years after Raft left early access."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/ss_e5d26eea3a2e068518095a9596380ab384da6e80.1920x1080.jpg?t=1727184011",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/ss_c22b2ff5ba5609f74e61b5feaa5b7a1d7fd1dbd3.1920x1080.jpg?t=1727184011",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/ss_56914c026da8c8411974bd0e2e8cb81a0331ba99.1920x1080.jpg?t=1727184011",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/ss_dddecb78ba5ae9eecbe17a22f09f5281609d63a0.1920x1080.jpg?t=1727184011",
+  "https://clan.fastly.steamstatic.com/images/30560232/1ab5202db6817047dac3201e0896eb20bdaa16da.png"
+ ],
+ "video": {
+  "steam_appid": 648800,
+  "trailer": "The Final Chapter Trailer"
+ },
+ "music": "epic"
+}
