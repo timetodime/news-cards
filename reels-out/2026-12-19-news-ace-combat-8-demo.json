@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-19-news-ace-combat-8-demo",
+  "job": "reels/2026-12-19-news-ace-combat-8-demo.json",
+  "status": "ok",
+  "generated_at": "2026-12-19T16:35:55Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "ACE COMBAT 8: WINGS OF THEVE - Launch Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/2288340/1080357150/73ff1d06dddef26479c87cab79bcc692e847fd37/1791246838/hls_264_master.m3u8?t=1791249070",
+  "rights": "official-trailer",
+  "picked_start": 11.5,
+  "video_source": "footage",
+  "credit": "Footage: Bandai Namco Entertainment Inc.",
+  "music": "hype-1",
+  "music_vibe": "hype",
+  "file": "2026-12-19-news-ace-combat-8-demo.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-19-news-ace-combat-8-demo.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 22040571,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-19-news-ace-combat-8-demo.jpg"
+}
