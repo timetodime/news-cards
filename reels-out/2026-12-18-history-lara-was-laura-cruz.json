@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-18-history-lara-was-laura-cruz",
+  "job": "reels/2026-12-18-history-lara-was-laura-cruz.json",
+  "status": "ok",
+  "generated_at": "2026-12-19T00:20:27Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Tomb Raider I-III Remastered Launch Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/2478970/661828/5dac2e40c0cfbbe7093ebff12e9211698e24d269/1750815598/hls_264_master.m3u8?t=1707889124",
+  "rights": "official-trailer",
+  "picked_start": 7.994,
+  "video_source": "footage",
+  "credit": "Footage: Aspyr",
+  "music": "fun-2",
+  "music_vibe": "fun",
+  "file": "2026-12-18-history-lara-was-laura-cruz.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-18-history-lara-was-laura-cruz.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 33907807,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-18-history-lara-was-laura-cruz.jpg"
+}
