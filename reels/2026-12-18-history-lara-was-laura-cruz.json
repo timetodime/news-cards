@@ -1,0 +1,44 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "en.wikipedia.org/wiki/Lara_Croft - Creation: Toby Gard first envisioned a male lead with a whip and a hat; Core Design co-founder Jeremy Heath-Smith called it derivative of Indiana Jones, so Gard moved to a female lead; first 'a tough South American Latina woman with a braid named Laura Cruz'; name later changed with a British backstory; Tomb Raider (Core Design / Eidos) 1996"
+   },
+   {
+    "name": "Tomb Raider (official, Crystal Dynamics)",
+    "url": "tombraider.com/news/community/celebrating-vicky-arnold-heather-stevens-and-susie-hamilton - Toby Gard created 'the initial character - Laura Cruz, who later transformed into Lara Croft'"
+   },
+   {
+    "name": "PC Gamer",
+    "url": "pcgamer.com/the-history-of-tomb-raider - Lara was initially conceived as a South American adventurer named Laura Cruz, later the British aristocrat Lara Croft; Toby Gard's vision; Tomb Raider released October 1996 on Saturn, PlayStation and PC in November"
+   },
+   {
+    "name": "Shacknews",
+    "url": "shacknews.com/article/127285/25-things-you-probably-didnt-know-about-tomb-raider - Core Design imagined its Indiana Jones-like adventurer as a male protagonist, changed to a woman (reportedly fearing Lucasfilm lawsuits); briefly known as Laura Cruz, a South American"
+   },
+   {
+    "name": "Steam / Aspyr",
+    "url": "store.steampowered.com/app/2478970 - Tomb Raider I-III Remastered Starring Lara Croft (Aspyr, Crystal Dynamics), Feb 13, 2024; Tomb Raider I-III Remastered Launch Trailer"
+   }
+  ]
+ },
+ "script": {
+  "headline": "SHE WAS LAURA CRUZ",
+  "tag": "Tomb Raider (1996)",
+  "body": "Toby Gard's first Tomb Raider hero was a whip-and-hat man, but Core Design felt he was too close to Indiana Jones. His replacement was *Laura Cruz* from South America, who became British aristocrat Lara Croft in 1996."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478970/library_hero.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478970/ss_0abd923e55b5e1443f8d461966fcdd645e9b9472.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478970/ss_4167e4c90b1a7f3600267b839f3de58d57a03521.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478970/ss_0dec52e8aa45c4886f7bf07589c5a78fe70bcfb2.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478970/ss_d2e37e79b7ee6efad3c2279cff6ffaa85930f81c.1920x1080.jpg"
+ ],
+ "video": {
+  "steam_appid": 2478970,
+  "trailer": "Remastered Launch Trailer"
+ },
+ "music": "fun",
+ "footage_volume": 0.1
+}
