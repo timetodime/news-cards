@@ -1,0 +1,42 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Dani (YouTube video 'I Secretly Made a Viral Game', Dec 18, 2026)",
+    "url": "youtube.com - I Secretly Made a Viral Game"
+   },
+   {
+    "name": "Steam store (Megabonk, developer now listed as vedinad + Dani)",
+    "url": "store.steampowered.com/app/3405340"
+   },
+   {
+    "name": "Dexerto",
+    "url": "dexerto.com - YouTuber Dani returns after four years to reveal he made Megabonk (Dec 19, 2026)"
+   },
+   {
+    "name": "Destructoid",
+    "url": "destructoid.com - Megabonk creator Vedinad confirms his secret identity (Dec 19, 2026)"
+   },
+   {
+    "name": "VGTimes",
+    "url": "vgtimes.com - Dani Reveals He Secretly Made Megabonk (Dec 19, 2026)"
+   }
+  ]
+ },
+ "script": {
+  "headline": "4M SOLD IN SECRET",
+  "tag": "Megabonk",
+  "body": "Megabonk's mystery dev 'vedinad' is YouTuber Dani, his name spelled backwards. He made it in secret to see if it could win without his millions of subscribers. It's now sold *over 4 million copies*."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405340/library_hero.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405340/ce4d8d24a3731a91490ab92b8687f07314c600b9/ss_ce4d8d24a3731a91490ab92b8687f07314c600b9.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405340/9ecc4f12f9031e38e546e80416c98eab310dea8b/ss_9ecc4f12f9031e38e546e80416c98eab310dea8b.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405340/37fee9ad83231587004b29d0532b9309d1efd8df/ss_37fee9ad83231587004b29d0532b9309d1efd8df.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405340/3cb8c4f7ded582a7a26f483de08bbd4f91eea2bc/ss_3cb8c4f7ded582a7a26f483de08bbd4f91eea2bc.1920x1080.jpg"
+ ],
+ "video": {
+  "steam_appid": 3405340
+ },
+ "music": "fun"
+}
