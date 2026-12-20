@@ -1069,5 +1069,21 @@
    "facebook": "6b27e756c7a6e541bd4079ac",
    "tiktok": "6b27e756c7a6e541bd4079d7"
   }
+ },
+ {
+  "date": "2026-12-20",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-20-news-megabonk-dani-reveal",
+  "game": "Megabonk (vedinad / Dani; Steam 3405340)",
+  "angle": "Identity reveal: YouTuber Dani (Danidev) confirmed as Megabonk's secret solo dev 'vedinad' (his handle backwards) in his Dec 18 video 'I Secretly Made a Viral Game' (6M+ views); made it in secret to see if it could succeed without his audience; video description says 4M+ copies sold (launched Sept 18, 2025); multiplayer is next priority; Steam page developer now lists 'vedinad, Dani' (Dexerto, Destructoid, VGTimes Dec 19)",
+  "slot": "2026-12-20T10:00:00-08:00",
+  "video_source": "footage (Steam 'Megabonk Trailer Launch', looped)",
+  "music": "fun (fun-2)",
+  "buffer": {
+   "instagram": "6b28055e0a2e7b2b427fb960",
+   "facebook": "6b28055e78d95f3ab2ff905b",
+   "tiktok": "6b28055e1ade8fa540aabf2f"
+  }
  }
 ]
