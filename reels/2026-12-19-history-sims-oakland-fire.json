@@ -1,0 +1,35 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "en.wikipedia.org/wiki/Will_Wright_(game_designer) - After losing his home in the Oakland firestorm of 1991, Wright was inspired to turn the experience of rebuilding his life into a game; first conceived as an architectural design game called Home Tactics; the Maxis board was not interested, EA saw potential; EA published The Sims in February 2000; it eventually surpassed Myst as the best-selling computer game of all time"
+   },
+   {
+    "name": "GamesRadar+",
+    "url": "gamesradar.com/in-the-sims-maxis-created-an-iconic-living-snapshot-of-90s-america - 1991 Oakland fire destroyed Wright's house, one of over 3,000 homes; rebuilding taught him architecture and gave him the idea; prototype 'Home Tactics: An Experimental Domestic Simulator' that marketing and focus groups disliked; EA bought Maxis in 1997; released February 4, 2000; one million copies in its first month and the bestselling PC game to date"
+   },
+   {
+    "name": "Steam / Electronic Arts",
+    "url": "store.steampowered.com/app/3314060 - The Sims Legacy Collection (Maxis / Electronic Arts), Jan 31, 2025; trailer 'The Sims 1 Legacy Collection - EN'"
+   }
+  ]
+ },
+ "script": {
+  "headline": "IT STARTED WITH A FIRE",
+  "tag": "The Sims (2000)",
+  "body": "The 1991 Oakland Hills firestorm burned down SimCity creator Will Wright's house. Rebuilding it sparked a home-design game, *Home Tactics*, that became The Sims in 2000, the best-selling PC game of its time."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3314060/d289293ae1b654bfa18fa9ead5aeaa1813d0c5c3/ss_d289293ae1b654bfa18fa9ead5aeaa1813d0c5c3.1920x1080.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3314060/307ccbd284bed0a8c756d444fbf8728fc2a005c8/ss_307ccbd284bed0a8c756d444fbf8728fc2a005c8.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3314060/cf535f0a081d8c6118694f0597c073d91e54ca18/ss_cf535f0a081d8c6118694f0597c073d91e54ca18.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3314060/f8950aa4a442c9df0d406846c4240a6c5f20e7ac/ss_f8950aa4a442c9df0d406846c4240a6c5f20e7ac.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3314060/0624db5c639beaad3b916a4525c85004df61f2c0/ss_0624db5c639beaad3b916a4525c85004df61f2c0.1920x1080.jpg"
+ ],
+ "video": {
+  "steam_appid": 3314060
+ },
+ "music": "chill",
+ "footage_volume": 0.1
+}
