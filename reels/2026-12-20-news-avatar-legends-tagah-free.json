@@ -1,0 +1,43 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Steam (Avatar Legends: The Fighting Game official announcement)",
+    "url": "store.steampowered.com/app/2424420 - New Trailer: Tagah arrives Dec 21! (Dec 19, 2026, 4:13 PM PT)"
+   },
+   {
+    "name": "Noisy Pixel",
+    "url": "noisypixel.net - Avatar Legends: The Fighting Game Adds Tagah As Free Limited-Time DLC On December 21 (Dec 19, 2026)"
+   },
+   {
+    "name": "Nintendo Life",
+    "url": "nintendolife.com - Avatar Legends: The Fighting Game Bolsters Roster With New DLC Fighter (Dec 20, 2026)"
+   },
+   {
+    "name": "Bleeding Cool",
+    "url": "bleedingcool.com - Avatar Legends: The Fighting Game Adds Tagah In Latest Update (Dec 19, 2026)"
+   },
+   {
+    "name": "POPTOPIC",
+    "url": "poptopic.com.au - Tagah Free DLC: Claim Dates and Steam Deck Support (Dec 20, 2026)"
+   }
+  ]
+ },
+ "script": {
+  "headline": "FREE FOR 7 DAYS",
+  "tag": "Avatar Legends",
+  "body": "Tagah from the Avatar Aang movie joins Avatar Legends: The Fighting Game in Patch 5.0 on Monday, Dec 21. Claim his DLC pack *free Dec 21-27* and he's yours to keep. Miss it and you'll have to buy him."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2424420/e0d5c9f05df9b5ace709b21d49c0d4a481ea26d9/ss_e0d5c9f05df9b5ace709b21d49c0d4a481ea26d9.1920x1080.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2424420/73df71821c558325ab5fa1eceb9f94c76c059e7e/ss_73df71821c558325ab5fa1eceb9f94c76c059e7e.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2424420/b22f34d0f8150c2fde6025a19b15a5bf7fd75527/ss_b22f34d0f8150c2fde6025a19b15a5bf7fd75527.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2424420/04b8e1bd0676d479ed57fe16c53be09d5415e7a7/ss_04b8e1bd0676d479ed57fe16c53be09d5415e7a7.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2424420/8d202e30ad45d8717aab4653a378cf3b8c806577/ss_8d202e30ad45d8717aab4653a378cf3b8c806577.1920x1080.jpg"
+ ],
+ "video": {
+  "steam_appid": 2424420,
+  "trailer": "Avatar State Patch"
+ },
+ "music": "hype"
+}
