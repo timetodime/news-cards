@@ -1,0 +1,43 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Anime News Network",
+    "url": "animenewsnetwork.com - Shueisha Games Streams 2nd Trailer for Hoshin Engi Re:surrection Game (Dec 19, 2026)"
+   },
+   {
+    "name": "Geekiki",
+    "url": "geekiki.com - HOSHiN ENGi Re:surrection second trailer shown at Jump Festa '27 (Dec 19, 2026)"
+   },
+   {
+    "name": "Steam (SHUEISHA GAMES)",
+    "url": "store.steampowered.com/app/4474280 - HOSHiN ENGi Re:surrection (2ndTrailer_EN, release 2027)"
+   },
+   {
+    "name": "Gematsu",
+    "url": "gematsu.com - Roguelite action game HOSHiN ENGi Re:surrection announced for PS5, Switch 2, and PC (Sep 9, 2026)"
+   },
+   {
+    "name": "Saiga NAK",
+    "url": "saiganak.com - Shueisha Games booth at Jump Festa 2027 (Dec 19-20 playable demo)"
+   }
+  ]
+ },
+ "script": {
+  "headline": "30 YEARS LATER",
+  "tag": "HOSHiN ENGi Re:surrection",
+  "body": "Shueisha Games just dropped a 2nd trailer at Jump Festa: a roguelite hack-and-slash set *after the manga ends*, starring a new hero Ryu Fujisaki drew himself. It's coming in 2027 to Switch 2, PS5 and PC."
+ },
+ "photo": "https://www.gematsu.com/wp-content/uploads/2026/09/Hoshin-Engi-Resurrection-Ann_09-09-26.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4474280/3298da6623ebfbaaff032f14fc78247170da02e7/ss_3298da6623ebfbaaff032f14fc78247170da02e7.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4474280/cbae45a27220e31d3ee9e893073d1092fc770039/ss_cbae45a27220e31d3ee9e893073d1092fc770039.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4474280/6562722e903dee1dc6859f9fb78ea9415189b1e8/ss_6562722e903dee1dc6859f9fb78ea9415189b1e8.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4474280/23bb3404f929829694ceae40a6ae6c3380edf021/ss_23bb3404f929829694ceae40a6ae6c3380edf021.1920x1080.jpg"
+ ],
+ "video": {
+  "steam_appid": 4474280,
+  "trailer": "2ndTrailer"
+ },
+ "music": "epic"
+}
