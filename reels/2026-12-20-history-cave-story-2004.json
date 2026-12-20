@@ -1,0 +1,42 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "en.wikipedia.org/wiki/Cave_Story - released Dec 20, 2004 for Windows as self-published freeware; Daisuke 'Pixel' Amaya made it alone over five years in his free time (programming, music, most art); WiiWare Mar 22, 2010 (NA); Cave Story+ Steam Nov 22, 2011; showed one developer could rival major studios"
+   },
+   {
+    "name": "HK01",
+    "url": "hk01.com/遊戲動漫/143057 (published 2017-12-20) - 'on this day in 2004' Pixel uploaded Cave Story as a free download"
+   },
+   {
+    "name": "Game Developer",
+    "url": "gamedeveloper.com/design/the-careful-design-of-cave-story - released in 2004 as freeware; created from scratch by Daisuke Amaya over 5 years while working his day job"
+   },
+   {
+    "name": "Final Weapon / Game*Spark",
+    "url": "finalweapon.net/2024/12/20/cave-story-creator-20th-anniversary-art-message + gamespark.jp/article/2024/12/24/148049.html - Nicalis posted Amaya's 20th anniversary video in Dec 2024"
+   },
+   {
+    "name": "Steam / Nicalis",
+    "url": "store.steampowered.com/app/200900 - Cave Story+ (Nicalis, Inc., Studio Pixel), Nov 22, 2011; Cave Story+ Launch Trailer"
+   }
+  ]
+ },
+ "script": {
+  "headline": "22 years ago today",
+  "tag": "Cave Story (2004)",
+  "body": "Daisuke \"Pixel\" Amaya released Cave Story as a free PC game on Dec 20, 2004, after *5 years of solo work* in his spare time. It showed one person could rival big studios; Cave Story+ hit Steam in 2011."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/library_hero.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/96b070abddf72b12eeceacf96c73be772b1715ee/ss_96b070abddf72b12eeceacf96c73be772b1715ee.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/f623995084bf32fc82463ffd77fcef7b3422d790/ss_f623995084bf32fc82463ffd77fcef7b3422d790.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/c8aa12807e840307e2ba1f1643ad257fc71c5717/ss_c8aa12807e840307e2ba1f1643ad257fc71c5717.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/ecc5bdd6052a2c203bbe3c54579ac99b7fb286e4/ss_ecc5bdd6052a2c203bbe3c54579ac99b7fb286e4.1920x1080.jpg"
+ ],
+ "video": {
+  "steam_appid": 200900
+ },
+ "music": "retro"
+}
