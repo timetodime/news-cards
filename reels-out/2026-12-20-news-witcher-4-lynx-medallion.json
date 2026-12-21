@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-20-news-witcher-4-lynx-medallion",
+  "job": "reels/2026-12-20-news-witcher-4-lynx-medallion.json",
+  "status": "ok",
+  "generated_at": "2026-12-21T03:07:28Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "The Witcher 4 — World on the Brink | The Game Awards 2026 Cinematic Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/5660540/1002851678/afd91afc81ec40fd5ae7b27d0dec4672542fbe9f/1796953962/hls_264_master.m3u8?t=1796956392",
+  "rights": "official-trailer",
+  "video_source": "footage",
+  "credit": "Footage: CD PROJEKT RED",
+  "music": "epic-2",
+  "music_vibe": "epic",
+  "file": "2026-12-20-news-witcher-4-lynx-medallion.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-20-news-witcher-4-lynx-medallion.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 21577100,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-20-news-witcher-4-lynx-medallion.jpg"
+}
