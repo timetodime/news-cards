@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-20-history-mass-effect-elevators",
+  "job": "reels/2026-12-20-history-mass-effect-elevators.json",
+  "status": "ok",
+  "generated_at": "2026-12-21T00:18:54Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Reveal trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/1328670/345002/d4b5ae496fc5012d5868356a0d956c5faf2d5fea/1750672737/hls_264_master.m3u8?t=1612284537",
+  "rights": "official-trailer",
+  "picked_start": 33.0,
+  "video_source": "footage",
+  "credit": "Footage: Electronic Arts",
+  "music": "fun-1",
+  "music_vibe": "fun",
+  "file": "2026-12-20-history-mass-effect-elevators.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-20-history-mass-effect-elevators.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 35696587,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-20-history-mass-effect-elevators.jpg"
+}
