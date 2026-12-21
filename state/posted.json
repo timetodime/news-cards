@@ -1157,5 +1157,23 @@
    "facebook": "6b2899571ade8fa540e07ba8",
    "tiktok": "6b289958544619e16058580d"
   }
+ },
+ {
+  "date": "2026-12-21",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-21-news-destiny-rising-shutdown",
+  "game": "Destiny: Rising (NetEase Games, licensed by Bungie; iOS/Android, not on Steam)",
+  "angle": "Shutdown: in-game End-of-Service Notice (posted overnight Dec 20-21; screenshot via GameSpot) says servers close Feb 21, 2027 at 23:00 PST; in-game top-ups + new registrations disabled and game to be removed from all platforms Dec 20, 22:00 PST; final Season 7 'Season of Afterglow' starts Dec 24 (six-player Showdown on the Leviathan); launched Aug 28, 2025 (<18 months). Dot Esports, GamesRadar+, Kotaku, MobileGamer.biz, Insider Gaming Dec 21. No reason or refund details given.",
+  "slot": "2026-12-21T08:00:00-08:00",
+  "video_source": "footage",
+  "trailer": "Official gameplay video from playdestinyrising.com (30 s, 720p, looped; comm.v.easebar.com MP4)",
+  "music": "dark-1",
+  "duration": 62.0,
+  "buffer": {
+   "instagram": "6b293ab640ba2a4b39efa317",
+   "facebook": "6b293ab7f86c2724be361549",
+   "tiktok": "6b293ab79acb5051d9a2aede"
+  }
  }
 ]
