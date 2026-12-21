@@ -1,0 +1,24 @@
+{
+ "story": {
+  "sources": [
+   {"name": "Gothic Up", "url": "gothic.org.pl - Kroniki Myrtany 2.0 Mod of the Decade Edition out now on GOG and Steam (Dec 21, 2026)"},
+   {"name": "VGTimes", "url": "vgtimes.ru - Archolos 2.0 Mod of the Decade Edition released (Dec 21, 2026)"},
+   {"name": "TechFormator", "url": "techformator.pl - Kroniki Myrtany 2.0 launches today (Dec 21, 2026)"},
+   {"name": "Steam store page", "url": "store.steampowered.com/app/1467450 - free, 60+ hours, requires Gothic II: Gold Edition"}
+  ]
+ },
+ "script": {
+  "headline": "Free 60-hour RPG",
+  "tag": "Gothic II: Archolos 2.0",
+  "body": "Archolos, a free 60+ hour mod for Gothic II, got its *last big update* today. Version 2.0 adds a new mage storyline, more quests and an optional Hardcore Mode. You need Gothic II: Gold Edition on Steam or GOG, and old saves won't work."
+ },
+ "photo": "https://files.vgtimes.ru/posts/2026-12/dlya-besplatnyh-hronik-mirtany-arholos-vyshlo-izdanie-modifikaciya-desyatiletiya-178406.webp",
+ "images": [
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1467450/cd5807902c83853fd6cb985257536252c0b2c2dc/ss_cd5807902c83853fd6cb985257536252c0b2c2dc.1920x1080.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1467450/27f4ff6491cf79f48b1b963f37c27d7667df9ed3/ss_27f4ff6491cf79f48b1b963f37c27d7667df9ed3.1920x1080.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1467450/42c911b9e19c6997ee1fac82ea751379a4acce27/ss_42c911b9e19c6997ee1fac82ea751379a4acce27.1920x1080.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1467450/c324e8c7de9192e6c0cc7284c64579101adfbe5e/ss_c324e8c7de9192e6c0cc7284c64579101adfbe5e.1920x1080.jpg"
+ ],
+ "video": {"steam_appid": 1467450, "trailer": "Decade"},
+ "music": "epic"
+}
