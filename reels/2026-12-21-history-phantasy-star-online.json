@@ -1,0 +1,34 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Famitsu",
+    "url": "famitsu.com/article/202512/60914 (25th anniversary, Dec 2025) + famitsu.com/news/202012/21211586.html (20th) + famitsu.com/news/202112/21245240.html - 'today in game history': Phantasy Star Online (SEGA, Dreamcast) released Dec 21, 2000; pioneer of online play on home consoles; Sonic Team; Ver.2 Jun 7, 2001; later PC, GameCube, Xbox"
+   },
+   {
+    "name": "Wikipedia",
+    "url": "en.wikipedia.org/wiki/Phantasy_Star_Online - 'released in Japan on December 21, 2000'; NA Jan 30, 2001; EU Feb 15, 2001; Sonic Team, dir. Takao Miyoshi, prod. Yuji Naka; teams of up to four; first successful online RPG for home consoles; influenced Monster Hunter; last official Sega servers (JP Blue Burst) closed Dec 27, 2010"
+   },
+   {
+    "name": "GamesBeat",
+    "url": "gamesbeat.com/phantasy-star-online-one-of-the-most-important-games-in-console-gaming-evolution-is-now-15 - Dreamcast original released Dec 21, 2000 in Japan; Sonic Team; four-person teams; emoticon-style symbol system for chat without a keyboard"
+   },
+   {
+    "name": "AV Club",
+    "url": "avclub.com/sega-phantasy-star-online-gaming - Sonic Team; Dreamcast built-in modem; four-player online multiplayer; influenced Capcom's Monster Hunter"
+   }
+  ]
+ },
+ "script": {
+  "headline": "26 years ago today",
+  "tag": "Phantasy Star Online",
+  "body": "Sega's Sonic Team launched Phantasy Star Online on Dreamcast in Japan on Dec 21, 2000. *Four-player online co-op* made it the first hit online RPG on a home console, and it went on to inspire Monster Hunter."
+ },
+ "photo": "https://www.famitsu.com/images/000/245/240/y_61bfca966f345.jpg",
+ "images": [
+  "https://www.famitsu.com/images/000/245/240/y_61bfca912d90f.jpg",
+  "https://www.famitsu.com/images/000/245/240/y_61bfca9de1d97.jpg",
+  "https://www.famitsu.com/images/000/245/240/y_61bfcad5599ad.jpg"
+ ],
+ "music": "retro"
+}
