@@ -1211,5 +1211,24 @@
    "facebook": "6b2981ed559f09b033d163bd",
    "tiktok": "6b2981ed0daf9d67c7501287"
   }
+ },
+ {
+  "date": "2026-12-21",
+  "kind": "history",
+  "format": "reel",
+  "slug": "2026-12-21-history-phantasy-star-online",
+  "game": "Phantasy Star Online (Sonic Team / SEGA, Dreamcast 2000)",
+  "angle": "Dec 21, 2000 Japan Dreamcast launch (26 years today; Famitsu 'today in game history' 2020/2021/2025 + Wikipedia + GamesBeat): Sonic Team, prod. Yuji Naka; 4-player online parties via the Dreamcast modem, emoticon-style symbol chat; first successful online RPG on home consoles; influenced Monster Hunter (Wikipedia, AV Club). Afternoon run, type A.",
+  "slot": "2026-12-21T15:00:00-08:00",
+  "video_source": "stills",
+  "trailer": null,
+  "stills": "4 official SEGA screenshots via Famitsu (famitsu.com/images/000/245/240/), 640x480; no official PSO trailer or re-release exists",
+  "music": "retro-2",
+  "duration": 62.0,
+  "buffer": {
+   "instagram": "6b2998a3715798936f7b7483",
+   "facebook": "6b2998a4365ff227253ef7be",
+   "tiktok": "6b2998a4ea0c81de3756fec6"
+  }
  }
 ]
