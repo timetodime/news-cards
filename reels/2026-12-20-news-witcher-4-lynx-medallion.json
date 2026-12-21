@@ -1,0 +1,40 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "PC Gamer (interview with game director Sebastian Kalemba, Dec 20, 2026)",
+    "url": "pcgamer.com - The Witcher 4's director says there are clues about the new Lynx School in its latest trailer"
+   },
+   {
+    "name": "Game Informer (separate Kalemba interview, Dec 16, 2026)",
+    "url": "gameinformer.com/preview/2026/12/16/zooming-in-on-ciri-and-lady-gaga"
+   },
+   {
+    "name": "CD PROJEKT RED 'World on the Brink' trailer (The Game Awards, Dec 10, 2026)",
+    "url": "store.steampowered.com/app/5660540"
+   },
+   {
+    "name": "RPG Site (press release, platforms, 2028)",
+    "url": "rpgsite.net/news/21919"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Look again at 0:16",
+  "tag": "The Witcher 4",
+  "body": "16 seconds in, Ciri's Lynx medallion is *on her thigh, not her neck*. Director Sebastian Kalemba says that hints at her inner stakes, and you'd probably need 20 watches to notice. It's due in 2028 on PC, PS5 and Xbox Series."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-20-news-witcher-4-lynx-medallion.jpg",
+ "images": [
+  "https://images.rpgsite.net/image/a3ecf1c/177860/original/The-Witcher-IV_TGA-2026_Trailer-Still_03.png",
+  "https://images.rpgsite.net/image/a3ecf1c/177865/original/The-Witcher-IV_TGA-2026_Trailer-Still_08.png",
+  "https://images.rpgsite.net/image/a3ecf1c/177867/original/The-Witcher-IV_TGA-2026_Trailer-Still_10.png",
+  "https://images.rpgsite.net/image/a3ecf1c/177873/original/The-Witcher-IV_TGA-2026_Trailer-Still_16.png"
+ ],
+ "video": {
+  "steam_appid": 5660540,
+  "trailer": "World on the Brink",
+  "start": "0:08"
+ },
+ "music": "epic"
+}
