@@ -1,0 +1,43 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Kotaku",
+    "url": "kotaku.com/an-oddly-long-banter-filled-history-of-mass-effect-ele-472630862 (Stephen Totilo, Apr 2013) - BioWare senior level designer Dusty Everman: the elevators 'got slower and slower to cover content streaming', too late to replace; banter added to make the rides fun; Citadel docks to C-Sec ride with two allies 51 s on Xbox 360, Normandy elevator 26 s"
+   },
+   {
+    "name": "Engadget",
+    "url": "engadget.com/2009-12-06-mass-effect-2-ditching-elevators-for-load-screens.html - ME1 used elevators so players didn't see loading screens; ME2 swapped them for loading screens (BioWare programmer Thomas Roy on the BioWare forums)"
+   },
+   {
+    "name": "Game Informer",
+    "url": "gameinformer.com/2021/02/03/mass-effect-legendary-edition-changes-iconic-elevator-sequences - BioWare's Mac Walters and Kevin Meek: Legendary Edition cuts the ride to about 14 seconds, banter and news triggered sooner, and it can be skipped"
+   },
+   {
+    "name": "GamesRadar+",
+    "url": "gamesradar.com/mass-effect-legendary-edition-includes-the-option-to-skip-the-elevator-loading-screens"
+   },
+   {
+    "name": "Steam / EA",
+    "url": "store.steampowered.com/app/1328670 - Mass Effect Legendary Edition (BioWare / Electronic Arts), May 14, 2021; Reveal trailer"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Secret loading screens",
+  "tag": "Mass Effect (2007)",
+  "body": "In Mass Effect (2007), those slow elevator rides were hidden loading screens while the next area streamed in. BioWare filled the wait with squad banter; one Citadel ride took *51 seconds* on Xbox 360."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/ss_8994024759b1e6afb09a99381637c8b6fb4e4075.1920x1080.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/ss_3cfdbd8a5d94f9005d33ba17bb6b163dc458ddf7.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/ss_72c7f551278afbf35014628afc2dfa9a8173ec34.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/ss_9ecf8386f29c5e3ef066d7591816add13a98d2b0.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/ss_4e226eb092381ba6c4ea9c164a1d18574c993a8a.1920x1080.jpg"
+ ],
+ "video": {
+  "steam_appid": 1328670,
+  "trailer": "Reveal"
+ },
+ "music": "fun"
+}
