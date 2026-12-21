@@ -1,0 +1,44 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "NetEase in-game End-of-Service Notice",
+    "url": "Destiny: Rising End-of-Service Notice (screenshot via GameSpot, Dec 21, 2026)"
+   },
+   {
+    "name": "GameSpot",
+    "url": "gamespot.com - Destiny: Rising Is Shutting Down Less Than Two Years After Launch (Dec 21, 2026)"
+   },
+   {
+    "name": "Dot Esports",
+    "url": "dotesports.com - Destiny Rising is shutting down its servers in February 2027 (Dec 21, 2026)"
+   },
+   {
+    "name": "GamesRadar+",
+    "url": "gamesradar.com - Destiny: Rising is shutting down, and is already impossible for new users to play (Dec 21, 2026)"
+   },
+   {
+    "name": "MobileGamer.biz",
+    "url": "mobilegamer.biz - NetEase-Bungie collab Destiny: Rising is shutting down (Dec 21, 2026)"
+   }
+  ]
+ },
+ "script": {
+  "headline": "2 months left",
+  "tag": "Destiny: Rising",
+  "body": "NetEase is shutting down Destiny's mobile spin-off *on February 21*, less than 18 months after launch. Top-ups and new sign-ups are already off. One last season, Afterglow, starts December 24."
+ },
+ "photo": "https://kotaku.com/app/uploads/2026/12/destiny-rising.jpg",
+ "images": [
+  "https://www.gematsu.com/wp-content/uploads/2024/10/Destiny-Rising_2024_10-14-24_002.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2024/10/Destiny-Rising_2024_10-14-24_004.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2024/10/Destiny-Rising_2024_10-14-24_005.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2024/10/Destiny-Rising_2024_10-14-24_003.jpg"
+ ],
+ "video": {
+  "url": "https://comm.v.easebar.com/playdestinyrising/r/video/20250820/135a4616-18c0-4b99-a105-436d06f8cb3c.mp4",
+  "rights": "official-trailer",
+  "credit": "Footage: NetEase Games"
+ },
+ "music": "dark"
+}
