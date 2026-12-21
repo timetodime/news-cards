@@ -1,0 +1,36 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "PlayStation Blog (GSC Game World)",
+    "url": "blog.playstation.com - S.T.A.L.K.E.R. 2 mods arrive on PS5, ready to install today (Dec 21, 2026)"
+   },
+   {
+    "name": "Instant Gaming News",
+    "url": "news.instant-gaming.com - The PS5 version of S.T.A.L.K.E.R. 2: Heart of Chornobyl has mod support now (Dec 21, 2026)"
+   },
+   {
+    "name": "Game Beacon",
+    "url": "gamebeacon.co - S.T.A.L.K.E.R. 2 Mods on PS5: How to Install and Best Mods to Try (Dec 21, 2026)"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Mods hit PS5",
+  "tag": "S.T.A.L.K.E.R. 2",
+  "body": "S.T.A.L.K.E.R. 2 just got mods on PS5. Update 2.1.5 adds a *one-click mod browser* to the main menu, with everything from tougher gunfights to no fall damage. The catch: using mods turns off achievements."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/6c2eb259419a9c1c07fcfa80fc92b89545d919e8/ss_6c2eb259419a9c1c07fcfa80fc92b89545d919e8.1920x1080.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/28348ef8b3778e997c3577420063fef4a06c2c6b/ss_28348ef8b3778e997c3577420063fef4a06c2c6b.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/6467b08ef0929424e016dc9ac613656f2119f9a0/ss_6467b08ef0929424e016dc9ac613656f2119f9a0.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/6dd918e8d8fd9697b281cffa9ca3d8935f5d870d/ss_6dd918e8d8fd9697b281cffa9ca3d8935f5d870d.1920x1080.jpg"
+ ],
+ "video": {
+  "steam_appid": 1643320,
+  "trailer": "2 Years Of The Zone",
+  "start": "86.8",
+  "credit": "Footage: GSC Game World"
+ },
+ "music": "hype"
+}
