@@ -1,0 +1,39 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Kuro Games / Wuthering Waves official Steam store page (Dec 22, 2026: 'Embers of the Everbright is now live')",
+    "url": "store.steampowered.com/app/3513350"
+   },
+   {
+    "name": "Gematsu (Dec 11, 2026)",
+    "url": "gematsu.com/2026/12/wuthering-waves-version-4-0-update-embers-of-the-everbright-launches-december-22"
+   },
+   {
+    "name": "Player.One (Dec 16, 2026)",
+    "url": "player.one/wuthering-waves-40-adds-pilotable-mechs-two-five-star-characters-new-explorable-region-164865"
+   },
+   {
+    "name": "Massively OP (Nov 21, 2026)",
+    "url": "massivelyop.com/2026/11/21/wuthering-waves-begins-a-year-long-saga-starting-with-december-22s-embers-of-the-everbright"
+   }
+  ]
+ },
+ "script": {
+  "headline": "4.0 adds mechsuits",
+  "tag": "Wuthering Waves",
+  "body": "Version 4.0 is *live now*: a Wild West region called the New Federation, a Strider Mechsuit that flies, surfs and dives, and an underwater city. New Resonators Anna and Lucielle open a story arc that runs through 2027."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/4a0ab1fd9bd72d8aa18465d85900f0fc09458309/ss_4a0ab1fd9bd72d8aa18465d85900f0fc09458309.1920x1080.jpg?t=1797895525",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/6569bd6fac0537c34e1dd27c169a161c1ffc603d/ss_6569bd6fac0537c34e1dd27c169a161c1ffc603d.1920x1080.jpg?t=1797895525",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/d423f6c0840bcca8312a24e670c5393e69e9656d/ss_d423f6c0840bcca8312a24e670c5393e69e9656d.1920x1080.jpg?t=1797895525",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/e36ee8dbbe2756a6a32501f6884e2f6f2e41edc3/ss_e36ee8dbbe2756a6a32501f6884e2f6f2e41edc3.1920x1080.jpg?t=1797895525",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/148806d1071295037c7ebf7f0ded5d563032405e/ss_148806d1071295037c7ebf7f0ded5d563032405e.1920x1080.jpg?t=1797895525"
+ ],
+ "video": {
+  "steam_appid": 3513350,
+  "trailer": "Embers of the Everbright"
+ },
+ "music": "epic"
+}
