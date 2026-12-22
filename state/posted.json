@@ -1266,5 +1266,23 @@
    "facebook": "6b29ea22b73269c566193916",
    "tiktok": "6b29ea2257f52dcb11f4f0c7"
   }
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-22-news-mortal-shell-2-million",
+  "game": "Mortal Shell II (Cold Symmetry / Playstack; Steam 2584270)",
+  "angle": "Sales milestone Dec 21, 2026: passed 1 million copies sold (Playstack + Cold Symmetry announcement on the official Mortal Shell X/Bluesky accounts), about four months after the Aug 20, 2026 launch on PC (Steam), PS5 and Xbox Series X|S. Steam Winter Sale 30% off ($49.99 -> $34.99) through Jan 4, 2027 (live Steam appdetails API + FullCleared). Verified: Gematsu (1:01 PM EST), Worthplaying (press release), GamingBolt, FullCleared, GamerFuzion. Left out of copy: '6x faster than the first game' and 'next big update early 2027' (only in the Worthplaying press-release text).",
+  "slot": "2026-12-22T08:00:00-08:00",
+  "video_source": "footage",
+  "trailer": "Mortal Shell II Official Launch Trailer (Steam, picked start 23.0 s)",
+  "music": "epic-1",
+  "duration": 62.0,
+  "buffer": {
+   "instagram": "6b2a8c08d536da15b0760b55",
+   "facebook": "6b2a8c08114ef281e459adb7",
+   "tiktok": "6b2a8c095be1e7f8c87636dc"
+  }
  }
 ]
