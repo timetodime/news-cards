@@ -1230,5 +1230,23 @@
    "facebook": "6b2998a4365ff227253ef7be",
    "tiktok": "6b2998a4ea0c81de3756fec6"
   }
+ },
+ {
+  "date": "2026-12-21",
+  "kind": "history",
+  "format": "reel",
+  "slug": "2026-12-21-history-fnaf-bad-reviews",
+  "game": "Five Nights at Freddy's (Scott Cawthon, PC 2014; Steam 319510)",
+  "angle": "Fun fact: FNAF was born from bad reviews. Cawthon's earlier game Chipper & Sons Lumber Co. was mocked on Steam Greenlight because its cute beaver hero looked like a scary animatronic ('terrifying'); Cawthon was 'ready to give up on game-making', then leaned into it (Kotaku, Patricia Hernandez, Feb 2015; Den of Geek, Gavin Jasper, Oct 2023; Wikipedia). Made alone in ~6 months in Clickteam Fusion 2.5; Desura Aug 8, 2014, Steam Aug 18, 2014; Blumhouse film Oct 27, 2023. Evening run, type B.",
+  "slot": "2026-12-21T18:00:00-08:00",
+  "video_source": "footage",
+  "trailer": "Five Nights at Freddy's Game Trailer (Steam 319510, 640x480, looped)",
+  "music": "dark-2",
+  "duration": 62.0,
+  "buffer": {
+   "instagram": "6b29c37fb73269c5660acce1",
+   "facebook": "6b29c38063db521ce10cca8a",
+   "tiktok": "6b29c38063db521ce10cca99"
+  }
  }
 ]
