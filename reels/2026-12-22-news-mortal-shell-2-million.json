@@ -1,0 +1,43 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Gematsu (Dec 21, 2026, 1:01 PM EST)",
+    "url": "gematsu.com/2026/12/mortal-shell-ii-sales-top-one-million"
+   },
+   {
+    "name": "Worthplaying (Playstack / Cold Symmetry press release, Dec 21, 2026)",
+    "url": "worthplaying.com/article/2026/12/21/news/151699"
+   },
+   {
+    "name": "GamingBolt (Dec 21, 2026)",
+    "url": "gamingbolt.com/mortal-shell-2-sells-over-1-million-copies"
+   },
+   {
+    "name": "FullCleared (Dec 21, 2026; Winter Sale price through Jan 4)",
+    "url": "fullcleared.com/news/mortal-shell-ii-surpasses-1m-copies-sold"
+   },
+   {
+    "name": "Steam store (app 2584270: Aug 20, 2026 launch, $49.99 -> $34.99, -30%)",
+    "url": "store.steampowered.com/app/2584270"
+   }
+  ]
+ },
+ "script": {
+  "headline": "1 million sold",
+  "tag": "Mortal Shell II",
+  "body": "Cold Symmetry's soulslike sequel just passed *1 million copies sold*, about four months after its Aug 20 launch on PC, PS5 and Xbox Series X|S. It's 30% off on Steam ($34.99) through Jan 4."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/3888851f686fdda4dd9831ec309056bc79b03413/ss_3888851f686fdda4dd9831ec309056bc79b03413.1920x1080.jpg?t=1795971855",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/cb7f0b41a6bbe71705bd0971dcaa0df3dd146381/ss_cb7f0b41a6bbe71705bd0971dcaa0df3dd146381.1920x1080.jpg?t=1795971855",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/4e04867fd22d4ca35ac96a01bb07446b294d056a/ss_4e04867fd22d4ca35ac96a01bb07446b294d056a.1920x1080.jpg?t=1795971855",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/f3027c3ae8f8ea0ee2acc465d737d90e91ed126f/ss_f3027c3ae8f8ea0ee2acc465d737d90e91ed126f.1920x1080.jpg?t=1795971855",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/c38138e1c7c7c84636a08b2729bd983728f2c597/ss_c38138e1c7c7c84636a08b2729bd983728f2c597.1920x1080.jpg?t=1795971855"
+ ],
+ "video": {
+  "steam_appid": 2584270,
+  "trailer": "Official Launch Trailer"
+ },
+ "music": "epic"
+}
