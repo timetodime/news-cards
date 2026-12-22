@@ -1,0 +1,24 @@
+{
+ "story": {
+  "sources": [
+   {"name": "Gematsu (Dec 21, 2026, 11:05 AM EST)", "url": "gematsu.com/2026/12/god-save-birmingham-to-be-published-by-devolver-digital"},
+   {"name": "FullCleared (Dec 21, 2026)", "url": "fullcleared.com/news/devolver-picks-up-zombie-survival-sim-god-save-birmingham"},
+   {"name": "Inven Global (Dec 21, 2026)", "url": "invenglobal.com/articles/30315"},
+   {"name": "Steam store (publisher Devolver Digital, Early Access March 2027)", "url": "store.steampowered.com/app/3073940"}
+  ]
+ },
+ "script": {
+  "headline": "700,000 wishlists",
+  "tag": "God Save Birmingham",
+  "body": "Devolver Digital just signed God Save Birmingham, a physics-driven zombie survival sim set in 14th-century England. No guns, up to 4-player co-op, and *Early Access on Steam in March 2027*."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3073940/9c1dcf9c55319cf8e053e264f3950e2c628a09e0/ss_9c1dcf9c55319cf8e053e264f3950e2c628a09e0.1920x1080.jpg?t=1797868517",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3073940/3cbf32af9deb77b1a6ebea21ed64fa95fbf648af/ss_3cbf32af9deb77b1a6ebea21ed64fa95fbf648af.1920x1080.jpg?t=1797868517",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3073940/585ef1dbd8486bbd35c4a2ac180f3d95c4d33e09/ss_585ef1dbd8486bbd35c4a2ac180f3d95c4d33e09.1920x1080.jpg?t=1797868517",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3073940/1e0d129494657c98174eaf252227b6043be877c1/ss_1e0d129494657c98174eaf252227b6043be877c1.1920x1080.jpg?t=1797868517",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3073940/dcc7e141b7b220d20348921657a4f558ed380ee7/ss_dcc7e141b7b220d20348921657a4f558ed380ee7.1920x1080.jpg?t=1797868517"
+ ],
+ "video": {"steam_appid": 3073940, "trailer": "Early Access Announce Trailer"},
+ "music": "dark"
+}
