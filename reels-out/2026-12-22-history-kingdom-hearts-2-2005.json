@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-22-history-kingdom-hearts-2-2005",
+  "job": "reels/2026-12-22-history-kingdom-hearts-2-2005.json",
+  "status": "ok",
+  "generated_at": "2026-12-22T21:19:42Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "ESRB EN Launch",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/2552430/713447/78386314f180330462fc099b8223e5c8fb6bc8e5/1750816946/hls_264_master.m3u8?t=1721062360",
+  "rights": "official-trailer",
+  "picked_start": 148.5,
+  "video_source": "footage",
+  "credit": "Footage: Square Enix",
+  "music": "epic-2",
+  "music_vibe": "epic",
+  "file": "2026-12-22-history-kingdom-hearts-2-2005.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-22-history-kingdom-hearts-2-2005.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 22451647,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-22-history-kingdom-hearts-2-2005.jpg"
+}
