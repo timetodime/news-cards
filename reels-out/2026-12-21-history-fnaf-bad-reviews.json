@@ -1,0 +1,32 @@
+{
+  "slug": "2026-12-21-history-fnaf-bad-reviews",
+  "job": "reels/2026-12-21-history-fnaf-bad-reviews.json",
+  "status": "ok",
+  "generated_at": "2026-12-22T00:24:14Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [
+    "low-resolution footage (640x480)"
+  ],
+  "trailer_name": "Game Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/319510/24296/52d5d95dcd9546a4e48e973b368c3cbb98782f65/1750507160/hls_264_master.m3u8?t=1447363301",
+  "rights": "official-trailer",
+  "picked_start": 0.0,
+  "footage_looped": true,
+  "video_source": "footage",
+  "credit": "Footage: Scott Cawthon",
+  "music": "dark-2",
+  "music_vibe": "dark",
+  "file": "2026-12-21-history-fnaf-bad-reviews.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-21-history-fnaf-bad-reviews.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 21126837,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-21-history-fnaf-bad-reviews.jpg"
+}
