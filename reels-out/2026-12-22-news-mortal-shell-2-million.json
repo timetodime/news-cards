@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-22-news-mortal-shell-2-million",
+  "job": "reels/2026-12-22-news-mortal-shell-2-million.json",
+  "status": "ok",
+  "generated_at": "2026-12-22T14:38:38Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Mortal Shell II Official Launch Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/2584270/1593038830/d6ebb2c55818a88ee387afd4f5549b03b9ca14ef/1786957622/hls_264_master.m3u8?t=1787230805",
+  "rights": "official-trailer",
+  "picked_start": 23.0,
+  "video_source": "footage",
+  "credit": "Footage: Playstack",
+  "music": "epic-1",
+  "music_vibe": "epic",
+  "file": "2026-12-22-news-mortal-shell-2-million.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-22-news-mortal-shell-2-million.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 27579988,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-22-news-mortal-shell-2-million.jpg"
+}
