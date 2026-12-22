@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-22-news-dune-awakening-companions",
+  "job": "reels/2026-12-22-news-dune-awakening-companions.json",
+  "status": "ok",
+  "generated_at": "2026-12-22T16:43:58Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Dune: Awakening - Console and Single Player Launch Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/1172710/1254541118/230fcc106f8bd5be4b0ebd1d8b9e62e77c5997fc/1789562842/hls_264_master.m3u8?t=1789646418",
+  "rights": "official-trailer",
+  "picked_start": 78.0,
+  "video_source": "footage",
+  "credit": "Footage: Funcom",
+  "music": "epic-2",
+  "music_vibe": "epic",
+  "file": "2026-12-22-news-dune-awakening-companions.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-22-news-dune-awakening-companions.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 22304395,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-22-news-dune-awakening-companions.jpg"
+}
