@@ -1,0 +1,28 @@
+{
+ "story": {
+  "sources": [
+   {"name": "Funcom / Dune: Awakening official Steam announcement (Dec 21, 2026, 7:11 AM PT)", "url": "store.steampowered.com/news/app/1172710/view/234913738898015591"},
+   {"name": "PC Gamer (Dec 21, 2026)", "url": "pcgamer.com/games/survival-crafting/oh-so-this-is-how-dune-awakening-will-lure-me-back-in-2027-its-adding-companions"},
+   {"name": "Bleeding Cool (Dec 21, 2026)", "url": "bleedingcool.com/games/dune-awakening-reveals-companions-are-coming-in-2027"},
+   {"name": "Output Lag (Dec 21, 2026)", "url": "outputlag.com/news/dune-awakening-adds-companions-in-early-2027-and-crossplay-lands-first-in-january"},
+   {"name": "Beebom (Dec 22, 2026)", "url": "beebom.com/dune-awakening-companions-update-announced"}
+  ]
+ },
+ "script": {
+  "headline": "Solo no more",
+  "tag": "Dune: Awakening",
+  "body": "Funcom is adding *recruitable Companions* in early 2027: rescue prisoners across Arrakis, nurse them back to health, then level them up as allies or put them to work at your base. Crossplay lands first in January."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-22-news-dune-awakening-companions.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/c4f058fb805eefa9f07f1cb3a695a9534ba1920a/ss_c4f058fb805eefa9f07f1cb3a695a9534ba1920a.1920x1080.jpg?t=1797868535",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/ab3f4b6d23fa1a2d4f4e74ad292b39dbf06e0f0f/ss_ab3f4b6d23fa1a2d4f4e74ad292b39dbf06e0f0f.1920x1080.jpg?t=1797868535",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/5b4aeedf08233fb6a61c0da82a740e083eb26020/ss_5b4aeedf08233fb6a61c0da82a740e083eb26020.1920x1080.jpg?t=1797868535",
+  "https://clan.akamai.steamstatic.com/images/42849822/e66a8f3c0c99024b81e912f41297303bd2d5e2ef.jpg"
+ ],
+ "video": {
+  "steam_appid": 1172710,
+  "trailer": "Console and Single Player Launch Trailer"
+ },
+ "music": "epic"
+}
