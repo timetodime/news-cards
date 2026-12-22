@@ -1,0 +1,38 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Kotaku",
+    "url": "kotaku.com/why-five-nights-at-freddys-is-so-popular-explained-1684275687 (Patricia Hernandez, Feb 2015) - Chipper & Sons Lumber Co. on Steam Greenlight called 'terrifying'; players said its beaver hero looked like a scary animatronic animal; Cawthon: 'heartbroken and was ready to give up on game-making', then 'something just snapped in me'"
+   },
+   {
+    "name": "Wikipedia",
+    "url": "en.wikipedia.org/wiki/Five_Nights_at_Freddy's_(video_game) - negative reviews of Chipper & Sons inspired FNAF; made alone in about six months in Clickteam Fusion 2.5 (Clickteam interview, Nov 2014); Desura Aug 8, 2014, Steam Aug 18, 2014; Blumhouse film Oct 27, 2023"
+   },
+   {
+    "name": "Den of Geek",
+    "url": "denofgeek.com/games/how-five-nights-at-freddys-earned-its-cult-following (Gavin Jasper, Oct 2023) - people razzed Chipper & Sons for how creepy its characters looked; Cawthon turned that into FNAF"
+   },
+   {
+    "name": "Steam / Scott Cawthon",
+    "url": "store.steampowered.com/app/319510 - Five Nights at Freddy's (Scott Cawthon), Game Trailer"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Born from bad reviews",
+  "tag": "Five Nights at Freddy's",
+  "body": "Scott Cawthon's earlier game, Chipper & Sons Lumber Co., got slammed because its cute beaver looked like a *scary animatronic*. He nearly quit, then leaned in and made Five Nights at Freddy's, out August 2014."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/319510/ss_b5bf2127754d4e9bf6ab1c94e599d47f93a6708a.1920x1080.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/319510/ss_9d4e5e5aa2eb01b5c81cb5849d8049978c080742.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/319510/ss_2131f7800c41aa70e44884e9e5248fec3b96db41.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/319510/ss_e2f3c17a4ef8d1ecde2eb5dbb93da89d0600f554.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/319510/ss_cfe4d47366356fef6c7a8da2c0782b143584bbe4.1920x1080.jpg"
+ ],
+ "video": {
+  "steam_appid": 319510
+ },
+ "music": "dark"
+}
