@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-22-news-wuthering-waves-4-0-mechsuit",
+  "job": "reels/2026-12-22-news-wuthering-waves-4-0-mechsuit.json",
+  "status": "ok",
+  "generated_at": "2026-12-22T19:49:04Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Wuthering Waves: Embers of the Everbright Trailer | Time to Dream",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/3513350/216605452/04d4f520d9da8519488f5f8d6bbfceb95d77116b/1797230921/hls_264_master.m3u8?t=1797895515",
+  "rights": "official-trailer",
+  "picked_start": 15.0,
+  "video_source": "footage",
+  "credit": "Footage: KURO GAMES",
+  "music": "epic-2",
+  "music_vibe": "epic",
+  "file": "2026-12-22-news-wuthering-waves-4-0-mechsuit.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-22-news-wuthering-waves-4-0-mechsuit.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 24771011,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-22-news-wuthering-waves-4-0-mechsuit.jpg"
+}
