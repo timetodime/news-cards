@@ -1,0 +1,42 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "PlatinumGames official blog ('Action, Reinvented' roundtable, Part 1, Dec 23, 2026)",
+    "url": "platinumgames.com/official-blog/article/14112"
+   },
+   {
+    "name": "Nintendo Life (Dec 23, 2026, 10:30 UTC)",
+    "url": "nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g"
+   },
+   {
+    "name": "Gameranx (Dec 23, 2026)",
+    "url": "gameranx.com/updates/id/564577/article/platinumgames-finally-confirms-they-suspended-work-on-project-gg"
+   },
+   {
+    "name": "GameTrader.SG (Dec 23, 2026)",
+    "url": "gametrader.sg/blog/platinumgames-project-gg-on-hold"
+   },
+   {
+    "name": "Gematsu (Feb 26, 2020: Project G.G. teaser trailer, director message)",
+    "url": "gematsu.com/2020/02/platinumgames-project-g-g-teaser-trailer-director-message"
+   }
+  ]
+ },
+ "script": {
+  "headline": "On hold after 6 years",
+  "tag": "Project G.G.",
+  "body": "PlatinumGames just put Project G.G., the giant-hero game Hideki Kamiya revealed in 2020, *on hold*. CEO Atsushi Inaba says it was built \"the old way.\" It isn't cancelled, but nothing is set for a comeback."
+ },
+ "photo": "https://www.gematsu.com/wp-content/uploads/2020/02/Project-GG-Official-Ann_02-26-20_001.jpg",
+ "images": [
+  "https://www.gematsu.com/wp-content/uploads/2020/02/Project-GG-Official-Ann_02-26-20_002.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2020/02/Project-GG-Official-Ann_02-26-20_003.jpg"
+ ],
+ "video": {
+  "url": "https://www.youtube.com/watch?v=s6inZzkZmiI",
+  "rights": "official-trailer",
+  "credit": "Footage: PlatinumGames"
+ },
+ "music": "dark"
+}
