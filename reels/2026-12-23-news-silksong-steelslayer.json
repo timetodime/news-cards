@@ -1,0 +1,42 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Team Cherry blog (Holiday 2026 update, Dec 22, 2026)",
+    "url": "teamcherry.com.au/blog/holiday2026"
+   },
+   {
+    "name": "Gematsu (Dec 23, 2026, 12:19 AM EST; 'Steelslayer' Teaser Trailer)",
+    "url": "gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced"
+   },
+   {
+    "name": "Push Square (Dec 23, 2026)",
+    "url": "pushsquare.com/news/2026/12/hollow-knight-silksong-steelslayer-announced-new-free-dlc-coming-2027"
+   },
+   {
+    "name": "Rock, Paper, Shotgun (Dec 23, 2026)",
+    "url": "rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins"
+   },
+   {
+    "name": "Steam News, Team Cherry: Patch Version 1.1.33502 Now Live (Dec 22, 2026)",
+    "url": "store.steampowered.com/news/app/1030300"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Free expansion #2",
+  "tag": "Hollow Knight: Silksong",
+  "body": "Team Cherry just revealed Steelslayer, Silksong's second expansion, and it's *free for everyone*. Steel Assassin Sharpe and his squad come for Hornet in 2027 with new boss fights, tools and music."
+ },
+ "photo": "https://www.gematsu.com/wp-content/uploads/2026/12/Steelslayer-Ann_12-23-26.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/26950369fe4b03c2268620eb9815c8a246aa0b06/ss_26950369fe4b03c2268620eb9815c8a246aa0b06.1920x1080.jpg?t=1797001238",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/09ccaa6c16f158f9df8298feb5d196098506a028/ss_09ccaa6c16f158f9df8298feb5d196098506a028.1920x1080.jpg?t=1797001238",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/856e33e755a0b9a785c645d116036516ea08812b/ss_856e33e755a0b9a785c645d116036516ea08812b.1920x1080.jpg?t=1797001238"
+ ],
+ "video": {
+  "steam_appid": 1030300,
+  "trailer": "Release Trailer"
+ },
+ "music": "epic"
+}
