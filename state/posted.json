@@ -1375,5 +1375,24 @@
    "facebook": "6b2b3ad8a30292cd83429c26",
    "tiktok": "6b2b3ad926d3a0dbe55e91b2"
   }
+ },
+ {
+  "date": "2026-12-23",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-23-news-sonic-racing-evangelion-pack",
+  "game": "Sonic Racing: CrossWorlds (Sonic Team / SEGA; Steam 2486820) - EVANGELION Pack DLC (Season Pass Two, Steam 4836670)",
+  "angle": "Release date announced overnight (SEGA 'DLC EVANGELION Pack Release Date Trailer'; Gematsu Dec 22 7:29 PM EST, Game*Spark Dec 23 JST, Noisy Pixel, My Nintendo News): EVANGELION Pack launches Jan 13, 2027; racers Rei Ayanami + Asuka Shikinami Langley, machines EVA-01 (TEST TYPE) / EVA-00 (PROTO TYPE) / EVA-02 (PRODUCTION MODEL), Tokyo-III course, jukebox tracks, emotes, sounds; included in the $29.99 Season Pass Two (Steam store page lists contents + 'January 2027'; second pack after Godzilla, Nov 3). Left out (single source): Misato-narrated PV, Angels attacking on the course; no standalone price announced.",
+  "slot": "2026-12-23T08:00:00-08:00",
+  "video_source": "footage",
+  "trailer": "Sonic Racing: CrossWorlds - Year Two Showcase (Steam app 4836670, start 5:51; Evangelion segment ~0-37 s of the reel, then black ~2 s and the Virtual Sanrio Puroland segment for the last ~23 s). SEGA's YouTube release-date trailer not used (YouTube blocks GitHub's servers).",
+  "photo": "SEGA release-date key art: Rei Ayanami in the EVA-00 machine on Tokyo-III (Gematsu-hosted, 3840x2160)",
+  "music": "hype-2",
+  "duration": 62.0,
+  "buffer": {
+   "instagram": "6b2bddfc2753ca5a680de5ec",
+   "facebook": "6b2bddfc05e4ac11750bb44c",
+   "tiktok": "6b2bddfdff3a78fdea569956"
+  }
  }
 ]
