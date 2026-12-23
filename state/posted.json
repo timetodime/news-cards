@@ -1337,5 +1337,24 @@
    "facebook": "6b2aea03955a94e58bf3cc6d",
    "tiktok": "6b2aea03955a94e58bf3cc8a"
   }
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "history",
+  "format": "reel",
+  "slug": "2026-12-22-history-overwatch-from-titan",
+  "game": "Overwatch (Blizzard Entertainment, 2016; Steam 2357570) - cancelled MMO Titan (Blizzard Team 4, 2007-2014)",
+  "angle": "Fun fact: Overwatch was built from the cancelled MMO Titan. ~7 years in development (2007 start; reset May 2013, ~40 of 140 stayed incl. Jeff Kaplan / Chris Metzen; cancellation made public Sep 23, 2014 via Morhaime to Polygon). Leftover team got ~6 weeks to pitch a new game (3 pitches: Overwatch, a StarCraft MMO, Crossworlds); Titan's Jumper class (teleport/rewind, dual pistols) became Tracer. Overwatch launched May 24, 2016; GOTY at The Game Awards 2016. Sources: Wikipedia (Titan), PC Gamer Mar 13, 2026 (Kaplan on Lex Fridman), PC Gamer Sep 23, 2014, PlayStation Blog 2017, GamesRadar, Gematsu. Evening run, type B.",
+  "slot": "2026-12-22T18:00:00-08:00",
+  "video_source": "footage",
+  "trailer": "DMon Hero Trailer (Steam 2357570, picked start 41.5 s; S26 Launch Trailer rejected = shop/skin promos, Vendetta Hero Trailer rejected = letterboxed)",
+  "photo": "Tracer key art tracer-01.jpg from overwatch.blizzard.com hero page",
+  "music": "fun-2",
+  "duration": 62.0,
+  "buffer": {
+   "instagram": "6b2b1769a7f3c17585a59bc8",
+   "facebook": "6b2b1769e4cc67a486d26231",
+   "tiktok": "6b2b1769e4cc67a486d26270"
+  }
  }
 ]
