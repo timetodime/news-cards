@@ -1,0 +1,14 @@
+{
+  "slug": "2026-12-23-news-project-gg-on-hold",
+  "job": "reels/2026-12-23-news-project-gg-on-hold.json",
+  "status": "failed",
+  "generated_at": "2026-12-23T19:38:52Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "error": "RuntimeError: no images downloaded; add working official art URLs to 'photo'/'images'"
+}
