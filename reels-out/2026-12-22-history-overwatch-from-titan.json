@@ -2,7 +2,7 @@
   "slug": "2026-12-22-history-overwatch-from-titan",
   "job": "reels/2026-12-22-history-overwatch-from-titan.json",
   "status": "ok",
-  "generated_at": "2026-12-23T00:29:30Z",
+  "generated_at": "2026-12-23T00:33:22Z",
   "spec": {
     "width": 1080,
     "height": 1920,
@@ -10,10 +10,10 @@
     "codec": "h264+aac"
   },
   "warnings": [],
-  "trailer_name": "Vendetta Hero Trailer",
-  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/2357570/2028689474/6a199cedc2e1b42a6c7edfa4371f19b163ea7610/1764040499/hls_264_master.m3u8?t=1765306854",
+  "trailer_name": "DMon Hero Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/2357570/891332097/6328169deec59bb9bc4000fa3bc158e9243bd5c9/1785866651/hls_264_master.m3u8?t=1786471174",
   "rights": "official-trailer",
-  "picked_start": 103.5,
+  "picked_start": 41.5,
   "video_source": "footage",
   "credit": "Footage: Blizzard Entertainment, Inc.",
   "music": "fun-2",
@@ -23,7 +23,7 @@
   "duration": 62.0,
   "width": 1080,
   "height": 1920,
-  "bytes": 19402429,
+  "bytes": 24531643,
   "has_audio": true,
   "preview": "reels-out/2026-12-22-history-overwatch-from-titan.jpg"
 }
