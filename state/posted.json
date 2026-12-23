@@ -1394,5 +1394,24 @@
    "facebook": "6b2bddfc05e4ac11750bb44c",
    "tiktok": "6b2bddfdff3a78fdea569956"
   }
+ },
+ {
+  "date": "2026-12-23",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-23-news-silksong-steelslayer",
+  "game": "Hollow Knight: Silksong (Team Cherry; Steam 1030300) - Steelslayer free expansion (second, after Sea of Sorrow)",
+  "angle": "Second free expansion 'Steelslayer' announced Dec 22, 2026 (Team Cherry blog holiday2026 + 'Steelslayer' Teaser Trailer; Gematsu Dec 23 12:19 AM EST, Push Square, Rock Paper Shotgun, PlayGround.ru): free for all players, 2027 (no date), Steel Assassin Sharpe (Kickstarter backer character by Jaspal Boodram) and his assassin squad hunt Hornet in Pharloom; new boss fights, new tools, new music from Christopher Larkin. Came 11 days after Sea of Sorrow (Dec 11); PC patch 1.1.33502 posted on Steam the same evening (not used on the card). Left out: number of bosses/tools, console date for the patch (secondary sources only).",
+  "slot": "2026-12-23T10:00:00-08:00",
+  "video_source": "footage",
+  "trailer": "Hollow Knight: Silksong Release Trailer English (Steam app 1030300, picked start 18 s). Steelslayer teaser is only on YouTube (blocked from GitHub), not on Steam yet.",
+  "photo": "Official Steelslayer announcement key art (three assassins + logo), Gematsu-hosted 1280x720",
+  "music": "epic-1",
+  "duration": 62.0,
+  "buffer": {
+   "instagram": "6b2bf8f8fed5c11568610a14",
+   "facebook": "6b2bf8f9f32c7232f93842b1",
+   "tiktok": "6b2bf8f9fc91ca55f41f3227"
+  }
  }
 ]
