@@ -1,0 +1,39 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Gematsu (Dec 22, 2026, 7:29 PM EST; SEGA announcement + 'DLC EVANGELION Pack Release Date Trailer')",
+    "url": "gematsu.com/2026/12/sonic-racing-crossworlds-dlc-evangelion-pack-launches-january-13-2027"
+   },
+   {
+    "name": "Noisy Pixel (Dec 22, 2026)",
+    "url": "noisypixel.net/sonic-racing-crossworlds-evangelion-dlc-rei-asuka-january-2027"
+   },
+   {
+    "name": "Game*Spark (Dec 23, 2026, 12:02 PM JST; Misato-narrated PV)",
+    "url": "en.gamespark.jp/article/2026/12/23/3645.html"
+   },
+   {
+    "name": "Steam store, Season Pass Two (app 4836670: $29.99; EVANGELION Pack contents, January 2027)",
+    "url": "store.steampowered.com/app/4836670"
+   }
+  ]
+ },
+ "script": {
+  "headline": "EVA races in 21 days",
+  "tag": "Sonic Racing: CrossWorlds",
+  "body": "SEGA just dated the Evangelion Pack for Sonic Racing: CrossWorlds: *January 13*. Rei and Asuka join as racers, with EVA-00, EVA-01 and EVA-02 machines and a Tokyo-III course. It's in the $29.99 Season Pass Two."
+ },
+ "photo": "https://www.gematsu.com/wp-content/uploads/2026/12/Sonic-Racing-Evangelion_12-22-26.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4836670/51c8d865712c957c53e995be8e65277593ffb03d/ss_51c8d865712c957c53e995be8e65277593ffb03d.1920x1080.jpg?t=1796982008",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4836670/659b9f32dd783761855a079920fd5e37111e17de/ss_659b9f32dd783761855a079920fd5e37111e17de.1920x1080.jpg?t=1796982008",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4836670/d60c0e345098efab7911053b774740a36ca91f95/ss_d60c0e345098efab7911053b774740a36ca91f95.1920x1080.jpg?t=1796982008"
+ ],
+ "video": {
+  "steam_appid": 4836670,
+  "trailer": "Year Two Showcase",
+  "start": "5:51"
+ },
+ "music": "hype"
+}
