@@ -1,0 +1,38 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Famitsu",
+    "url": "famitsu.com/news/202112/23245422.html - 'today in game history': Gran Turismo (PlayStation) released Dec 23, 1997; 100 models / 146+ grades of real cars"
+   },
+   {
+    "name": "Wikipedia",
+    "url": "en.wikipedia.org/wiki/Gran_Turismo_(1997_video_game) - JP Dec 23, 1997; EU May 8, 1998; NA May 12, 1998; Polys Entertainment (Polyphony Digital from Apr 1998), dir. Kazunori Yamauchi; five years to complete, 7-15 people; 140 cars, 11 tracks; 10.85 million shipped, best-selling PlayStation game"
+   },
+   {
+    "name": "Game Informer",
+    "url": "gameinformer.com/2022/12/23/playstation-celebrates-25-years-of-gran-turismo-with-retrospective-video - released on PlayStation in Japan Dec 23, 1997; Yamauchi's plans date to 1992; project started with two part-time artists and three engineers"
+   },
+   {
+    "name": "PlayStation LifeStyle",
+    "url": "playstationlifestyle.net (25th anniversary sales roundup, via Yahoo) - Gran Turismo 10,850,000 sold, #1 best-selling PS1 game"
+   },
+   {
+    "name": "gran-turismo.com (official)",
+    "url": "gran-turismo.com/us/products/gt - 140 cars, 11 tracks; official Japanese promo flyer reads 'GRAN TURISMO 1997.12.23 (TUE) RELEASE'"
+   }
+  ]
+ },
+ "script": {
+  "headline": "29 years ago today",
+  "tag": "Gran Turismo",
+  "body": "Kazunori Yamauchi's Gran Turismo launched on PlayStation in Japan on Dec 23, 1997, after five years of work. With 140 real cars, it sold *10.85 million copies*, still the best-selling PS1 game ever."
+ },
+ "photo": "https://www.gran-turismo.com/images/c/i1SulfefpFRXLb.jpg",
+ "images": [
+  "https://www.gran-turismo.com/images/c/i1sWmMNrZKDMdz.jpg",
+  "https://www.gran-turismo.com/images/c/i1dg0vlCuzO6K8E.jpg",
+  "https://www.gran-turismo.com/images/c/i1ENiIpkEMwd07c.jpg"
+ ],
+ "music": "retro"
+}
