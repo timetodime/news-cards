@@ -1,0 +1,24 @@
+{
+  "slug": "2026-12-22-news-zelda-movie-trailer",
+  "job": "reels/2026-12-22-news-zelda-movie-trailer.json",
+  "status": "ok",
+  "generated_at": "2026-12-23T03:05:13Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "video_source": "stills",
+  "music": "epic-1",
+  "music_vibe": "epic",
+  "file": "2026-12-22-news-zelda-movie-trailer.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-22-news-zelda-movie-trailer.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 7916780,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-22-news-zelda-movie-trailer.jpg"
+}
