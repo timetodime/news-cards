@@ -1356,5 +1356,24 @@
    "facebook": "6b2b1769e4cc67a486d26231",
    "tiktok": "6b2b1769e4cc67a486d26270"
   }
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-22-news-zelda-movie-trailer",
+  "game": "The Legend of Zelda (live-action movie; Nintendo / Sony Pictures, dir. Wes Ball) - art/stills from The Legend of Zelda: Breath of the Wild + Tears of the Kingdom Nintendo Switch 2 Edition (official Nintendo screenshots via Gematsu galleries)",
+  "angle": "First trailer premiered in The Legend of Zelda (Movie) Direct, Dec 22, 2026 (6:00 AM PT): theatrical release April 30, 2027 (Nintendo official news post); Wes Ball directs; trailer draws on Ocarina of Time (and BotW/TotK); Simon Helberg cast as Beedle (GamesRadar+, GamesBeat). Verified: Nintendo.com post, GamesRadar+ live blog, GamesBeat, Nintendo Life, Game Informer (Dec 18 Direct announcement). Left out of copy: Sam Neill / King Rhoam (sources disagree on wording), Ganondorf/Triforce trailer details (GamesBeat only), cast already reported earlier. No game news in the Direct. Evening slot picked as the day's biggest reveal.",
+  "slot": "2026-12-22T20:30:00-08:00",
+  "video_source": "stills (Zelda games are not on Steam; Nintendo trailers are YouTube-only and YouTube blocks GitHub's servers; movie trailer not used since it shows the actors)",
+  "trailer": null,
+  "photo": "BotW Nintendo Switch 2 Edition official screenshot 004 (Link on the Great Plateau at sunrise, Gematsu gallery)",
+  "music": "epic-1",
+  "duration": 62.0,
+  "buffer": {
+   "instagram": "6b2b3ad626d3a0dbe55e8bb4",
+   "facebook": "6b2b3ad8a30292cd83429c26",
+   "tiktok": "6b2b3ad926d3a0dbe55e91b2"
+  }
  }
 ]
