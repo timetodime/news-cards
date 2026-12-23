@@ -1,0 +1,46 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "en.wikipedia.org/wiki/Titan_(cancelled_Blizzard_Entertainment_video_game) - in development from 2007; reset May 2013 (about 40 of 140 stayed, incl. Jeff Kaplan and Chris Metzen) and told to find a new idea in about six weeks; reused Titan assets for a team-based hero prototype; Tracer was originally a skin for Titan's Jumper class; cancellation confirmed by Mike Morhaime to Polygon Sep 23, 2014; ~US$80M; Overwatch announced Nov 7, 2014, released May 24, 2016"
+   },
+   {
+    "name": "PC Gamer",
+    "url": "pcgamer.com/games/fps/it-was-supposed-to-be-the-greatest-time-ever-jeff-kaplan-only-got-6-weeks-to-come-up-with-and-pitch-overwatch-we-were-probably-the-most-demoralised-wed-ever-been (Elie Gould, Mar 13, 2026; Kaplan on Lex Fridman) - six weeks to pitch; three pitches (Overwatch, a StarCraft MMO, Crossworlds); Titan's Jumper class (teleport, rewind time, dual pistols) became Tracer"
+   },
+   {
+    "name": "PC Gamer",
+    "url": "pcgamer.com/blizzards-mmo-titan-canceled-after-seven-years-in-development (Sep 23, 2014) - Morhaime to Polygon: 'We didn't find the fun'; seven years; team cut from 100 to 30 in May 2013"
+   },
+   {
+    "name": "PlayStation Blog",
+    "url": "blog.eu.playstation.com/2017/05/24/extended-play-how-blizzards-larger-than-life-hero-shooter-overwatch-was-born - Titan had 140 staff when cancelled in spring 2013; remaining team got six weeks to conceive a new game; 80 moved to other projects"
+   },
+   {
+    "name": "GamesRadar / Gematsu",
+    "url": "gamesradar.com/au/overwatch-release-date-may-24 + gematsu.com/2016/12/game-awards-2016-winners-announced - launch May 24, 2016; Game of the Year at The Game Awards 2016"
+   },
+   {
+    "name": "Steam / Blizzard Entertainment",
+    "url": "store.steampowered.com/app/2357570 - Overwatch (Blizzard Entertainment), official trailer; photo/screens from overwatch.blizzard.com (Tracer hero page)"
+   }
+  ]
+ },
+ "script": {
+  "headline": "From a dead MMO",
+  "tag": "Overwatch",
+  "body": "Overwatch was built from Titan, a Blizzard MMO scrapped after *7 years*. The leftover team had six weeks to pitch a new game, and Titan's teleporting Jumper class became Tracer. It launched in May 2016."
+ },
+ "photo": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte4d5570ae276d3f4/6388105b273de01068bb280e/tracer-01.jpg",
+ "images": [
+  "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt56badc72c9e867ba/633908e37e84e17596f9c8e8/TRACER_BLINK.jpg",
+  "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7b18b8b552cc68fa/633908e3b8dbde69f5279940/TRACER_PISTOLS.jpg",
+  "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte9360f1cb69cf0de/6388105b443fa70e71d4bfd1/tracer-02.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/2830b5babd473e7e76fa522d4c1858386d3acfb1/ss_2830b5babd473e7e76fa522d4c1858386d3acfb1.1920x1080.jpg"
+ ],
+ "video": {
+  "steam_appid": 2357570
+ },
+ "music": "fun"
+}
