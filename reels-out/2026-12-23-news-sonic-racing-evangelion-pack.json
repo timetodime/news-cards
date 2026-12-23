@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-23-news-sonic-racing-evangelion-pack",
+  "job": "reels/2026-12-23-news-sonic-racing-evangelion-pack.json",
+  "status": "ok",
+  "generated_at": "2026-12-23T14:38:39Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": " Sonic Racing: CrossWorlds - Year Two Showcase",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/4836670/1095214248/f7c23098e913bf08107b0ff706b6469c6402a410/1793741668/hls_264_master.m3u8?t=1793750949",
+  "rights": "official-trailer",
+  "video_source": "footage",
+  "credit": "Footage: SEGA",
+  "music": "hype-2",
+  "music_vibe": "hype",
+  "file": "2026-12-23-news-sonic-racing-evangelion-pack.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-23-news-sonic-racing-evangelion-pack.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 31155395,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-23-news-sonic-racing-evangelion-pack.jpg"
+}
