@@ -1445,5 +1445,21 @@
    "facebook": "6b2c3ca80af4bcbb6263f0c1",
    "tiktok": "6b2c3ca9a67e7d5caa4fe0a4"
   }
+ },
+ {
+  "date": "2026-12-23",
+  "kind": "history",
+  "format": "reel",
+  "slug": "2026-12-23-history-minecraft-creeper-pig",
+  "game": "Minecraft (Mojang; Markus 'Notch' Persson, 2009) - the creeper; footage/art from Minecraft Dungeons (Steam 1672970, Mojang Studios / Xbox Game Studios), photo = minecraft.net 'Meet the Creeper' header art",
+  "angle": "Fun fact: the creeper was a failed pig. While making the pig mob in 2009, Notch swapped the model's height and length ('tall instead of long', four little feet) and kept it as a monster; a friend said it would be cool if it exploded; added in Survival Test 0.24 on Sep 1, 2009. Verified: Minecraft.net 'Meet the Creeper' (Tom Stone, May 15, 2017; Jens Bergensten quote), Wikipedia (Creeper; model Aug 20, 2009, added Sep 1, 2009), Kotaku (Rob Guthrie; Notch in Minecraft: The Story of Mojang, 2012; 2009 survival test), GameZone + Twinfinite (Notch documentary clip 'The creepers were a mistake'), Minecraft Wiki (0.24_SURVIVAL_TEST Sep 1, 2009). Left out: 'first enemy mob' (Kotaku only), Notch IRC quote (Wikipedia only), sales figures. Evening run, type B.",
+  "slot": "2026-12-23T18:00:00-08:00",
+  "video_source": "footage (Steam 1672970 trailer 'Minecraft Dungeons', picked start 12 s)",
+  "music": "fun (fun-2)",
+  "buffer": {
+   "instagram": "6b2c669ab187c1e57c89bb52",
+   "facebook": "6b2c669b3bd26f9f130a5141",
+   "tiktok": "6b2c669bb187c1e57c89bb70"
+  }
  }
 ]
