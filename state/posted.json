@@ -1525,5 +1525,21 @@
    "facebook": "6b2d773f780f48bf2a7e143f",
    "tiktok": "6b2d773f799bc4be8f363d56"
   }
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "history",
+  "format": "reel",
+  "slug": "2026-12-24-history-castlevania-iii-alucard",
+  "game": "Castlevania III: Dracula's Curse / Akumajou Densetsu (Konami, Famicom 1989); footage/art from Castlevania Anniversary Collection (Steam 1018010, KONAMI)",
+  "angle": "37th anniversary (this week): Japan Famicom release Dec 22, 1989 (NES Sep 19, 1990); Alucard's first appearance, one of Trevor Belmont's three swappable partners (Sypha, Grant, Alucard); branching Paths of Fate; JP cart's VRC6 chip added 3 sound channels (2 pulse + saw), NES used MMC5 with rearranged music. Verified: Konami official Castlevania history pages (JP 1989-12-22 + US Sep 19, 1990), Wikipedia (CV3 + Alucard articles), Famiwiki, Critical Hits (Dec 22, 2026). Hook 'ALUCARD'S FIRST GAME'. Photo = crop of the collection's official CV3 Steam screenshot (reels/art).",
+  "slot": "2026-12-24T15:00:00-08:00",
+  "video_source": "footage (trimmed cut of Steam 1018010 'Castlevania Collection Launch Trailer': 20.0-59.0 s + 5.3-20.0 s, opens on Dracula's Curse, ESRB card and KONAMI end card removed; hosted reels/art, looped to 62 s)",
+  "music": "retro (retro-2)",
+  "buffer": {
+   "instagram": "6b2d8f3117c09749fe20eb7d",
+   "facebook": "6b2d8f317d6a8c0c2296ebc9",
+   "tiktok": "6b2d8f327d6a8c0c2296ebe7"
+  }
  }
 ]
