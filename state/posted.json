@@ -1461,5 +1461,21 @@
    "facebook": "6b2c669b3bd26f9f130a5141",
    "tiktok": "6b2c669bb187c1e57c89bb70"
   }
+ },
+ {
+  "date": "2026-12-23",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-23-news-brotato-workshop-malware",
+  "game": "Brotato (Blobfish; ongoing development Evil Empire; Steam 1942280)",
+  "angle": "Steam Workshop suspended (new uploads) after a surge of malicious mods: malware and mods with malicious .dll files contacting a remote server; Evil Empire says AI made such mods easier to create and it feared for modded players' safety; Valve paused new Workshop additions after the studio's reports; team on holiday break, so no new mods or updates until it returns; Workshop then returns curated, every new mod needs developer approval (temporary fix); players told to watch for copies of popular mods and accounts posting several mods within minutes. Verified: Brotato official Steam news 'A word about the Workshop' (Dec 23, 2026, 3:00 AM PT), PC Gamer (Andy Chalk, Dec 23), Inven Global (Dec 23), Game*Spark (Dec 24 JST). Photo = Steam library hero art recropped (reels/art).",
+  "slot": "2026-12-23T20:30:00-08:00",
+  "video_source": "footage (Steam 1942280 trailer 'Full Release Trailer', start 0 s, looped to 62 s)",
+  "music": "dark (dark-2)",
+  "buffer": {
+   "instagram": "6b2c8c4cb187c1e57c94834e",
+   "facebook": "6b2c8c4cf4651c6202ceda5d",
+   "tiktok": "6b2c8c4df4651c6202ceda65"
+  }
  }
 ]
