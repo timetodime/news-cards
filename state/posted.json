@@ -1493,5 +1493,21 @@
    "facebook": "6b2d3042d256f8ae321eae06",
    "tiktok": "6b2d3042a2e9933895e906ee"
   }
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-24-news-manor-lords-beta-tariffs",
+  "game": "Manor Lords (Slavic Magic / Hooded Horse; Steam 1363080) - beta 0.8.126 (patch notes 0.8.117-0.8.126)",
+  "angle": "Steam pre_release beta 0.8.126 (official Steam post 'New BETA version is available for testing (0.8.126)', Slavic Magic, Dec 23, 2026, 10:43 UTC): new Demesne settlement type (Lord-owned outposts run on the Treasury, workers paid directly, no Approval/Regional Wealth, Worker Camps); trade refactor (Trading Posts foreign only, Pack Stations local with import/export limits); import tariffs as % of value, most goods start at +200%, livestock +100%; new map Jura; diplomacy overhaul + alliances (WIP); town walls outside the Castle Planner; Firewood/Charcoal fuel split; many production speeds slowed (Sawpit x10). Verified: official Steam post (read in full via Steam news API), Simulation Daily (Andrew McMahon, Dec 23, 5:42 PM EST); Dec 15 'Update Preview' Steam post + Bloxodes (Dec 15) for the planned Demesnes/diplomacy. Note: the Dec 15 preview named a new map 'White Gloves'; the beta notes say Jura, so copy uses Jura. Photo = Steam library hero 2x key art recropped (reels/art).",
+  "slot": "2026-12-24T10:00:00-08:00",
+  "video_source": "footage (Steam 1363080 'Launch Trailer', start 35 s, 62 s reel)",
+  "music": "chill (chill-2)",
+  "buffer": {
+   "instagram": "6b2d4bdf780f48bf2a6e25d1",
+   "facebook": "6b2d4be0799bc4be8f25d60f",
+   "tiktok": "6b2d4be0a2e9933895f391db"
+  }
  }
 ]
