@@ -1,0 +1,48 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Minecraft.net (Mojang)",
+    "url": "minecraft.net/en-us/article/meet-creeper (Tom Stone, May 15, 2017) - Jens Bergensten: it 'was supposed to be the pig' but Notch mixed up the height and width values; it looked at the player, so Notch kept it as a monster; a friend said it would be cool if it exploded; green = camouflage"
+   },
+   {
+    "name": "Wikipedia",
+    "url": "en.wikipedia.org/wiki/Creeper_(Minecraft) - coding error while making the pig: Notch swapped length and height; IRC log Aug 20, 2009 ('omg I think I failed at making a pig'; 'I'll keep it for a creepy creature'); added Sep 1, 2009 in 0.24_SURVIVAL_TEST"
+   },
+   {
+    "name": "Kotaku",
+    "url": "kotaku.com/the-history-of-the-creeper-minecrafts-most-infamous-mo-1789304071 (Rob Guthrie, 2016/2017) - Notch in Minecraft: The Story of Mojang (2012): 'I accidentally made them tall instead of long'; first enemy mob, added in the survival test in 2009"
+   },
+   {
+    "name": "GameZone / Twinfinite",
+    "url": "gamezone.com/news/notch-calls-minecraft-s-creepers-a-mistake + twinfinite.net facts-you-didnt-know-about-minecraft - Notch documentary clip: 'The creepers were a mistake', tall instead of long, four little feet, instead of a pig"
+   },
+   {
+    "name": "Minecraft Wiki",
+    "url": "minecraft.fandom.com/wiki/Java_Edition_Classic_0.24_SURVIVAL_TEST - released Sep 1, 2009; creepers listed as new mobs"
+   },
+   {
+    "name": "Steam / Mojang Studios / Xbox Game Studios",
+    "url": "store.steampowered.com/app/1672970 - Minecraft Dungeons official trailer, key art and screenshots; photo from minecraft.net Meet the Creeper header"
+   }
+  ]
+ },
+ "script": {
+  "headline": "The creeper was a bug",
+  "tag": "Minecraft",
+  "body": "Minecraft's creeper started as a failed pig. In 2009 Notch *swapped its height and length* by mistake, leaving a tall thing on four tiny feet. He kept it as a monster, and a friend's idea made it explode."
+ },
+ "photo": "https://www.minecraft.net/content/dam/minecraftnet/archive/7c1455f760590454bc05063f6b212638-mob_creeper_header.png",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1672970/page_bg_raw.jpg?t=1787063807",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1672970/ss_46ee31494b5d144d5ef6670cb5a1564abbc26fab.1920x1080.jpg?t=1787063807",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1672970/ss_73b488e696e3ae45f5d0a5750de524c231dab8a2.1920x1080.jpg?t=1787063807",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1672970/ss_65f1edd2c869ba7bb98da64f263ec1a8b591d645.1920x1080.jpg?t=1787063807"
+ ],
+ "video": {
+  "steam_appid": 1672970,
+  "trailer": 1,
+  "credit": "Footage: Minecraft Dungeons, Mojang Studios"
+ },
+ "music": "fun"
+}
