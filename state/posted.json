@@ -1509,5 +1509,21 @@
    "facebook": "6b2d4be0799bc4be8f25d60f",
    "tiktok": "6b2d4be0a2e9933895f391db"
   }
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-24-news-raiden-fighters-remix-steam",
+  "game": "Raiden Fighters Remix Collection (MOSS / H2 Interactive, licensed by Seibu Kaihatsu; Steam 4942400) - Raiden Fighters, Raiden Fighters 2, Raiden Fighters Jet",
+  "angle": "PC/Steam launch Dec 24, 2026 (console versions PS5/PS4/Switch launched Feb 26, 2026): Japanese + international arcade versions of all three games, 30 remixed tracks, online leaderboards, 60/54 fps toggle, no-bullets beginner difficulty, stage retry, CRT filter, vertical mode; each game also sold separately. Price $34.99, 20% launch discount to $27.99, offer ends Jan 7 (Steam appdetails API + Steam store page; price is Steam-only). Verified: Steam store page/API (released, coming_soon false), Gematsu (Dec 10), official press release via Games Press (Dec 10), Inven Global (Dec 10), COGconnected (Dec 10). Photo = Steam page_bg_raw key art.",
+  "slot": "2026-12-24T13:00:00-08:00",
+  "video_source": "footage (Steam 4942400 'Teaser', start 19.5 s, 62 s reel)",
+  "music": "retro (retro-1)",
+  "buffer": {
+   "instagram": "6b2d773f780f48bf2a7e143e",
+   "facebook": "6b2d773f780f48bf2a7e143f",
+   "tiktok": "6b2d773f799bc4be8f363d56"
+  }
  }
 ]
