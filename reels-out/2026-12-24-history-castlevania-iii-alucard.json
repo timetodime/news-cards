@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-24-history-castlevania-iii-alucard",
+  "job": "reels/2026-12-24-history-castlevania-iii-alucard.json",
+  "status": "ok",
+  "generated_at": "2026-12-24T21:23:39Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Castlevania Collection Launch Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/1018010/218838/eac922a3d01ac237858e7ea964f347bc452bd180/1751177106/hls_264_master.m3u8?t=1558026649",
+  "rights": "official-trailer",
+  "picked_start": 0.0,
+  "video_source": "footage",
+  "credit": "Footage: Castlevania Anniversary Collection, KONAMI",
+  "music": "retro-2",
+  "music_vibe": "retro",
+  "file": "2026-12-24-history-castlevania-iii-alucard.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-24-history-castlevania-iii-alucard.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 17758088,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-24-history-castlevania-iii-alucard.jpg"
+}
