@@ -1,0 +1,38 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Netflix official game page 'MONSTER HUNTER RISE NETFLIX' (tagline 'Last day to play: December 29')",
+    "url": "netflix.com/games/81978126"
+   },
+   {
+    "name": "Siliconera (Jenni Lada, Dec 23, 2026)",
+    "url": "siliconera.com/monster-hunter-rise-mobile-leaving-netflix-games"
+   },
+   {
+    "name": "AppSpy (Shaun Walton, Dec 23, 2026)",
+    "url": "appspy.com/monster-hunter-rise-netflix/closure"
+   },
+   {
+    "name": "Game Rant (Drew Swanson, Dec 23, 2026, 2:10 PM EST)",
+    "url": "gamerant.com/netflix-subscribers-losing-access-monster-hunter-rise-december-30"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Gone in 5 weeks",
+  "tag": "Monster Hunter Rise",
+  "body": "Monster Hunter Rise on Netflix Games is already leaving, about five weeks after its late-November mobile launch. *Dec 29* is the last day to play on iOS and Android. No reason given; PC and console versions stay."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-24-news-monster-hunter-rise-netflix.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_f8249da14987e3c2d10fd4024736f28774c713da.1920x1080.jpg?t=1792548454",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_d8d96313f1049c800d37a3fc521f06f926fca3ac.1920x1080.jpg?t=1792548454",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_961c552a99c5c64689bebf0e272b13c80947f644.1920x1080.jpg?t=1792548454",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_3f1a758231a78ab3cdd76c2f8f04d5bbec45faeb.1920x1080.jpg?t=1792548454"
+ ],
+ "video": {
+  "steam_appid": 1446780
+ },
+ "music": "dark"
+}
