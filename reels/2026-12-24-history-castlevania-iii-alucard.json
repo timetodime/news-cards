@@ -23,7 +23,7 @@
    },
    {
     "name": "Steam / KONAMI",
-    "url": "store.steampowered.com/app/1018010 - Castlevania Anniversary Collection (includes Castlevania III), 'Castlevania Collection Launch Trailer' (62 s); photo = crop of the collection's official Castlevania III screenshot (BLK 1-04)"
+    "url": "store.steampowered.com/app/1018010 - Castlevania Anniversary Collection (includes Castlevania III), official 'Castlevania Collection Launch Trailer' (62.1 s). Footage = trimmed cut of that trailer hosted in reels/art: 20.0-59.0 s (opens on the Dracula's Curse segment) + 5.3-20.0 s; drops the ESRB card (0-5 s) and KONAMI end card. Photo = crop of the collection's official Castlevania III screenshot (BLK 1-04)"
    }
   ]
  },
@@ -40,8 +40,8 @@
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018010/capsule_616x353.jpg?t=1734546103"
  ],
  "video": {
-  "steam_appid": 1018010,
-  "trailer": 0,
+  "url": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-24-history-castlevania-iii-alucard-trailer-cut.mp4",
+  "rights": "official-trailer",
   "credit": "Footage: Castlevania Anniversary Collection, KONAMI"
  },
  "music": "retro-2"
