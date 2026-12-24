@@ -1,0 +1,48 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Konami (official Castlevania history, JP)",
+    "url": "konami.com/games/castlevania/jp/ja/page/history_1989_fc - Akumajou Densetsu, Famicom, release date 1989-12-22; Ralph (Trevor), Sypha, Grant, Alucard (Vlad's son); route forks at stage ends"
+   },
+   {
+    "name": "Konami (official Castlevania history, US)",
+    "url": "konami.com/games/castlevania/us/en-us/page/history_1989_fc - Castlevania III Dracula's Curse, NES, Sep 19, 1990; Trevor Belmont + partner spirits Grant DaNasty, Sypha, Alucard 'Dracula's forgotten son'; Paths of Fate, 17 possible levels"
+   },
+   {
+    "name": "Wikipedia",
+    "url": "en.wikipedia.org/wiki/Castlevania_III:_Dracula's_Curse - JP Dec 22, 1989, NA Sep 19, 1990; VRC6 chip added two pulse channels + a saw channel (NA cart used MMC5, music rearranged for 5 channels); dir. Hitoshi Akamatsu. en.wikipedia.org/wiki/Alucard_(Castlevania) - first appearance was the 1989 game Castlevania III"
+   },
+   {
+    "name": "Famiwiki",
+    "url": "famiwiki.net/wiki/Akumajou_Densetsu - Famicom release Dec 22, 1989; VRC6 expansion audio"
+   },
+   {
+    "name": "Critical Hits",
+    "url": "criticalhits.com.br (Dec 22, 2026) 'Castlevania III completa 37 anos e marca estreia de Alucard nos games' - Alucard's debut; VRC6 = 3 extra channels (2 pulse + 1 sawtooth) in the Japanese cart"
+   },
+   {
+    "name": "Steam / KONAMI",
+    "url": "store.steampowered.com/app/1018010 - Castlevania Anniversary Collection (includes Castlevania III), 'Castlevania Collection Launch Trailer' (62 s); photo = crop of the collection's official Castlevania III screenshot (BLK 1-04)"
+   }
+  ]
+ },
+ "script": {
+  "headline": "ALUCARD'S FIRST GAME",
+  "tag": "Castlevania III",
+  "body": "Castlevania III launched on Famicom in Japan on *Dec 22, 1989*, 37 years ago this week. Trevor Belmont could recruit three partners, including Dracula's son Alucard, years before he headlined Symphony of the Night."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-24-history-castlevania-iii-alucard.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018010/ss_91ae0bd6b3eddd6193b55e5a6164bdade09803d0.1920x1080.jpg?t=1734546103",
+  "https://img.konami.com/games/castlevania/s/img/history/1989_fc_2.jpg",
+  "https://img.konami.com/games/castlevania/s/img/history/1989_fc_3.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018010/capsule_616x353.jpg?t=1734546103"
+ ],
+ "video": {
+  "steam_appid": 1018010,
+  "trailer": 0,
+  "credit": "Footage: Castlevania Anniversary Collection, KONAMI"
+ },
+ "music": "retro-2"
+}
