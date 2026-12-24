@@ -1,0 +1,34 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Manor Lords official Steam announcement 'New BETA version is available for testing (0.8.126)' (Slavic Magic, Dec 23, 2026, 10:43 UTC)",
+    "url": "store.steampowered.com/news/app/1363080/view/476982216526661581"
+   },
+   {
+    "name": "Simulation Daily (Andrew McMahon, Dec 23, 2026, 5:42 PM EST)",
+    "url": "simulationdaily.com/news/manor-lords-major-beta-update"
+   },
+   {
+    "name": "Manor Lords 'Update Preview' Steam post (Slavic Magic, Dec 15, 2026)",
+    "url": "store.steampowered.com/news/app/1363080"
+   }
+  ]
+ },
+ "script": {
+  "headline": "200% import tariffs",
+  "tag": "Manor Lords",
+  "body": "Manor Lords' new beta 0.8.126 adds Demesnes: outposts owned by the Lord and paid straight from the Treasury. Most imports now start at *+200% tariffs*, and there's a new map, Jura. Opt in on Steam's pre_release branch."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-24-news-manor-lords-beta-tariffs.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363080/28ac22e5273155aa8a4d907e859a93d191dddb8d/ss_28ac22e5273155aa8a4d907e859a93d191dddb8d.1920x1080.jpg?t=1797516932",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363080/2a8486cf95c15af440a4857d6021bb15c057416c/ss_2a8486cf95c15af440a4857d6021bb15c057416c.1920x1080.jpg?t=1797516932",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363080/5111f429dfbd8b65611e0e322dc90f470d015dca/ss_5111f429dfbd8b65611e0e322dc90f470d015dca.1920x1080.jpg?t=1797516932",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363080/bffe9f34abaae09855becd6e8ca2ddb9065b2ebb/ss_bffe9f34abaae09855becd6e8ca2ddb9065b2ebb.1920x1080.jpg?t=1797516932"
+ ],
+ "video": {
+  "steam_appid": 1363080
+ },
+ "music": "chill"
+}
