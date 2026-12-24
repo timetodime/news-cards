@@ -1,0 +1,25 @@
+{
+ "story": {
+  "sources": [
+   {"name": "Steam store page, RAIDEN FIGHTERS REMIX COLLECTION (H2 Interactive / MOSS; released Dec 24, 2026; $34.99, 20% launch discount to $27.99, offer ends Jan 7)", "url": "store.steampowered.com/app/4942400"},
+   {"name": "Gematsu (Sal Romano, Dec 10, 2026)", "url": "gematsu.com/2026/12/raiden-fighters-remix-collection-coming-to-pc-on-december-24"},
+   {"name": "Official press release via Games Press (H2 Interactive, Dec 10, 2026)", "url": "gamespress.com/Raiden-Fighters-Remix-Collection-Launches-on-Steam-on-December-24"},
+   {"name": "Inven Global (Dec 10, 2026)", "url": "invenglobal.com/articles/29861"},
+   {"name": "COGconnected (Dec 10, 2026)", "url": "cogconnected.com/2026/12/raiden-fighters-remix-collection-takes-flight-on-steam-this-december"}
+  ]
+ },
+ "script": {
+  "headline": "3 arcade classics",
+  "tag": "Raiden Fighters Remix",
+  "body": "The Raiden Fighters trilogy just landed on Steam: Raiden Fighters 1, 2 and Jet, each in Japanese and international arcade versions, plus 30 remixed tracks. It's *$27.99 (20% off)* until January 7."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4942400/61af0bd6d7fc6cfd59c34577ac74f0fcbae971ed/page_bg_raw.jpg?t=1798116603",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4942400/47a6ae15c51bac55df897ad538d5e52285c9ddbc/ss_47a6ae15c51bac55df897ad538d5e52285c9ddbc.1920x1080.jpg?t=1798116603",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4942400/0f24301546fb860ab7497dc18064e53963e9cdd1/ss_0f24301546fb860ab7497dc18064e53963e9cdd1.1920x1080.jpg?t=1798116603",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4942400/b4e0f906fefa6576e90f13cc2207fa3fc0268b20/ss_b4e0f906fefa6576e90f13cc2207fa3fc0268b20.1920x1080.jpg?t=1798116603",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4942400/305b79b61a0df7baf9171514a51277998953c99f/ss_305b79b61a0df7baf9171514a51277998953c99f.1920x1080.jpg?t=1798116603"
+ ],
+ "video": {"steam_appid": 4942400},
+ "music": "retro"
+}
