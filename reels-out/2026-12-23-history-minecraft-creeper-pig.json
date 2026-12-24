@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-23-history-minecraft-creeper-pig",
+  "job": "reels/2026-12-23-history-minecraft-creeper-pig.json",
+  "status": "ok",
+  "generated_at": "2026-12-24T00:21:15Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Minecraft Dungeons",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/1672970/390045/c33cdeed0cd40e01f676415c92d24dce829f3e36/1750722678/hls_264_master.m3u8?t=1629725726",
+  "rights": "official-trailer",
+  "picked_start": 12.0,
+  "video_source": "footage",
+  "credit": "Footage: Minecraft Dungeons, Mojang Studios",
+  "music": "fun-2",
+  "music_vibe": "fun",
+  "file": "2026-12-23-history-minecraft-creeper-pig.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-23-history-minecraft-creeper-pig.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 33828674,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-23-history-minecraft-creeper-pig.jpg"
+}
