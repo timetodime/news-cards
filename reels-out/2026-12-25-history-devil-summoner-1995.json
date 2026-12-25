@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-25-history-devil-summoner-1995",
+  "job": "reels/2026-12-25-history-devil-summoner-1995.json",
+  "status": "ok",
+  "generated_at": "2026-12-25T21:28:37Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Announcement Trailer (EN)",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/2288350/848863/4adbf7673ab230f2c2cf4de5be7311b9402e683a/1750810807/hls_264_master.m3u8?t=1743087503",
+  "rights": "official-trailer",
+  "picked_start": 24.0,
+  "video_source": "footage",
+  "credit": "Footage: RAIDOU Remastered, ATLUS / SEGA",
+  "music": "retro-1",
+  "music_vibe": "retro",
+  "file": "2026-12-25-history-devil-summoner-1995.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-25-history-devil-summoner-1995.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 23502563,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-25-history-devil-summoner-1995.jpg"
+}
