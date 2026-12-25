@@ -1573,5 +1573,21 @@
    "facebook": "6b2ddc3a1444d0e1aa20279a",
    "tiktok": "6b2ddc3b1190b2fe846bc8ba"
   }
+ },
+ {
+  "date": "2026-12-25",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-25-news-zeverland-early-access",
+  "game": "Zeverland (Quantum Quirks; Steam 3371050) - cartoony zombie survival sandbox",
+  "angle": "Early Access date announced: Zeverland launches in Steam Early Access on February 17, 2027 (PC/Windows); EA adds four new Zeds (quarterbacks, riot shield, quarantine doctors, flamethrower), Fog Zones, prison + military base, vehicle customization incl. lawnmowers, vacuum cleaners, inflatable rafts; Territory Flag fast travel; transmog; factions Reindeer Union/Purgers/Rainwatch/Hive Biotech; mod support gradually; demo planned before EA 'if all goes to plan'. Verified: official Steam announcement 'Zeverland Early Access Arrives February 17!' (Quantum Quirks, Dec 24, 2026, 13:31 UTC, read via Steam news API), Gematsu (Sal Romano, Dec 24, 8:35 AM EST), Steam appdetails API (developer/publisher Quantum Quirks, Early Access, Windows, online co-op). Note: Steam store release field shows 'Feb 16, 2027' (likely time-zone display); copy uses Feb 17 per the official post + Gematsu. Left out: 500,000 wishlists (official Oct 16 post only), private servers with 30+ settings (Gematsu only). No price announced. Hook 'EARLY ACCESS FEB 17'. Photo = Steam library_hero_2x key art. Story is ~26 h old at post time (quiet Christmas night; no fresher verifiable overnight story with official art).",
+  "slot": "2026-12-25T08:00:00-08:00",
+  "video_source": "footage (Steam 3371050 'OfficialPre-Alpha Tech Test Trailer | Zeverland_EN', auto start 49 s, 62 s reel)",
+  "music": "dark (dark-2)",
+  "buffer": {
+   "instagram": "6b2e80c62b0a871074d88bb3",
+   "facebook": "6b2e80c620526577bb60888f",
+   "tiktok": "6b2e80c773b72b98a4b4eb96"
+  }
  }
 ]
