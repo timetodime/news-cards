@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-25-news-zeverland-early-access",
+  "job": "reels/2026-12-25-news-zeverland-early-access.json",
+  "status": "ok",
+  "generated_at": "2026-12-25T14:38:56Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "OfficialPre-Alpha Tech Test Trailer | Zeverland_EN",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/3371050/2008091473/a51495a8da6d89e5ab53dbbe3d0520a1bacd6c24/1762140506/hls_264_master.m3u8?t=1797492365",
+  "rights": "official-trailer",
+  "picked_start": 49.0,
+  "video_source": "footage",
+  "credit": "Footage: Quantum Quirks",
+  "music": "dark-2",
+  "music_vibe": "dark",
+  "file": "2026-12-25-news-zeverland-early-access.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-25-news-zeverland-early-access.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 29393336,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-25-news-zeverland-early-access.jpg"
+}
