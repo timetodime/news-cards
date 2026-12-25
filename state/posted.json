@@ -1589,5 +1589,21 @@
    "facebook": "6b2e80c620526577bb60888f",
    "tiktok": "6b2e80c773b72b98a4b4eb96"
   }
+ },
+ {
+  "date": "2026-12-25",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-25-news-poe2-karui-corruption-weapon",
+  "game": "Path of Exile 2 (Grinding Gear Games; Steam 2694490) - Conquerors of Wraeclast faction-war league, Karui 'Weapons of Mass Corruption' event",
+  "angle": "Upcoming live event: GGG's official Steam announcement 'Weapons of Mass Corruption' (Dec 23, 2026, 3:49 PM PST) says the Karui, losing the faction war, are building a 'weapon of mass corruption' beneath one of their fortifications; whoever controls the Castle at 11:00 AM PST on Dec 26 (2 PM EST / 19:00 UTC) can launch it; effect not revealed. Verified: official Steam announcement + ConsolePCGaming (Dec 24) + GamerHeadlines (Dec 24, also cites patch 1.0.1 notes) + iXBT.games (Dec 25). Context (2 sources: iXBT, GamerHeadlines): three-faction castle war that began with the Dec 11 1.0 launch. Left out: castle count (sources disagree: 'as many as 100' vs 'more than 100'), faction names, 1.0.1 patch details (date not double-checked). Different angle from the Dec 13 PoE2 Steam-record reel. Hook 'IT FIRES DEC 26' (first render 'SECRET WEAPON: DEC 26' wrapped '26' onto its own line, re-rendered). Photo = official announcement art (clan image). Announcement is ~42 h old at post time but the event is the next day; quiet Christmas news cycle.",
+  "slot": "2026-12-25T10:00:00-08:00",
+  "video_source": "footage (Steam 2694490 'Path of Exile 2: Conquerors of Wraeclast Trailer', auto start 26.5 s, 62 s reel)",
+  "music": "epic (epic-1)",
+  "buffer": {
+   "instagram": "6b2ea2d920526577bb6c29e0",
+   "facebook": "6b2ea2da1190b2fe84ab2c00",
+   "tiktok": "6b2ea2da3b7750b7eaa20f56"
+  }
  }
 ]
