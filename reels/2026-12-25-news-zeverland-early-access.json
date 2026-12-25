@@ -1,0 +1,33 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Zeverland official Steam announcement (Quantum Quirks, Dec 24, 2026, 13:31 UTC): 'Zeverland Early Access Arrives February 17!' (four new Zeds, lawnmowers/vacuum cleaners, demo planned before EA)",
+    "url": "store.steampowered.com/news/app/3371050"
+   },
+   {
+    "name": "Gematsu (Sal Romano, Dec 24, 2026, 8:35 AM EST): Zeverland launches in Early Access on February 17, 2027",
+    "url": "gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027"
+   },
+   {
+    "name": "Steam store page, Zeverland (Quantum Quirks; Early Access; Windows; online co-op)",
+    "url": "store.steampowered.com/app/3371050"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Early Access Feb 17",
+  "tag": "Zeverland",
+  "body": "Quantum Quirks' cartoony zombie sandbox Zeverland launches in Steam Early Access on *February 17, 2027* on PC. It brings four new Zed types, lawnmowers and vacuum cleaners to ride, and a demo before launch if all goes to plan."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3371050/library_hero_2x.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3371050/6ed7d0d620047bbb76a16da2e212a02eb8ac642a/ss_6ed7d0d620047bbb76a16da2e212a02eb8ac642a.1920x1080.jpg?t=1798169648",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3371050/df9d37d8c8030a14fb145ad520c1efdb1aefc967/ss_df9d37d8c8030a14fb145ad520c1efdb1aefc967.1920x1080.jpg?t=1798169648",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3371050/593c32cf47505358c6218533755ad80c7d9e01d6/ss_593c32cf47505358c6218533755ad80c7d9e01d6.1920x1080.jpg?t=1798169648"
+ ],
+ "video": {
+  "steam_appid": 3371050
+ },
+ "music": "dark"
+}
