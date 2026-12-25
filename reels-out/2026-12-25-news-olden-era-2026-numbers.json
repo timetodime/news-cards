@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-25-news-olden-era-2026-numbers",
+  "job": "reels/2026-12-25-news-olden-era-2026-numbers.json",
+  "status": "ok",
+  "generated_at": "2026-12-25T19:50:28Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Launch Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/3105440/1749936837/bdf1a14c7f08b88b358fe1a00820cd2438511dd6/1776347420/hls_264_master.m3u8?t=1777553726",
+  "rights": "official-trailer",
+  "picked_start": 11.5,
+  "video_source": "footage",
+  "credit": "Footage: Hooded Horse",
+  "music": "epic-1",
+  "music_vibe": "epic",
+  "file": "2026-12-25-news-olden-era-2026-numbers.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-25-news-olden-era-2026-numbers.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 19945993,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-25-news-olden-era-2026-numbers.jpg"
+}
