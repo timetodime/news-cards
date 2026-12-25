@@ -1,0 +1,25 @@
+{
+ "story": {
+  "sources": [
+   {"name": "Game Rant (Dalton Cooper, Dec 24, 2026, 11:14 AM EST): Epic mystery game for Christmas Eve is Sea of Stars: Sunset Edition, free until Dec 25 10:00 AM CT", "url": "gamerant.com/epic-games-store-free-games-list-december-2026-sea-of-stars-egs"},
+   {"name": "Notebookcheck (Dec 24, 2026, updated 16:00 UTC when Epic confirmed): free until Dec 25, 2026 16:00 UTC, normally $34.99", "url": "notebookcheck.net/2026-Christmas-Eve-mystery-free-game-on-Epic-Games-Store-happens-to-be-an-acclaimed-RPG.1488030.0.html"},
+   {"name": "OpenCritic (Game Rant republish, Dec 24, 2026): ninth Epic holiday mystery game of 2026", "url": "opencritic.com/news/42087"},
+   {"name": "Nacionale (Dec 23, 2026): Mystery Game 9 window 11 AM ET Dec 24 to 11 AM ET Dec 25", "url": "nacionale.com/en/articles/epic-games-mystery-game-december-24-christmas-eve-free-game-unlock-time"},
+   {"name": "Steam store page, Sea of Stars: Sunset Edition (Sabotage Studio; $34.99 list price; Metacritic 87; up to 3-player co-op)", "url": "store.steampowered.com/app/1244090"}
+  ]
+ },
+ "script": {
+  "headline": "Free until 8 AM PT",
+  "tag": "Sea of Stars",
+  "body": "Epic's Christmas Eve mystery game is Sea of Stars: Sunset Edition, Sabotage Studio's turn-based RPG that normally costs $34.99. Claim it on the Epic Games Store *before 8 AM PT on Dec 25* and it's yours to keep."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244090/library_hero_2x.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244090/ss_c250a7fd789b3cbab5ca8e99e3530cf933656ad1.1920x1080.jpg?t=1796951944",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244090/ss_f756ff477590284c7192ffcef99237de056e4aeb.1920x1080.jpg?t=1796951944",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244090/ss_889d4ddea7d0884d9d370dd280878570824e68fe.1920x1080.jpg?t=1796951944",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244090/ss_cb9259d083c9d42db9b1f1197e030f8f85d42198.1920x1080.jpg?t=1796951944"
+ ],
+ "video": {"steam_appid": 1244090},
+ "music": "fun"
+}
