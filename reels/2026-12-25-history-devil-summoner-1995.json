@@ -1,0 +1,44 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Famitsu (today in game history)",
+    "url": "famitsu.com/article/202512/61221 (Dec 25, 2025, '30th anniversary') + famitsu.com/news/202212/25287430.html + famitsu.com/news/202312/25328755.html - Shin Megami Tensei: Devil Summoner, Sega Saturn, released 1995-12-25; hero's soul enters the body of devil summoner / private detective Kyoji Kuzunoha; Hirasaki City; front/back rows, demon loyalty, Zoma; notoriously hard, instant death = game over; TV drama adaptation"
+   },
+   {
+    "name": "Wikipedia",
+    "url": "en.wikipedia.org/wiki/Shin_Megami_Tensei:_Devil_Summoner - 'released by Atlus for the Sega Saturn on December 25, 1995'; Japan only (a 1996 NA localization was reported but never happened); PSP port Dec 20, 2005; Raidou Kuzunoha games are 1930s prequels; live-action TV series 1997-98"
+   },
+   {
+    "name": "GameRevolution",
+    "url": "gamerevolution.com/?p=721472 - release 12/25/1995; original Saturn game released only in Japan, PSP port 2005; student murdered by Sid returns in demon hunter Kyouji's body"
+   },
+   {
+    "name": "Giant Bomb",
+    "url": "giantbomb.com/games/3030-17532 - Dec 25, 1995, Atlus, Sega Saturn, Japan-only release; PSP port 2005"
+   },
+   {
+    "name": "SEGA / Steam (RAIDOU Remastered)",
+    "url": "sega.co.jp/en/release/250619_1.html + rpgsite.net/news/17083 + store.steampowered.com/app/2288350 - RAIDOU Remastered: The Mystery of the Soulless Army (ATLUS / SEGA), remaster of the 2006 Devil Summoner prequel, released June 19, 2025. Footage = its official Steam 'Announcement Trailer (EN)'. Photo = crop of the official Devil Summoner (PSP port) screenshot from Famitsu's anniversary article (c)ATLUS (c)SEGA, hosted in reels/art"
+   }
+  ]
+ },
+ "script": {
+  "headline": "31 YEARS AGO TODAY",
+  "tag": "SMT: Devil Summoner",
+  "body": "On *Christmas Day 1995*, Atlus released Shin Megami Tensei: Devil Summoner on Sega Saturn in Japan. A murdered student wakes up in a demon-hunting detective's body. It never left Japan, but its Raidou prequel got a 2025 remaster."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-25-history-devil-summoner-1995.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288350/ss_e40336ee0c347123a7328d149b21023c81479ab0.1920x1080.jpg?t=1798071224",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288350/ss_961772b4ddc288277d51d8aea03ec5f54a47c68d.1920x1080.jpg?t=1798071224",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288350/ss_8a03eccfcee121fe4e16485cdbbce61f6903c61a.1920x1080.jpg?t=1798071224",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288350/ss_2dcd6f4aec58c932e1e5fce6fc3021e42d8b1a7e.1920x1080.jpg?t=1798071224"
+ ],
+ "video": {
+  "steam_appid": 2288350,
+  "trailer": "Announcement",
+  "credit": "Footage: RAIDOU Remastered, ATLUS / SEGA"
+ },
+ "music": "retro-1"
+}
