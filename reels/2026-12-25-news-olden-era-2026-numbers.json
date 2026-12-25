@@ -1,0 +1,39 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Heroes of Might and Magic: Olden Era official Steam announcement (Unfrozen, Dec 24, 2026, 16:06 UTC): 'Happy Holidays: Olden Era's 2026 in Numbers!' (infographics: 1,362,469 multiplayer matches since Early Access launch, 162,318 players completed the current campaign act, Temple ruled the year, Necropolis 63.6% bans in Single Hero, Kestrel most banned hero 37.9%)",
+    "url": "store.steampowered.com/news/app/3105440/view/592949910321498793"
+   },
+   {
+    "name": "DTF (Dec 25, 2026): Itogi 2026 goda v Heroes of Might and Magic: Olden Era - Temple and Dungeon most popular factions",
+    "url": "dtf.ru/games/5496423-itogi-heroes-of-might-and-magic-olden-era"
+   },
+   {
+    "name": "iXBT.games (Boris Piletsky, Dec 25, 2026, 17:49 MSK): Olden Era creators sum up 2026, name popular factions and reveal player stats",
+    "url": "ixbt.games/news/2026/12/25/sozdateli-heroes-of-might-and-magic-olden-era-podveli-itogi-2026-goda-nazvali-populiarnye-frakcii-i-raskryli-statistiku-igrokov"
+   },
+   {
+    "name": "Steam store page, Heroes of Might and Magic: Olden Era (Unfrozen / Hooded Horse; Early Access Apr 30, 2026)",
+    "url": "store.steampowered.com/app/3105440"
+   }
+  ]
+ },
+ "script": {
+  "headline": "1,362,469 matches",
+  "tag": "HoMM: Olden Era",
+  "body": "Unfrozen's 2026 recap for Heroes of Might and Magic: Olden Era counts *1,362,469 multiplayer matches* since its April Early Access launch. Temple ruled the year, and Single Hero players banned Necropolis in 63.6% of matches."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105440/library_hero_2x.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105440/3a4a09cc4d2d04077c91a561bbc282898b7061a9/ss_3a4a09cc4d2d04077c91a561bbc282898b7061a9.1920x1080.jpg?t=1797517643",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105440/91de6ae16995ec0f9dc1a25f83a58b37a86586dd/ss_91de6ae16995ec0f9dc1a25f83a58b37a86586dd.1920x1080.jpg?t=1797517643",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105440/c2e1b2f7fec8bb88ddc1b7e968a012e96b1197c5/ss_c2e1b2f7fec8bb88ddc1b7e968a012e96b1197c5.1920x1080.jpg?t=1797517643",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105440/2542a6acbc4a9847502dc14bcc3001a2077eed73/ss_2542a6acbc4a9847502dc14bcc3001a2077eed73.1920x1080.jpg?t=1797517643"
+ ],
+ "video": {
+  "steam_appid": 3105440,
+  "trailer": "Launch"
+ },
+ "music": "epic"
+}
