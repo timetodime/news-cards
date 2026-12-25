@@ -2,7 +2,7 @@
   "slug": "2026-12-25-news-poe2-karui-corruption-weapon",
   "job": "reels/2026-12-25-news-poe2-karui-corruption-weapon.json",
   "status": "ok",
-  "generated_at": "2026-12-25T17:02:51Z",
+  "generated_at": "2026-12-25T17:05:41Z",
   "spec": {
     "width": 1080,
     "height": 1920,
@@ -23,7 +23,7 @@
   "duration": 62.0,
   "width": 1080,
   "height": 1920,
-  "bytes": 41251296,
+  "bytes": 39853818,
   "has_audio": true,
   "preview": "reels-out/2026-12-25-news-poe2-karui-corruption-weapon.jpg"
 }
