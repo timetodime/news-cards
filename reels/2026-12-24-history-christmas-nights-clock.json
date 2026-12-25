@@ -1,0 +1,48 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "en.wikipedia.org/wiki/Nights_into_Dreams (Christmas Nights section) - released Dec 1996 as a short Christmas version; the Saturn's internal clock changes content by date: in December item boxes become presents, rings become wreaths, Nightopians wear elf costumes, music becomes a Jingle Bells rendition; other changes on New Year's, Valentine's, April Fool's, Halloween; Iizuka: made to increase Saturn sales; development began July 1996, 3-4 months (Naka); Sonic into Dreams = Sonic's first Saturn appearance"
+   },
+   {
+    "name": "MobyGames",
+    "url": "mobygames.com/game/12695/christmas-nights-into-dreams/trivia - Sonic Team Christmas gift; free to Famitsu subscribers (JP), with Next Generation / Game Players (US), Saturn bundles / Sega Saturn Magazine (EU); Dec 1-25 full Christmas theme; Jan 1 New Year greeting; April 1 unlocks Reala; content triggered by the Saturn's internal clock"
+   },
+   {
+    "name": "Giant Bomb",
+    "url": "giantbomb.com/wiki/Games/Christmas_NiGHTS_into_Dreams - Saturn, Nov 22, 1996, Sonic Team / Sega; reskinned to the real season via the Saturn's internal clock; Christmas content anytime in December; April Fools unlock; Sonic playable in Spring Valley"
+   },
+   {
+    "name": "games.gg",
+    "url": "games.gg/news/nights-into-dreams-christmas-spinoff-30th (Jul 11, 2026) - free disc distributed late 1996; changing the Saturn date transforms visuals and audio; New Year's, Valentine's, April Fools', Halloween variants"
+   },
+   {
+    "name": "Rings of Saturn (32bits)",
+    "url": "32bits.substack.com/p/the-christmas-nights-advent-calendar (Nov 25, 2023) - code dig of the date checks: Christmas outfits/trees late Nov-Dec 25, New Year Jan 1-10, Reala replaces NiGHTS on April 1, Santa flies through Spring Valley Dec 24 noon-Dec 25"
+   },
+   {
+    "name": "Steam / SEGA",
+    "url": "store.steampowered.com/app/219950 - NiGHTS Into Dreams (SEGA, Dec 17, 2012) 'playable content from Christmas NiGHTS'; official 'NiGHTS Into Dreams Trailer' (67.5 s). Footage = trimmed cut 8.5-55.5 s hosted in reels/art (drops ESRB card, SEGA Heritage logo and end card). Photo = crop of the official Christmas NiGHTS Steam screenshot (ss_ae97fc0e)"
+   }
+  ]
+ },
+ "script": {
+  "headline": "IT KNOWS IT'S DECEMBER",
+  "tag": "Christmas NiGHTS",
+  "body": "Sonic Team's 1996 Saturn giveaway disc Christmas NiGHTS reads the console's clock. In December, rings become *wreaths*, item boxes turn into presents and the music switches to Jingle Bells. On April 1, Reala replaces NiGHTS."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-24-history-christmas-nights-clock.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219950/ss_298b49a71bc8ed5ca069416e85262af000f73ef9.1920x1080.jpg?t=1733765152",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219950/library_hero.jpg?t=1733765152",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219950/ss_3800b99762246166ba4ad717d5b074ef8c0863f6.1920x1080.jpg?t=1733765152",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219950/ss_3a0f030c818185928439cd9154738a09fb8efa6c.1920x1080.jpg?t=1733765152"
+ ],
+ "video": {
+  "url": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-24-history-christmas-nights-clock-trailer-cut.mp4",
+  "rights": "official-trailer",
+  "credit": "Footage: NiGHTS Into Dreams, SEGA"
+ },
+ "music": "fun-1"
+}
