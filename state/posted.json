@@ -1621,5 +1621,21 @@
    "facebook": "6b2ec98473b72b98a4cf06a0",
    "tiktok": "6b2ec98420526577bb79e8e7"
   }
+ },
+ {
+  "date": "2026-12-25",
+  "kind": "history",
+  "format": "reel",
+  "slug": "2026-12-25-history-devil-summoner-1995",
+  "game": "Shin Megami Tensei: Devil Summoner (Atlus, Sega Saturn 1995); footage from RAIDOU Remastered: The Mystery of the Soulless Army (Steam 2288350, ATLUS / SEGA, Jun 19, 2025), photo = crop of the official Devil Summoner (PSP port) screenshot from Famitsu's anniversary article (reels/art)",
+  "angle": "Dec 25, 1995 Japan Sega Saturn launch (31 years today, Christmas Day): a murdered college student's soul wakes up in the body of devil summoner / private detective Kyoji Kuzunoha in Hirasaki City; demon loyalty meter, artificial Zoma demons, notoriously hard (hero death = instant game over); never officially released outside Japan (PSP port Dec 20, 2005 also Japan-only); 1930s Raidou Kuzunoha prequels, RAIDOU Remastered Jun 19, 2025. Verified: Famitsu 'today in game history' (2022, 2023, Dec 25, 2025 '30th anniversary'), Wikipedia, GameRevolution, Giant Bomb; RAIDOU date via SEGA press release + RPG Site + Steam API. Left out: sales (264,822 first week / 355,656) and Famitsu 35/40 score (Wikipedia only). Afternoon run, type A. Hook '31 YEARS AGO TODAY'. Rejected: Sonic Adventure (Dec 23, 1998; Sonic Team covered Dec 21 and Dec 24), Mega Man 2 (Dec 24, 1988; Mega Man covered Dec 17), PC-FX launch (Dec 23, 1994; no usable official art/footage), Lizard Squad PSN/Xbox Live Christmas 2014 outage (no game art).",
+  "slot": "2026-12-25T15:00:00-08:00",
+  "video_source": "footage (Steam 2288350 'Announcement Trailer (EN)', auto start 24 s, 62 s reel)",
+  "music": "retro (retro-1)",
+  "buffer": {
+   "instagram": "6b2ee0982b0a871074fb38fc",
+   "facebook": "6b2ee0989150bd720a68f036",
+   "tiktok": "6b2ee09973b72b98a4d781fe"
+  }
  }
 ]
