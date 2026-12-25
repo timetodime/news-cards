@@ -1605,5 +1605,21 @@
    "facebook": "6b2ea2da1190b2fe84ab2c00",
    "tiktok": "6b2ea2da3b7750b7eaa20f56"
   }
+ },
+ {
+  "date": "2026-12-25",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-25-news-olden-era-2026-numbers",
+  "game": "Heroes of Might and Magic: Olden Era (Unfrozen / Hooded Horse, Ubisoft IP; Steam 3105440)",
+  "angle": "Year-end stats: Unfrozen's official Steam post 'Happy Holidays: Olden Era's 2026 in Numbers!' (Dec 24, 2026, 16:06 UTC; data through part of December): 1,362,469 multiplayer matches since the Apr 30, 2026 Early Access launch; 162,318 players completed the current campaign act; Temple 'ruled the year' (Dungeon on top after the December update); Single Hero bans: Necropolis 63.6% all year (53.5% after Dec update), Kestrel most banned hero 37.9%; first-pick win rate 50.96% Classic / 50.01% Single Hero; Arena beat Single Hero by 7,248 matches. Verified against the official infographics (read directly) + DTF (Dec 25) + iXBT.games (Dec 25, 17:49 MSK); EA date from the Steam store API. Official post ~29 h old at post time (coverage Dec 25); quiet Christmas news cycle. Different from today's Zeverland (EA date) and PoE2 (Karui event) reels and last night's Sea of Stars Epic freebie. Runner-up considered: Escape from Tarkov Season 2 'UNTAR Control' on Dec 26 (patch 1.4.0.0 install time only in one source; Tarkov already covered Dec 14).",
+  "slot": "2026-12-25T13:00:00-08:00",
+  "video_source": "footage (Steam 3105440 'Launch Trailer', auto start 11.5 s, 62 s reel)",
+  "music": "epic (epic-1)",
+  "buffer": {
+   "instagram": "6b2ec9833b7750b7eaaf23b8",
+   "facebook": "6b2ec98473b72b98a4cf06a0",
+   "tiktok": "6b2ec98420526577bb79e8e7"
+  }
  }
 ]
