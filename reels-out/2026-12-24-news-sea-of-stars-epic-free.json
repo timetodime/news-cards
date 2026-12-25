@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-24-news-sea-of-stars-epic-free",
+  "job": "reels/2026-12-24-news-sea-of-stars-epic-free.json",
+  "status": "ok",
+  "generated_at": "2026-12-25T02:58:20Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Sea of Stars - Accolades Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/1244090/653097/1c9f814a652a3de4a222d665bb6fd42aa06f41da/1750649021/hls_264_master.m3u8?t=1713369240",
+  "rights": "official-trailer",
+  "picked_start": 13.0,
+  "video_source": "footage",
+  "credit": "Footage: Sabotage Studio",
+  "music": "fun-1",
+  "music_vibe": "fun",
+  "file": "2026-12-24-news-sea-of-stars-epic-free.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-24-news-sea-of-stars-epic-free.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 23567628,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-24-news-sea-of-stars-epic-free.jpg"
+}
