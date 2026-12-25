@@ -1,0 +1,39 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Path of Exile 2 official Steam announcement (Grinding Gear Games, Dec 23, 2026, 3:49 PM PST): 'Weapons of Mass Corruption'",
+    "url": "steamcommunity.com/games/2694490/announcements/detail/295712334915045537"
+   },
+   {
+    "name": "ConsolePCGaming (Margarita Kicevski, Dec 24, 2026): Path of Exile 2 Castle controller will gain the ability to fire a corruption weapon on Dec. 26",
+    "url": "consolepcgaming.com/path-of-exile-2-castle-controller-will-gain-the-ability-to-fire-a-corruption-weapon-on-dec-26"
+   },
+   {
+    "name": "GamerHeadlines (Roxanne Bernade, Dec 24, 2026): Path of Exile 2 Karui Castle, Dec. 26 launch ability (11 a.m. PST / 2 p.m. EST / 19:00 UTC)",
+    "url": "gamerheadlines.com/path-of-exile-2-karui-castle-december-26"
+   },
+   {
+    "name": "iXBT.games (Viktor Zaycev, Dec 25, 2026): The Karui are developing weapons of mass destruction",
+    "url": "ixbt.games/en/news/2026/12/25/the-karui-are-developing-weapons-of-mass-destruction-path-of-exile-2-developers-urge-players-to-prepare-for-battle"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Secret weapon: Dec 26",
+  "tag": "Path of Exile 2",
+  "body": "Losing Path of Exile 2's faction war, the Karui are secretly building a \"weapon of mass corruption\" under one of their forts. Whoever holds the Castle at *11 AM PST on Dec 26* can launch it. GGG hasn't said what it does."
+ },
+ "photo": "https://clan.fastly.steamstatic.com/images/44770983/0803f6641bce84d1125ea2212d363618ceb5e91c.jpg",
+ "images": [
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257551408/9e555ce89e0de1b0d65f28b5521e0d6a2aa364ac/movie_full.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257512453/c935082be3f9a09769d60a607126c9f578650de1/movie_full.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257512436/983926585d6d0991e8ced2faf122308e08b7661d/movie_full.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/38d0e2e13e32f2f140fdda780b66fd02c850db76/library_hero_2x.jpg?t=1797031047"
+ ],
+ "video": {
+  "steam_appid": 2694490,
+  "trailer": "Conquerors"
+ },
+ "music": "epic"
+}
