@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-24-history-christmas-nights-clock",
+  "job": "reels/2026-12-24-history-christmas-nights-clock.json",
+  "status": "ok",
+  "generated_at": "2026-12-25T00:22:48Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "clip_url": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-24-history-christmas-nights-clock-trailer-cut.mp4",
+  "rights": "official-trailer",
+  "picked_start": 0.0,
+  "footage_looped": true,
+  "video_source": "footage",
+  "credit": "Footage: NiGHTS Into Dreams, SEGA",
+  "music": "fun-1",
+  "music_vibe": "fun",
+  "file": "2026-12-24-history-christmas-nights-clock.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-24-history-christmas-nights-clock.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 39337720,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-24-history-christmas-nights-clock.jpg"
+}
