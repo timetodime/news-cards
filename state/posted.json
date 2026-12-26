@@ -1637,5 +1637,21 @@
    "facebook": "6b2ee0989150bd720a68f036",
    "tiktok": "6b2ee09973b72b98a4d781fe"
   }
+ },
+ {
+  "date": "2026-12-25",
+  "kind": "history",
+  "format": "reel",
+  "slug": "2026-12-25-history-counter-strike-fan-mod",
+  "game": "Counter-Strike (Minh 'Gooseman' Le & Jess Cliffe, Half-Life mod 1999; Valve); footage/art from Counter-Strike 2 (Steam 730, Valve)",
+  "angle": "Fun fact: Counter-Strike began as a free fan mod for Half-Life. Student Minh 'Gooseman' Le (ex-Quake modder) built it on the Half-Life/GoldSrc SDK with Jess Cliffe; first beta June 19, 1999; by beta 5 Valve bought the IP and hired both (2000); CS2 still one of Steam's biggest games (1M+ concurrent). Verified: PC Gamer (25th anniversary article), heise ('25 Jahre Counter-Strike'), GamePressure, GameSpot 'Dust to Dust' (Le at university, Valve acquired rights in 2000). Left out: retail/1.0 date (heise Nov 9, 2000 vs PC Gamer 'September 2000') and exact player counts. Evening run, type B, hook 'IT WAS A FAN MOD'. Rejected: Halo Macworld/Steve Jobs reveal (Halo in news Dec 14 and Dec 19), GTA police-AI bug (bug angle used often lately), Silent Hill fog, Assassin's Creed from Prince of Persia.",
+  "slot": "2026-12-25T18:00:00-08:00",
+  "video_source": "footage (Steam 730 'Launch Trailer', auto start 0 s, looped, 62 s reel)",
+  "music": "hype (hype-1)",
+  "buffer": {
+   "instagram": "6b2f09f12b0a8710740910fc",
+   "facebook": "6b2f09f16a8dfd2bf7fedb95",
+   "tiktok": "6b2f09f21190b2fe84ce8c54"
+  }
  }
 ]
