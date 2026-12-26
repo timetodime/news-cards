@@ -1,0 +1,44 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "PC Gamer",
+    "url": "pcgamer.com - 'The original Counter-Strike mod is 25 years old' (June 2024): first beta June 19, 1999; Minh 'Gooseman' Le built it on the Half-Life (GoldSrc) SDK after Quake mods, Jess Cliffe joined; by beta 5 Valve bought the IP and hired both"
+   },
+   {
+    "name": "heise",
+    "url": "heise.de/-9768445 - '25 Jahre Counter-Strike': first beta released free June 19, 1999; 'the young student Minh Le' from the Quake mod scene; Valve hired the team; v1.0 Nov 9, 2000; CS2 (Sep 27, 2023) has 1M+ players online at once"
+   },
+   {
+    "name": "GamePressure",
+    "url": "gamepressure.com/newsroom/.../zb6f69 - first beta June 19, 1999 by Le and Cliffe; 'a year later' Valve bought the rights and hired its creators"
+   },
+   {
+    "name": "GameSpot",
+    "url": "gamespot.com/articles/dust-to-dust-the-history-of-counter-strike/1100-6419676 - Le was studying at university while working 30-40 hours a week on the mod; Cliffe ran the site; Valve acquired the rights in 2000"
+   },
+   {
+    "name": "Steam (Valve)",
+    "url": "store.steampowered.com/app/730 - Counter-Strike 2 (Valve). Footage = its official Steam 'Launch Trailer'; photo + stills = official Steam screenshots"
+   }
+  ]
+ },
+ "script": {
+  "headline": "IT WAS A FAN MOD",
+  "tag": "Counter-Strike",
+  "body": "Counter-Strike started as a free Half-Life mod. Student Minh \"Gooseman\" Le and Jess Cliffe released the first beta on *June 19, 1999*. Valve bought it and hired them in 2000, and CS2 is still one of Steam's biggest games."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/4ef95eed5fcd98c576bf13e024bc6c845b622132/ss_4ef95eed5fcd98c576bf13e024bc6c845b622132.1920x1080.jpg?t=1793054556",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/ss_76f6730dbb911650ba1f41c8e5b4bac638b5beea.1920x1080.jpg?t=1793054556",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/ss_13bb35638c0267759276f511ee97064773b37a51.1920x1080.jpg?t=1793054556",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/ss_ef82850f036dac5772cb07dbc2d1116ea13eb163.1920x1080.jpg?t=1793054556",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/ss_808cdd373d78c3cf3a78e7026ebb1a15895e0670.1920x1080.jpg?t=1793054556"
+ ],
+ "video": {
+  "steam_appid": 730,
+  "trailer": "Launch Trailer",
+  "credit": "Footage: Counter-Strike 2, Valve"
+ },
+ "music": "hype"
+}
