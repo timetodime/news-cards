@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-26-news-melty-blood-800k",
+  "job": "reels/2026-12-26-news-melty-blood-800k.json",
+  "status": "ok",
+  "generated_at": "2026-12-26T14:33:47Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "MELTY BLOOD: TYPE LUMINA_Englidh",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/1372280/401391/959a59e867104cc01ac4a4b11d534f2a7725c27d/1750680030/hls_264_master.m3u8?t=1631670054",
+  "rights": "official-trailer",
+  "picked_start": 23.5,
+  "video_source": "footage",
+  "credit": "Footage: Lasengle Inc.",
+  "music": "hype-2",
+  "music_vibe": "hype",
+  "file": "2026-12-26-news-melty-blood-800k.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-26-news-melty-blood-800k.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 34329869,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-26-news-melty-blood-800k.jpg"
+}
