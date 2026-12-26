@@ -1653,5 +1653,21 @@
    "facebook": "6b2f09f16a8dfd2bf7fedb95",
    "tiktok": "6b2f09f21190b2fe84ce8c54"
   }
+ },
+ {
+  "date": "2026-12-25",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-25-news-tarkov-season-2-untar",
+  "game": "Escape from Tarkov (Battlestate Games; Steam 3932890) - Season 2 'UNTAR Control', patch 1.4.0.0",
+  "angle": "Season launch tonight: BSG's official Russian Telegram (post 7358, Dec 25, 2026) says update 1.4.0.0 installs Dec 26 at 10:00 MSK (07:00 UTC = 11 PM PT Dec 25 / 2 AM ET), 7-9 hours (may run longer), game unavailable; posts 7349/7354/7357: UN peacekeeper squads hold key points/patrol (wary of PMCs, attacking them makes you a target), some extracts unavailable at raid start or need an item / missing gear / skill level, new peacekeeper-controlled and solo-only extracts, seasonal flea market closed until a global fuel task. Confirmed by iXBT.games (Dec 25, 20:49 MSK) and Shane the Gamer (Dec 26, 00:07 UTC, 56 personal modifiers, 23 new per TarkovKit); content background Insider Gaming (Dec 22). Different angle from the Dec 14 outage reel; different from today's Zeverland EA date, PoE2 Karui event and Olden Era stats reels and last night's Sea of Stars Epic freebie. Roadmap items (End of the Line map, FAMAS/G3) left out as unconfirmed. Runner-up considered: Persona 30th Anniversary Christmas Special (only P4 Revival Velvet costumes already shown Dec 16, SNOWFLAKES -Revival- song, Mayonaka Live? TV Revival late Jan; single source).",
+  "slot": "2026-12-25T20:30:00-08:00",
+  "video_source": "footage (Steam 3932890 'Icebreaker - Patch 1.0.5.0 Trailer', auto start 12.5 s, 62 s reel)",
+  "music": "hype (hype-2)",
+  "buffer": {
+   "instagram": "6b2f2ec06a8dfd2bf70a7e87",
+   "facebook": "6b2f2ec173b72b98a4effeaf",
+   "tiktok": "6b2f2ec13b7750b7ead02d7e"
+  }
  }
 ]
