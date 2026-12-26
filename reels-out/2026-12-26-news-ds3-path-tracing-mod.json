@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-26-news-ds3-path-tracing-mod",
+  "job": "reels/2026-12-26-news-ds3-path-tracing-mod.json",
+  "status": "ok",
+  "generated_at": "2026-12-26T19:43:47Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Dark Souls III - Pre-Order trailer (EN-ESRB)",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/374320/48797/e6075d14ad252fe2660a62e7c8b7eaf0afa64096/1750520094/hls_264_master.m3u8?t=1700587333",
+  "rights": "official-trailer",
+  "picked_start": 44.5,
+  "video_source": "footage",
+  "credit": "Footage: FromSoftware, Inc.",
+  "music": "epic-1",
+  "music_vibe": "epic",
+  "file": "2026-12-26-news-ds3-path-tracing-mod.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-26-news-ds3-path-tracing-mod.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 39269473,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-26-news-ds3-path-tracing-mod.jpg"
+}
