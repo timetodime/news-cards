@@ -1,0 +1,36 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "VGTimes (Dec 26, 2026): UNBEATABLE is Epic's 11th holiday mystery game, free until Dec 27 16:00 UTC; $27.99 on Steam, 93% of 6,933 Steam reviews positive",
+    "url": "vgtimes.com/gaming-news/178797-unbeatable-is-free-to-claim-on-the-epic-games-store-for-24-hours.html"
+   },
+   {
+    "name": "ShiftDelete.Net (Dec 26, 2026): free until 16:00 UTC Dec 27 (8 AM PT), stays in your library; 12th mystery slot opens Dec 27",
+    "url": "shiftdelete.net/en/unbeatable-free-epic-games-store"
+   },
+   {
+    "name": "Notebookcheck (Dec 26, 2026): Epic gives away Unbeatable for about 24 hours, Windows only",
+    "url": "notebookcheck.net/Only-for-24-hours-Epic-Games-Store-gives-away-free-adventure-game-the-day-after-Christmas.1488884.0.html"
+   },
+   {
+    "name": "Steam store (app 2240620): D-CELL GAMES / Playstack, released Dec 9, 2025, $27.99 (40% off in the Winter Sale), Very Positive 93%",
+    "url": "store.steampowered.com/app/2240620"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Free until Sunday",
+  "tag": "UNBEATABLE",
+  "body": "UNBEATABLE, the rhythm adventure where music is illegal, is *free to keep* on the Epic Games Store until 8 AM PT Sunday, Dec 27. It costs $27.99 on Steam, where 93% of nearly 7,000 reviews are positive."
+ },
+ "photo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2240620/page_bg_raw.jpg?t=1795793628",
+ "images": [
+  "https://shared.akamai.steamstatic.com/community_assets/images/apps/2240620/36fd4cfa34bc6737e129e2afb93e8388a48ea351.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2240620/6b531a50d9925420c3dbfdefac9670ebbab8c677/capsule_616x353.jpg?t=1795793628",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2240620/a3fe80f8848d0583be61f24292799e7f796e6319/header.jpg?t=1795793628"
+ ],
+ "video": {"steam_appid": 2240620},
+ "music": "fun",
+ "footage_volume": 0
+}
