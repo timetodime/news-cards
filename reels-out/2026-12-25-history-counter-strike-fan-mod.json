@@ -1,0 +1,30 @@
+{
+  "slug": "2026-12-25-history-counter-strike-fan-mod",
+  "job": "reels/2026-12-25-history-counter-strike-fan-mod.json",
+  "status": "ok",
+  "generated_at": "2026-12-26T00:25:36Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Launch Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/730/612468/aa5a28c78f12232e6b6839034550c28b162fad3e/1748810724/hls_264_master.m3u8?t=1696005467",
+  "rights": "official-trailer",
+  "picked_start": 0.0,
+  "footage_looped": true,
+  "video_source": "footage",
+  "credit": "Footage: Counter-Strike 2, Valve",
+  "music": "hype-1",
+  "music_vibe": "hype",
+  "file": "2026-12-25-history-counter-strike-fan-mod.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-25-history-counter-strike-fan-mod.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 26541798,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-25-history-counter-strike-fan-mod.jpg"
+}
