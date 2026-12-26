@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-26-history-dqm-joker-20",
+  "job": "reels/2026-12-26-history-dqm-joker-20.json",
+  "status": "ok",
+  "generated_at": "2026-12-26T21:27:54Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "LaunchTrailer_16x9_STEAM_Storefront_USA_ESRB_E10+",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/3681610/1836414866/59c539e2cc0327f821d5aaa01278bb0be97a459f/1796620344/hls_264_master.m3u8?t=1796736530",
+  "rights": "official-trailer",
+  "picked_start": 14.5,
+  "video_source": "footage",
+  "credit": "Footage: DQ Monsters: The Withered World, Square Enix",
+  "music": "retro-2",
+  "music_vibe": "retro",
+  "file": "2026-12-26-history-dqm-joker-20.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-26-history-dqm-joker-20.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 30927832,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-26-history-dqm-joker-20.jpg"
+}
