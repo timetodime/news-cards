@@ -1703,5 +1703,23 @@
    "facebook": "6b2fef652b0a87107457e8c6",
    "tiktok": "6b2fef656a8dfd2bf74c69de"
   }
+ },
+ {
+  "date": "2026-12-26",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-26-news-ds3-path-tracing-mod",
+  "game": "Dark Souls III (FromSoftware / Bandai Namco; Steam 374320) - fan mod DS3LightingEngine by Ganaboy",
+  "angle": "Mod release: DS3LightingEngine v0.1 beta (Nexus Mods mod 2514, uploaded Dec 25, 2026; DSOGaming Dec 25 10:21 UTC + Wccftech Dec 25 15:14 UTC) makes the whole game path traced incl. DLCs; DLSS/FSR 4, volumetric fog, native HDR; needs RTX 20 / RX 6000 or newer + Steam version + ModEngine2; ~100 FPS 1440p RTX 5080 DLSS Quality (pre-release demo); untested/unsafe online",
+  "slot": "2026-12-26T13:00:00-08:00",
+  "video_source": "footage",
+  "trailer": "Dark Souls III - Pre-Order trailer (EN-ESRB)",
+  "music": "epic (epic-1)",
+  "duration": 62.0,
+  "buffer": {
+   "instagram": "6b3019726a8dfd2bf75d2b42",
+   "facebook": "6b3019726a8dfd2bf75d2b43",
+   "tiktok": "6b3019729150bd720ad50952"
+  }
  }
 ]
