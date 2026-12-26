@@ -1,0 +1,39 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Escape from Tarkov official Telegram (Battlestate Games), post 7358, Dec 25, 2026: update 1.4.0.0 install Dec 26 at 10:00 MSK, 7-9 hours, game unavailable; posts 7349/7354/7357: UN peacekeepers, extract conditions, seasonal flea market",
+    "url": "t.me/s/escapefromtarkovRU"
+   },
+   {
+    "name": "iXBT.games (Boris Piletskiy, Dec 25, 2026, 20:49 MSK): Nikita Buyanov announced the start date of Escape from Tarkov Season 2",
+    "url": "ixbt.games/en/news/2026/12/25/nikita-buyanov-announced-the-start-date-of-escape-from-tarkov-season-2-with-scav-gameplay-changes-and-new-modifiers.html"
+   },
+   {
+    "name": "Shane the Gamer (Dec 26, 2026 00:07 UTC): Tarkov Season 2: UNTAR Control arrives with patch 1.4.0.0 and 56 personal modifiers",
+    "url": "shanethegamer.com/news/tarkov-season-2-untar-control-arrives-today-with-patch-1-4-0-0-and-56-personal-modifiers/"
+   },
+   {
+    "name": "Insider Gaming (Dec 22, 2026): When Tarkov Season 2 comes out, UNTAR Control explained",
+    "url": "insider-gaming.com/when-tarkov-season-2-comes-out-untar-control-explained/"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Season 2 tonight",
+  "tag": "Escape from Tarkov",
+  "body": "Escape from Tarkov's Season 2, UNTAR Control, installs with patch 1.4.0.0 at *11 PM PT tonight* (2 AM ET), with 7-9 hours of downtime. UN peacekeeper squads will patrol maps, and some extracts will need an item or a skill level."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/acfacde1c2a9dfd7f892f2cbe6e03814136f639e/ss_acfacde1c2a9dfd7f892f2cbe6e03814136f639e.1920x1080.jpg?t=1797599382",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/ce1407465e6207a69dafd22e7e071097c4a56757/ss_ce1407465e6207a69dafd22e7e071097c4a56757.1920x1080.jpg?t=1797599382",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/90ac6ab7f74f40b50d5ee5aee0c0614002790fd5/ss_90ac6ab7f74f40b50d5ee5aee0c0614002790fd5.1920x1080.jpg?t=1797599382",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/d10b95c68e8b8263a73ef2e3a7d22c9e6989d71f/ss_d10b95c68e8b8263a73ef2e3a7d22c9e6989d71f.1920x1080.jpg?t=1797599382",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/1d1112ad4eac1a6d37404fcf2f2c1d1eded3c671/ss_1d1112ad4eac1a6d37404fcf2f2c1d1eded3c671.1920x1080.jpg?t=1797599382"
+ ],
+ "video": {
+  "steam_appid": 3932890,
+  "trailer": "Icebreaker"
+ },
+ "music": "hype"
+}
