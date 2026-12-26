@@ -1669,5 +1669,21 @@
    "facebook": "6b2f2ec173b72b98a4effeaf",
    "tiktok": "6b2f2ec13b7750b7ead02d7e"
   }
+ },
+ {
+  "date": "2026-12-26",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-26-news-melty-blood-800k",
+  "game": "MELTY BLOOD: TYPE LUMINA (FRENCH-BREAD / TYPE-MOON, publisher Lasengle; Project LUMINA; Steam 1372280)",
+  "angle": "Sales milestone overnight: Project LUMINA (X @MB_LUMINA, official 80万本突破 art) says cumulative shipments + digital sales passed 800,000 worldwide; 700,000 was reported Dec 16 (Dec 17 JST), so ~100,000 in about 9 days during a 90%-off sale. Verified in Gematsu (Dec 25, 11:29 PM EST), Game*Spark English (Dec 26, 5:01 PM JST: 7,480 -> 748 yen, all platforms 90% off; Switch to Jan 3, Steam to Jan 5 JST, Xbox One to Jan 7, PS4 to Jan 8) and Noisy Pixel (Dec 25, 10:39 PM PST). Steam store/API checked: $49.99 -> $4.99 (-90%), 'expires January 4'. Sequel MELTY BLOOD: TWI-LUMINA April 22, 2027 (Gematsu + Game*Spark + Famitsu). Different from last night's Tarkov Season 2 reel; first news post today. Console sale end dates kept off the card (single source).",
+  "slot": "2026-12-26T08:00:00-08:00",
+  "video_source": "footage (Steam 1372280 'MELTY BLOOD: TYPE LUMINA_Englidh' trailer, auto start 23.5 s, 62 s reel)",
+  "music": "hype (hype-2)",
+  "buffer": {
+   "instagram": "6b2fd0d920526577bbd24d84",
+   "facebook": "6b2fd0da6a8dfd2bf740a9ab",
+   "tiktok": "6b2fd0da2b0a8710744b67cb"
+  }
  }
 ]
