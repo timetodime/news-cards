@@ -1,0 +1,38 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "DSOGaming (John Papadopoulos, Dec 25, 2026, 10:21 UTC): Dark Souls 3 Path Tracing Mod Is Available for Download (DS3LightingEngine by Ganaboy; path tracing, DLSS/FSR 4, volumetric fog, native HDR, all areas incl. DLCs)",
+    "url": "dsogaming.com/mods/dark-souls-3-path-tracing-mod-is-available-for-download/"
+   },
+   {
+    "name": "Wccftech (Sebastian Castellanos, Dec 25, 2026, 15:14 UTC): Dark Souls III path tracing mod finally available; free on Nexus; RTX + RDNA2-or-newer AMD; ~100 FPS at 1440p on RTX 5080 with DLSS Quality in pre-release demo",
+    "url": "wccftech.com/dark-souls-iiis-long-awaited-path-tracing-mod-is-finally-available-delivering-stunning-remake-level-visuals/"
+   },
+   {
+    "name": "Nexus Mods (DS3LightingEngine, mod 2514, v0.1 beta, uploaded Dec 25, 2026): AMD RX 6000+ / Nvidia RTX 2000+, latest Steam version + ModEngine2, untested online (unsafe online)",
+    "url": "nexusmods.com/darksouls3/mods/2514"
+   },
+   {
+    "name": "Steam store (app 374320): DARK SOULS III, FromSoftware / Bandai Namco, Apr 11, 2016",
+    "url": "store.steampowered.com/app/374320"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Fully path traced",
+  "tag": "Dark Souls III",
+  "body": "Modder Ganaboy just released DS3LightingEngine, a free mod that makes *all of Dark Souls III* path traced, DLCs included. The v0.1 beta is on Nexus Mods and needs an RTX 20 or RX 6000 GPU or newer."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_5efd318b85a3917d1c6e717f4cb813b47547cd6f.1920x1080.jpg?t=1748630784",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_701aa9c2f62f458fd3c9a2bd9561ad5e7f41f662.1920x1080.jpg?t=1748630784",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_27397db724cfd5648655c1056ff5d184147a4c50.1920x1080.jpg?t=1748630784",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_61524dee9ebf72d462638f21adbbbea4c93d791d.1920x1080.jpg?t=1748630784",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_da36c88ae35d4f20c9d221a79592b31c080521d2.1920x1080.jpg?t=1748630784"
+ ],
+ "video": {
+  "steam_appid": 374320
+ },
+ "music": "epic"
+}
