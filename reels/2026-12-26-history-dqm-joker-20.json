@@ -1,0 +1,44 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Famitsu ('today in game history', Dec 28, 2023, re-edit of Dec 28, 2022 piece)",
+    "url": "famitsu.com/news/202312/28329242.html - DQM Joker released Dec 28, 2006 on Nintendo DS (Square Enix), 4th DQ Monsters game; Scout Attack replaced feeding meat to recruit monsters; online 'Joker's GP' vs teams from national rankings, StreetPass-style and wireless battles; Yuji Horii scenario/design"
+   },
+   {
+    "name": "Wikipedia",
+    "url": "en.wikipedia.org/wiki/Dragon_Quest_Monsters:_Joker - JP Dec 28, 2006 / NA Nov 6, 2007 / EU Mar 14, 2008; dev Tose, pub Square Enix; Wi-Fi ranked team battles (service ended Apr 1, 2011); 1.45M+ sold in Japan"
+   },
+   {
+    "name": "Nintendo (official JP software page)",
+    "url": "nintendo.co.jp/ds/software/ajrj/ - release date 2006-12-28, Square Enix, Nintendo Wi-Fi Connection"
+   },
+   {
+    "name": "GAME Watch",
+    "url": "game.watch.impress.co.jp/docs/20070216/dqmj.htm - related headline Jan 26, 2007: domestic shipments passed 1 million"
+   },
+   {
+    "name": "Steam / Square Enix",
+    "url": "store.steampowered.com/app/3681610 - DRAGON QUEST MONSTERS: The Withered World (Square Enix / TOSE, Dec 3, 2026; also Gematsu, RPG Site), official Launch Trailer used as footage. Photo = crop of an official DQMJ battle screenshot from Famitsu's article (reels/art)"
+   }
+  ]
+ },
+ "script": {
+  "headline": "TURNS 20 ON MONDAY",
+  "tag": "DQ Monsters: Joker",
+  "body": "Dragon Quest Monsters: Joker launched on Nintendo DS in Japan on *Dec 28, 2006*, 20 years ago this Monday. Scout Attacks replaced bribing monsters with meat, and Wi-Fi battles pitted your team against players across Japan."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-26-history-dqm-joker-20.jpg",
+ "images": [
+  "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-26-history-dqm-joker-20-scout.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/d40ce61bc3c8fc1d07ba4fb989a7993243073bcd/ss_d40ce61bc3c8fc1d07ba4fb989a7993243073bcd.1920x1080.jpg?t=1796736542",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/15b63df2e46b967ac466b4d9956113c203a61d6c/ss_15b63df2e46b967ac466b4d9956113c203a61d6c.1920x1080.jpg?t=1796736542",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/5875d5b4b14c039770cc5b748d2e3e64969ce275/ss_5875d5b4b14c039770cc5b748d2e3e64969ce275.1920x1080.jpg?t=1796736542"
+ ],
+ "video": {
+  "steam_appid": 3681610,
+  "trailer": "LaunchTrailer",
+  "credit": "Footage: DQ Monsters: The Withered World, Square Enix"
+ },
+ "music": "retro"
+}
