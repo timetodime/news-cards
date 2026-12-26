@@ -1,0 +1,38 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Gematsu (Sal Romano, Dec 25, 2026, 11:29 PM EST): Melty Blood: Type Lumina shipments and digital sales top 800,000 (Project Lumina post on X @MB_LUMINA; 700,000 reported Dec 16)",
+    "url": "gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-800000"
+   },
+   {
+    "name": "Game*Spark (Dec 26, 2026, 5:01 PM JST): 100K sold in under 10 days, all platforms 90% off (7,480 -> 748 yen), Twi-Lumina Apr 22, 2027",
+    "url": "en.gamespark.jp/article/2026/12/26/3762.html"
+   },
+   {
+    "name": "Noisy Pixel (Dec 25, 2026, 10:39 PM PST): Melty Blood: Type Lumina surpasses 800,000 units sold worldwide",
+    "url": "noisypixel.net/melty-blood-type-lumina-800000-sales-worldwide/"
+   },
+   {
+    "name": "Steam store (app 1372280): $49.99 -> $4.99, -90%, offer expires January 4",
+    "url": "store.steampowered.com/app/1372280"
+   }
+  ]
+ },
+ "script": {
+  "headline": "100K in 9 days",
+  "tag": "Melty Blood: Type Lumina",
+  "body": "Melty Blood: Type Lumina just passed *800,000 copies* worldwide, adding about 100,000 since Dec 16 during a 90%-off sale. It's $4.99 on Steam until Jan 4, and the sequel Twi-Lumina launches April 22, 2027."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372280/page_bg_raw.jpg?t=1795762576",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372280/ss_18ad519b3f9cff41e7a3f4d941937ade44ec733e.1920x1080.jpg?t=1795762576",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372280/ss_40bf06e79686922f14bb389cb426ee43c8d5d0b7.1920x1080.jpg?t=1795762576",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372280/ss_a5e9dadda1bfd4657d34d8653128fdd84c8033d7.1920x1080.jpg?t=1795762576",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372280/ss_59ca85e3b899654d79d07eea489571c9f243b6ad.1920x1080.jpg?t=1795762576"
+ ],
+ "video": {
+  "steam_appid": 1372280
+ },
+ "music": "hype"
+}
