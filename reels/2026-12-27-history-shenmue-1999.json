@@ -1,0 +1,41 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "en.wikipedia.org/wiki/Shenmue_(video_game) - Japan Dreamcast release Dec 29, 1999 (NA Nov 7, 2000; EU Dec 1, 2000); Sega AM2, created by Yu Suzuki; set in Yokosuka 1986; day-night cycle, variable weather generated from 1986 Yokosuka meteorological records, NPCs with daily routines, shops open/close, buses on timetables; credited with naming and popularizing quick-time events; reported cost $70M, Suzuki (2011) said ~$47M incl. marketing; 1.2M sold; began 1996 as Saturn 'Virtua Fighter RPG: Akira's Story'"
+   },
+   {
+    "name": "Famitsu (Today in History, Dec 29, 2024)",
+    "url": "famitsu.com/article/202412/28694 - 'Shenmue Chapter 1: Yokosuka' released Dec 29, 1999 for Dreamcast by Sega; Yu Suzuki; genre FREE (Full Reactive Eyes Entertainment); 7 billion yen budget used in TV ads; suburban Yokosuka in 1986, NPCs with their own daily routines; popularized the QTE ('Quick Timer Event')"
+   },
+   {
+    "name": "Hardcore Gaming 101",
+    "url": "hardcoregaming101.net/shenmue/ - weather option replicates the real weather of Yokosuka in 1986; QTEs 'were first given their name here'; '70+ million dollar game', Suzuki said $47M incl. marketing"
+   },
+   {
+    "name": "Steam / SEGA",
+    "url": "store.steampowered.com/app/758330 (Shenmue I & II, SEGA / d3t, Aug 21, 2018) - official library hero art (Shenmue I cover art half, photo crop in reels/art), screenshots, official trailer '101 EP1 Story' (What is Shenmue? Part 1: The Story) used as footage"
+   }
+  ]
+ },
+ "script": {
+  "headline": "27 YEARS THIS WEEK",
+  "tag": "Shenmue (Dreamcast)",
+  "body": "Shenmue launched on Dreamcast in Japan on Dec 29, 1999. Yu Suzuki rebuilt *1986 Yokosuka* with a day-night cycle, weather from real records and locals on daily routines, and it gave quick-time events their name."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-27-history-shenmue-1999.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758330/ss_2d13aa530bc218b79dfef599e73ed67f6a4ff3dc.1920x1080.jpg?t=1763674637",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758330/ss_e4f079c1d223a9f6179574c79b4c670980d1fae4.1920x1080.jpg?t=1763674637",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758330/ss_6bf8b27308c25b3885a4efb1f3433b9f1e544ea6.1920x1080.jpg?t=1763674637",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758330/ss_d46aa961641d57eba3cd4d57f9f23df048de86f5.1920x1080.jpg?t=1763674637"
+ ],
+ "video": {
+  "steam_appid": 758330,
+  "trailer": "EP1 Story",
+  "credit": "Footage: Shenmue I & II, SEGA"
+ },
+ "footage_volume": 0.08,
+ "music": "retro"
+}
