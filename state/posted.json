@@ -1811,5 +1811,23 @@
   },
   "duration": 62.0,
   "trailer": "Monument Valley 3 Launch Trailer (Steam 3132930, start 9.5 s)"
+ },
+ {
+  "date": "2026-12-27",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-27-news-hogwarts-legacy-1024-player-mod",
+  "game": "Hogwarts Legacy (Avalanche Software / Warner Bros. Games; Steam 990080) - fan mod ArcaneMP (formerly Hogwarts MP), unofficial",
+  "angle": "Mod news: free, open-source fan-made multiplayer mod ArcaneMP supports Hogwarts Legacy servers of 128 players by default and up to 1,024, with proximity voice chat; Steam or Epic copies on PC (Linux via Proton, Game Pass experimental, no consoles); no shared story progression yet; latest build 1.19.3 (Dec 20) makes spells hit broom riders. Covered Dec 26-27 (Game Rant Dec 26 22:30 UTC; MMOs.com, GamesHub, Analytics Insight Dec 27). Verified: arcane.mp official site (128/1,024, voice, platforms, WB non-affiliation), Game Rant, MMOs.com, GamesHub, Analytics Insight, Steam API (app 990080). Photo = official Steam screenshot (hippogriff flight).",
+  "slot": "2026-12-27T13:00:00-08:00",
+  "video_source": "footage",
+  "music": "epic (epic-1)",
+  "buffer": {
+   "instagram": "6b316b1cff2c8162da852a79",
+   "facebook": "6b316b1c7b4f623d92944b9e",
+   "tiktok": "6b316b1d7b4f623d92944bbc"
+  },
+  "duration": 62.0,
+  "trailer": "Hogwarts Legacy Launch Trailer ESRB (Steam 990080, start 61.5 s)"
  }
 ]
