@@ -1,0 +1,36 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Epic Games Store (official store page, checked Dec 27, 2026): Monument Valley 3 by ustwo games, -100% from $14.99, Free, sale ends 12/28/2026 4:00 PM UTC",
+    "url": "store.epicgames.com/p/monument-valley-3-e8f642"
+   },
+   {
+    "name": "gg.deals (Dec 27, 2026, 16:00 UTC): Epic's twelfth mystery freebie (Dec 27) is Monument Valley 3, PC, ends in less than 24 hours",
+    "url": "gg.deals/freebie/epics-twelfth-mystery-freebie-december-27-is-the-latest-game-in-an-award-winning-series"
+   },
+   {
+    "name": "Notebookcheck (Dec 27, 2026): Monument Valley 3 is the 12th Epic mystery free game, free until Dec 28 16:00 UTC, regular price $14.99",
+    "url": "notebookcheck.net/Cozy-atmospheric-puzzler-stars-as-post-Christmas-Epic-Games-Store-mystery-free-game.1489465.0.html"
+   },
+   {
+    "name": "Steam store (app 3132930, ustwo games, released Jul 22, 2025): $14.99 ($9.74 in the Winter Sale), Very Positive",
+    "url": "store.steampowered.com/app/3132930"
+   }
+  ]
+ },
+ "script": {
+  "headline": "$15 game, free today",
+  "tag": "Monument Valley 3",
+  "body": "Monument Valley 3, ustwo's Escher-style puzzler, is *free to keep* on the Epic Games Store until 8 AM PT Monday, Dec 28. It normally costs $14.99, and it's rated Very Positive on Steam."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3132930/c5dd1e2ce065078b7ab599828cff59a51ac9c55b/ss_c5dd1e2ce065078b7ab599828cff59a51ac9c55b.1920x1080.jpg?t=1775663813",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3132930/005a649a69b7756bc933ca217eb4fcaad3062b45/ss_005a649a69b7756bc933ca217eb4fcaad3062b45.1920x1080.jpg?t=1775663813",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3132930/33a4e35cb57d6ea1f47edac2b3d483ae306d54ff/ss_33a4e35cb57d6ea1f47edac2b3d483ae306d54ff.1920x1080.jpg?t=1775663813",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3132930/e74554e38849c0fe9c109ce18a1a15f8fe457fe5/ss_e74554e38849c0fe9c109ce18a1a15f8fe457fe5.1920x1080.jpg?t=1775663813",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3132930/f733111e4609066be41fe79f73716e6009430f05/ss_f733111e4609066be41fe79f73716e6009430f05.1920x1080.jpg?t=1775663813"
+ ],
+ "video": {"steam_appid": 3132930, "trailer": "Launch Trailer"},
+ "music": "chill"
+}
