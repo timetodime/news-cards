@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-26-history-elder-scrolls-arena-gladiators",
+  "job": "reels/2026-12-26-history-elder-scrolls-arena-gladiators.json",
+  "status": "ok",
+  "generated_at": "2026-12-27T00:24:36Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Launch Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/2623190/872641/f7d60c0dfadccc089788d3370c224f90cd7fa80f/1750817509/hls_264_master.m3u8?t=1745342198",
+  "rights": "official-trailer",
+  "picked_start": 44.5,
+  "video_source": "footage",
+  "credit": "Footage: Oblivion Remastered, Bethesda Softworks",
+  "music": "epic-1",
+  "music_vibe": "epic",
+  "file": "2026-12-26-history-elder-scrolls-arena-gladiators.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-26-history-elder-scrolls-arena-gladiators.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 31113278,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-26-history-elder-scrolls-arena-gladiators.jpg"
+}
