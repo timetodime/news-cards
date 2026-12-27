@@ -1,0 +1,40 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "en.wikipedia.org/wiki/The_Elder_Scrolls:_Arena - began as a medieval gladiator game: player and team of fighters travel town to town fighting other teams in arenas to become grand champion in the Imperial City; side quests grew, tournaments dropped; kept the Arena title because printed materials already used it; lore: violent Empire nicknamed 'the Arena'; Vijay Lakshman coined 'The Elder Scrolls'; due Dec 25, 1993, shipped March 1994; first run 3,000 units; freeware 2004"
+   },
+   {
+    "name": "PC Gamer (Rich Stanton, Apr 17, 2026, quoting designer Ted Peterson's 2001 GameSpy interview)",
+    "url": "pcgamer.com/games/the-elder-scrolls/apparently-the-name-of-one-of-the-most-famous-rpg-series-of-all-time-was-a-last-minute-band-aid... - 'a series of tournaments in an arena'; boxes and advertising already printed with the name Arena; Lakshman added 'The Elder Scrolls'"
+   },
+   {
+    "name": "GamesTM interview with director/lead designer Vijay Lakshman (Mar 7, 2014; via UESP)",
+    "url": "en.uesp.net/wiki/General:The_Making_of_The_Elder_Scrolls_Arena - pitched as 'a team of gladiators that travelled around the empire and fought for cash and fame'; side quests more engaging than the combat, gladiator focus dropped; missed Christmas 1993"
+   },
+   {
+    "name": "Steam / Bethesda Softworks",
+    "url": "store.steampowered.com/app/1812290 (The Elder Scrolls: Arena, free; official box art = photo crop in reels/art, screenshots) + store.steampowered.com/app/2623190 (The Elder Scrolls IV: Oblivion Remastered, Bethesda Game Studios / Virtuos, Apr 22, 2025; official Launch Trailer used as footage)"
+   }
+  ]
+ },
+ "script": {
+  "headline": "ARENA HAD NO ARENAS",
+  "tag": "The Elder Scrolls: Arena",
+  "body": "The Elder Scrolls began as a gladiator game: in Arena (1994), your team of fighters toured the Empire's arenas for cash and fame. Side quests won out and the tournaments were cut, but the boxes were *already printed*, so the name stuck."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-26-history-elder-scrolls-arena-gladiators.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1812290/ss_b58ff2583c955488f7de8e1511ae7caf8e250e45.1920x1080.jpg?t=1650992611",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1812290/ss_44cca951447e6c52458b02bffcb6191caa2f7bea.1920x1080.jpg?t=1650992611",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2623190/3cfe517f1464aa4d77df744c1e3d96e506da378d/ss_3cfe517f1464aa4d77df744c1e3d96e506da378d.1920x1080.jpg?t=1786648304",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2623190/27619a5ffb8d3b41d807a0387dc0a3d3616d4b48/ss_27619a5ffb8d3b41d807a0387dc0a3d3616d4b48.1920x1080.jpg?t=1786648304"
+ ],
+ "video": {
+  "steam_appid": 2623190,
+  "trailer": "Launch Trailer",
+  "credit": "Footage: Oblivion Remastered, Bethesda Softworks"
+ },
+ "music": "epic"
+}
