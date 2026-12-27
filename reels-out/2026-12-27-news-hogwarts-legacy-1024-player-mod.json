@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-27-news-hogwarts-legacy-1024-player-mod",
+  "job": "reels/2026-12-27-news-hogwarts-legacy-1024-player-mod.json",
+  "status": "ok",
+  "generated_at": "2026-12-27T19:44:53Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Hogwarts Legacy Launch Trailer ESRB",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/990080/312591535/edf964f7fb722d801bbe72a28ae205e8931519f7/1778796107/hls_264_master.m3u8?t=1778797473",
+  "rights": "official-trailer",
+  "picked_start": 61.5,
+  "video_source": "footage",
+  "credit": "Footage: Warner Bros. Games",
+  "music": "epic-1",
+  "music_vibe": "epic",
+  "file": "2026-12-27-news-hogwarts-legacy-1024-player-mod.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-27-news-hogwarts-legacy-1024-player-mod.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 30899571,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-27-news-hogwarts-legacy-1024-player-mod.jpg"
+}
