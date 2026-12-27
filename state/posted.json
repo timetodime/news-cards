@@ -1829,5 +1829,23 @@
   },
   "duration": 62.0,
   "trailer": "Hogwarts Legacy Launch Trailer ESRB (Steam 990080, start 61.5 s)"
+ },
+ {
+  "date": "2026-12-27",
+  "kind": "history",
+  "format": "reel",
+  "slug": "2026-12-27-history-shenmue-1999",
+  "game": "Shenmue / Shenmue Chapter 1: Yokosuka (Sega AM2, Yu Suzuki; SEGA, Dreamcast 1999); footage from Shenmue I & II (Steam 758330, SEGA / d3t, Aug 21, 2018), photo = crop of the Shenmue I cover-art half of the official Shenmue I & II Steam library hero (reels/art)",
+  "angle": "27th anniversary this Tuesday: Japan Dreamcast release Dec 29, 1999 (NA Nov 7, 2000; EU Dec 1, 2000). Card: Yu Suzuki rebuilt 1986 Yokosuka with a day-night cycle, weather from real 1986 records and NPCs on daily routines; credited with naming the quick-time event. Caption adds: budget reported at $70M, Suzuki (2011) said ~$47M incl. marketing. Verified: Wikipedia, Famitsu 'Today in History' (Dec 29, 2024), Hardcore Gaming 101. Afternoon run, type A. Hook '27 YEARS THIS WEEK'. Evening run must use a different game and franchise (also note recent SEGA run: PSO Dec 21, Christmas NiGHTS Dec 24).",
+  "slot": "2026-12-27T15:00:00-08:00",
+  "video_source": "footage",
+  "trailer": "101 EP1 Story ESRB STEAM ('What is Shenmue? Part 1: The Story', Steam 758330, auto start 17 s, footage_volume 0.08)",
+  "music": "retro (retro-1)",
+  "duration": 62.0,
+  "buffer": {
+   "instagram": "6b31829aff2c8162da8f2543",
+   "facebook": "6b31829bcd21efd262bfa157",
+   "tiktok": "6b31829b463a1e3678919529"
+  }
  }
 ]
