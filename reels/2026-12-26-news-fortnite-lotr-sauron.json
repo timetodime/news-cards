@@ -1,0 +1,46 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Fortnite on X (official, Dec 26, 2026: 'Defeat the Sauron boss and earn the One Ring. Starting December 31')",
+    "url": "x.com/Fortnite/status/2136825734400507982"
+   },
+   {
+    "name": "Fortnite YouTube trailer 'Lord of the Rings journeys into Fortnite!' (Dec 25, 2026)",
+    "url": "youtube.com/watch?v=7XP6_0TC_hk"
+   },
+   {
+    "name": "Nintendo Life (Dec 27, 2026, 01:00 UTC)",
+    "url": "nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update"
+   },
+   {
+    "name": "Game Beacon (Dec 26, 2026, 20:06 UTC)",
+    "url": "gamebeacon.co/fortnite-lord-of-the-rings-crossover-sauron-boss-december-31"
+   },
+   {
+    "name": "Fantasy Land News (Dec 26, 2026)",
+    "url": "fantasylandnews.com/2026/12/26/fortnite-lord-of-the-rings-sauron-boss-one-ring-december-31"
+   },
+   {
+    "name": "Business Upturn (Dec 26, 2026, citing Polygon)",
+    "url": "businessupturn.com/technology/gaming/fortnite-confirms-a-lord-of-the-rings-crossover-with-a-trailer-showing-saurons-assault"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Sauron boss Dec 31",
+  "tag": "Fortnite x LOTR",
+  "body": "Epic just confirmed The Lord of the Rings is coming to Fortnite. Starting December 31, you can take down a *Sauron boss* and earn the One Ring. Gandalf, Aragorn and Legolas star in the trailer, with shop items coming soon."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-26-news-fortnite-lotr-sauron.jpg",
+ "images": [
+  "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-26-news-fortnite-lotr-sauron-keyart.jpg",
+  "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-26-news-fortnite-lotr-sauron-trailer.jpg"
+ ],
+ "video": {
+  "url": "https://www.youtube.com/watch?v=7XP6_0TC_hk",
+  "rights": "official-trailer",
+  "credit": "Footage: Fortnite"
+ },
+ "music": "epic"
+}
