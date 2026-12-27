@@ -1,0 +1,47 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "ArcaneMP (official mod site, checked Dec 27, 2026): free, open-source fan-made multiplayer mod for Hogwarts Legacy (formerly Hogwarts MP), servers 128 players by default and up to 1,024, proximity voice, Steam or Epic on Windows (Linux via Proton, Game Pass experimental), latest build 1.19.3 (Dec 20) fixes spells passing through broom riders; not affiliated with WB/Avalanche",
+    "url": "arcane.mp"
+   },
+   {
+    "name": "Game Rant (Dec 26, 2026): Hogwarts Legacy multiplayer with over 1,000 players is now playable (ArcaneMP, up to 1,024, default 128, proximity voice, no shared campaign progression yet)",
+    "url": "gamerant.com/hogwarts-legacy-multiplayer-mod"
+   },
+   {
+    "name": "MMOs.com (Dec 27, 2026): Hogwarts Legacy mod hits 1,024-player multiplayer",
+    "url": "mmos.com/news/hogwarts-legacy-1024-player-multiplayer-mod"
+   },
+   {
+    "name": "GamesHub (Dec 27, 2026): Hogwarts Legacy mod hits 1,024-player multiplayer on PC",
+    "url": "gameshub.com/news/article/hogwarts-legacy-multiplayer-mod-1024-players-2949713"
+   },
+   {
+    "name": "Analytics Insight (Dec 27, 2026): ArcaneMP brings large-scale multiplayer to Hogwarts Legacy on PC (Steam/Epic, Proton, Game Pass experimental, no consoles)",
+    "url": "analyticsinsight.net/news/arcanemp-brings-large-scale-multiplayer-to-hogwarts-legacy-on-pc"
+   },
+   {
+    "name": "Steam store (app 990080, Avalanche Software / Warner Bros. Games, Feb 10, 2023)",
+    "url": "store.steampowered.com/app/990080"
+   }
+  ]
+ },
+ "script": {
+  "headline": "1,024-player Hogwarts",
+  "tag": "Hogwarts Legacy",
+  "body": "A free fan mod called ArcaneMP turns Hogwarts Legacy into an online sandbox with *up to 1,024 players* per server and proximity voice chat. It works with Steam and Epic copies on PC; shared story progress isn't in yet."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_df93b5e8a183f7232d68be94ae78920a90de1443.1920x1080.jpg?t=1790708992",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_725bf58485beb4aa37a3a69c1e2baa69bf3e4653.1920x1080.jpg?t=1790708992",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_8e08976236d29b1897769257ac3c64e9264792a5.1920x1080.jpg?t=1790708992",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_d4930d675af053dc1e61a876a34fc003e85e261f.1920x1080.jpg?t=1790708992",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_94058497bf0f8fabdde17ee8d59bece609a60663.1920x1080.jpg?t=1790708992"
+ ],
+ "video": {
+  "steam_appid": 990080,
+  "trailer": "Launch Trailer"
+ },
+ "music": "epic"
+}
