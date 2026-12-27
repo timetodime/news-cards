@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-27-history-shenmue-1999",
+  "job": "reels/2026-12-27-history-shenmue-1999.json",
+  "status": "ok",
+  "generated_at": "2026-12-27T21:24:11Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "101 EP1 Story ESRB STEAM",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/758330/176333/a8a14f1a4edafeb8fcb55f3f15e0f31a91cfdda7/1751140936/hls_264_master.m3u8?t=1533310470",
+  "rights": "official-trailer",
+  "picked_start": 17.0,
+  "video_source": "footage",
+  "credit": "Footage: Shenmue I & II, SEGA",
+  "music": "retro-1",
+  "music_vibe": "retro",
+  "file": "2026-12-27-history-shenmue-1999.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-27-history-shenmue-1999.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 18687381,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-27-history-shenmue-1999.jpg"
+}
