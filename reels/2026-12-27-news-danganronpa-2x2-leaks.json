@@ -1,0 +1,42 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Inven Global (Dec 26, 2026, 02:09 UTC): Spike Chunsoft's English X statement 'A Request from Spike Chunsoft to Our Community' - numerous leaked videos/images, takedown requests, legal action incl. disclosure of uploader info in serious cases; launch Jan 14, 2027 NA/EU",
+    "url": "invenglobal.com/articles/30485"
+   },
+   {
+    "name": "Gamereactor (Dec 27, 2026, 02:55 UTC): Spike Chunsoft threatens to unmask Danganronpa 2x2 leakers; leak method unconfirmed; 13 Jan 2027 on PC",
+    "url": "gamereactor.eu/spike-chunsoft-danganronpa-2x2-leak-legal-action/"
+   },
+   {
+    "name": "Gamerhub (Dec 27, 2026, 03:30 UTC): statement on X Dec 26 (JST), Kazutaka Kodaka added his own warning; Xbox pre-order theory unconfirmed",
+    "url": "gamerhub.co.uk/danganronpa-2x2-leak-xbox-store-spike-chunsoft/"
+   },
+   {
+    "name": "PC Gamer (Dec 26, 2026): Spike Chunsoft says it will take firm action against leaked Danganronpa 2x2 footage",
+    "url": "pcgamer.com/games/visual-novel/"
+   },
+   {
+    "name": "Steam store (app 3751230, Gemdrops / Spike Chunsoft): release date Jan 13, 2027",
+    "url": "store.steampowered.com/app/3751230"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Don't watch the leaks",
+  "tag": "Danganronpa 2x2",
+  "body": "Spike Chunsoft says *numerous leaked videos* of Danganronpa 2x2 are spreading before its Jan 13 Steam launch. It will request takedowns and, in serious cases, seek uploaders' identities through legal procedures."
+ },
+ "photo": "https://www.gematsu.com/wp-content/uploads/2025/09/Danganronpa-2x2-Announced_09-12-25.jpg",
+ "images": [
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3751230/ab8303a162647fdabcf8dcdc69e9c3503afa3e0d/ss_ab8303a162647fdabcf8dcdc69e9c3503afa3e0d.1920x1080.jpg?t=1797824237",
+  "https://gmedia.playstation.com/is/image/SIEPDC/danganronpa-2x2-screenshot-01-ps5-en-30nov26",
+  "https://gmedia.playstation.com/is/image/SIEPDC/danganronpa-2x2-screenshot-03-ps5-en-30nov26",
+  "https://gmedia.playstation.com/is/image/SIEPDC/danganronpa-2x2-screenshot-05-ps5-en-30nov26"
+ ],
+ "video": {
+  "steam_appid": 3751230
+ },
+ "music": "dark"
+}
