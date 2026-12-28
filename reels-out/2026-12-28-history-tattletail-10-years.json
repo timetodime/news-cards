@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-28-history-tattletail-10-years",
+  "job": "reels/2026-12-28-history-tattletail-10-years.json",
+  "status": "ok",
+  "generated_at": "2026-12-28T21:27:34Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Release Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/568090/84990/f3a9b30d8ce1debeb52539b2f8883dfa45ba89bd/1750551705/hls_264_master.m3u8?t=1482944675",
+  "rights": "official-trailer",
+  "picked_start": 12.578999999999994,
+  "video_source": "footage",
+  "credit": "Footage: Waygetter Electronics / Little Flag Software",
+  "music": "dark-2",
+  "music_vibe": "dark",
+  "file": "2026-12-28-history-tattletail-10-years.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-28-history-tattletail-10-years.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 19167405,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-28-history-tattletail-10-years.jpg"
+}
