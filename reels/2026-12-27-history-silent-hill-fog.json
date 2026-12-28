@@ -1,0 +1,45 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "en.wikipedia.org/wiki/Silent_Hill_(video_game) - Team Silent (Konami Computer Entertainment Tokyo), PlayStation 1999, dir. Keiichiro Toyama; real-time 3D environments instead of pre-rendered backgrounds; developers used distance fog and darkness to obscure the graphics and omit pop-in; Edge: Konami used the draw-distance deficiency to chilling effect by enveloping the environment in atmospheric fog; 2M+ sold"
+   },
+   {
+    "name": "GameSpot (Silent Hill 15th Anniversary Retrospective, Peter Brown, May 27, 2014)",
+    "url": "gamespot.com/articles/silent-hill-15th-anniversary-retrospective/1100-6419889/ - Silent Hill famously dealt with the PlayStation hardware's limitations by filling the town with darkness and fog"
+   },
+   {
+    "name": "Official PlayStation Magazine interview (Toyama & Sato, Mar 1999, via silenthillmemories.net)",
+    "url": "silenthillmemories.net/creators/interviews/1999.03_toyama_sato_opm_en.htm - Toyama: world built in full polygons with a free camera, using a lot of fog and lighting effects for atmosphere (so 'also a tech trick', not 'only')"
+   },
+   {
+    "name": "Hardcore Gaming 101",
+    "url": "hardcoregaming101.net/silent-hill/ - fog was a cheap way for late-90s games to reduce draw distance"
+   },
+   {
+    "name": "Steam / KONAMI",
+    "url": "store.steampowered.com/app/2124490 (SILENT HILL 2, Bloober Team / KONAMI, Oct 7, 2024) - official screenshots (photo = James walking into the fog) and official trailer 'SH2_Launch' used as footage"
+   }
+  ]
+ },
+ "script": {
+  "headline": "THE FOG WAS A TRICK",
+  "tag": "Silent Hill (1999)",
+  "body": "Silent Hill's fog was also a tech trick. The 1999 PlayStation game built its town in real-time 3D, and Team Silent used *fog and darkness* to hide how little the console could draw at once. It became the series' signature."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/ss_002b780c7a34d50f186456adcc87dc6012741f97.1920x1080.jpg?t=1744248682",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/ss_1fdda21610fa23d0ce20b5c44fab8aebd509c5cb.1920x1080.jpg?t=1744248682",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/ss_7ba4f2993853179e3049a7f56d7b690b892f33bf.1920x1080.jpg?t=1744248682",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/ss_b20363454a190d737e5ff8e6410d66f0034bd807.1920x1080.jpg?t=1744248682",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/ss_86254630a747666bfa3680b7be4bcbeef0026244.1920x1080.jpg?t=1744248682"
+ ],
+ "video": {
+  "steam_appid": 2124490,
+  "trailer": "SH2_Launch",
+  "credit": "Footage: SILENT HILL 2 (2024), KONAMI"
+ },
+ "footage_volume": 0.1,
+ "music": "dark"
+}
