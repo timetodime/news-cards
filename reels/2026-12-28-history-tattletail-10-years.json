@@ -1,0 +1,29 @@
+{
+ "story": {
+  "sources": [
+   {"name": "Steam (official store page / API)", "url": "store.steampowered.com/app/568090 - release date Dec 28, 2016; dev Waygetter Electronics, pub Little Flag Software; 'It's Christmas 1998... the world's most annoying toy'; Mama Tattletail; official 'Release Trailer' used as footage"},
+   {"name": "Rely on Horror (Dec 28, 2016)", "url": "relyonhorror.com/latest-news/tattletail-releases-on-steam - 'has just launched' on Steam for PC/Mac at $4.99; Christmas 1998; avoid the recalled Mama Tattletail"},
+   {"name": "Wikipedia", "url": "en.wikipedia.org/wiki/Tattletail - WW release Dec 28, 2016 (Steam); set in 1998 over five nights, Dec 20 to Christmas Day; Furby-based toy; Ben Esposito, Geneva Hodgson, Tom Astle"},
+   {"name": "PC Gamer (Tom Sykes, Dec 31, 2016)", "url": "pcgamer.com/tattletail-is-a-horror-game-about-a-creepy-talking-toy - seasonal horror game with a murderous Furby-like toy; open your Christmas toy early, feed/brush/recharge it, noise wakes Mama Tattletail; Waygetter incl. Ben Esposito"},
+   {"name": "Vice / Motherboard", "url": "motherboard.vice.com/en/article/yp3kwm - Furby/Hatchimal-style toy opened early before Christmas; collaboration of Geneva Hodgson, Tom Astle and Ben Esposito"}
+  ]
+ },
+ "script": {
+  "headline": "10 years ago today",
+  "tag": "Tattletail",
+  "body": "Tattletail hit Steam on Dec 28, 2016: a $4.99 horror game set at Christmas 1998. You open a Furby-style toy early and must keep it quiet, or the recalled *Mama Tattletail* hunts you down."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-28-history-tattletail-10-years.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/568090/ss_5ae9e576a4b27daf77938f471f8d9635e07d5d90.1920x1080.jpg?t=1572988418",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/568090/ss_ebd63c510843b0a3bd31e944f07f297871b57b1a.1920x1080.jpg?t=1572988418",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/568090/ss_5891fbef76af60a3c1ced7573bc05426724e8f09.1920x1080.jpg?t=1572988418",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/568090/ss_272bc0e9d04622959840ee40072085a04fe25b39.1920x1080.jpg?t=1572988418"
+ ],
+ "video": {
+  "steam_appid": 568090,
+  "trailer": "Release Trailer",
+  "credit": "Footage: Waygetter Electronics / Little Flag Software"
+ },
+ "music": "dark"
+}
