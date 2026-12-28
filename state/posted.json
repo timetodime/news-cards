@@ -1863,5 +1863,23 @@
    "facebook": "6b31abca31208f43e1c3ed00",
    "tiktok": "6b31abca31208f43e1c3ed0f"
   }
+ },
+ {
+  "date": "2026-12-27",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-27-news-vrchat-steam-record",
+  "game": "VRChat (VRChat Inc.; Steam 438100, free to play, Feb 1, 2017); photo = official Steam screenshot (avatar group underwater)",
+  "angle": "Record: VRChat set a new all-time Steam concurrent peak of 89,979 players on Dec 26, 2026, almost 10 years after its Steam launch (Feb 2017); Steam-only count (Quest/other platforms not included); free NYE27 New Year's Eve show with bbno$ (and Ironmouse) on Dec 31, 11:40 PM ET. Verified: PC Gamer (Justin Wagner, Dec 27: 89,979 on Dec 26 via SteamDB, bbno$ NYE concert), SteamDB charts (all-time peak 89,979), tracker.gg (all-time and 24h peak 89,979 at Dec 27 06:40 UTC), MoguLive (Dec 17: NYE27 with bbno$ and Ironmouse), PC Gamer Jan 8, 2025 (earlier record 66,284; Steam count excludes other platforms). Left out of copy: the exact previous record (not confirmed as the record right before this one) and PC Gamer's 'new headsets' explanation. Evening slot: no bigger reveal or trailer turned up on Sunday Dec 27 (holiday lull); passed on Sonic 1/2 source-code release (announced Dec 25, older than 24 h), Mega Man 40th tease (vague), Doja Cat vs Square Enix website (celebrity, not game news).",
+  "slot": "2026-12-27T20:30:00-08:00",
+  "video_source": "footage (Steam 438100 'VRChat: Create, Share, Play', auto start 0.0 s, 62 s reel)",
+  "music": "hype (hype-2)",
+  "buffer": {
+   "instagram": "6b31d21f65381f754b7fc6f9",
+   "facebook": "6b31d22065381f754b7fc71f",
+   "tiktok": "6b31d220cd21efd262dd5b86"
+  },
+  "duration": 62.0,
+  "trailer": "VRChat: Create, Share, Play (Steam 438100)"
  }
 ]
