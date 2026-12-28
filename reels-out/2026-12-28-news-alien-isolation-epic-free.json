@@ -2,7 +2,7 @@
   "slug": "2026-12-28-news-alien-isolation-epic-free",
   "job": "reels/2026-12-28-news-alien-isolation-epic-free.json",
   "status": "ok",
-  "generated_at": "2026-12-28T16:38:02Z",
+  "generated_at": "2026-12-28T16:41:19Z",
   "spec": {
     "width": 1080,
     "height": 1920,
@@ -13,7 +13,6 @@
   "trailer_name": "AI E3 Trailer",
   "clip_url": "https://video.akamai.steamstatic.com/store_trailers/214490/21898/4ef17c78a41df136f7bb7ccfb7e62a81b5a6efba/1750481001/hls_264_master.m3u8?t=1447362315",
   "rights": "official-trailer",
-  "picked_start": 12.0,
   "video_source": "footage",
   "credit": "Footage: SEGA",
   "music": "dark-1",
@@ -23,7 +22,7 @@
   "duration": 62.0,
   "width": 1080,
   "height": 1920,
-  "bytes": 13676443,
+  "bytes": 14674337,
   "has_audio": true,
   "preview": "reels-out/2026-12-28-news-alien-isolation-epic-free.jpg"
 }
