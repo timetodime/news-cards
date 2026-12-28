@@ -1,0 +1,38 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Steam News (official, WorldMap, Dec 28, 2026 1:00 AM PST): Full Release and Console Release Date Announced (Developer Letter #11) - leaves Early Access Jan 11, 2027 on Steam, PS5 and Xbox Series X|S same day; Early Access since Dec 10, 2025",
+    "url": "store.steampowered.com/news/app/2953520/view/240543238432230651"
+   },
+   {
+    "name": "Gematsu (Dec 28, 2026 4:00 AM EST): The End of History launches January 11, 2027 (PC, PS5, Xbox Series)",
+    "url": "gematsu.com/2026/12/the-end-of-history-launches-january-11-2027"
+   },
+   {
+    "name": "GMCraft Tavern (Dec 28, 2026): full release Jan 11, 2027 at 18:00 JST / 9:00 UTC, gamepad support with 1.0, Tatamibeya / WorldMap",
+    "url": "gmcrafttavern.com/news/the-end-of-history-full-release-january-11-2027"
+   },
+   {
+    "name": "Steam store (app 2953520, dev Tatamibeya, pub WorldMap/WhisperGames): $28.00, 30% off ($19.60) in the Winter Sale until Jan 4; medieval sandbox, world heads toward a 'Collapse'",
+    "url": "store.steampowered.com/app/2953520"
+   }
+  ]
+ },
+ "script": {
+  "headline": "History ends Jan 11",
+  "tag": "The End of History",
+  "body": "Medieval sandbox RPG The End of History leaves Steam Early Access on *January 11, 2027* and launches the same day on PS5 and Xbox Series. Rise from nameless wanderer to king before the world collapses."
+ },
+ "photo": "https://www.gematsu.com/wp-content/uploads/2026/09/End-of-History_09-16-26.jpg",
+ "images": [
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2953520/library_hero.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2953520/page_bg_raw.jpg?t=1793843670",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2953520/4a1b3e179be12ce061b092aa2200e31ffde1cf5a/capsule_616x353.jpg?t=1793843670",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2953520/726bba7d0c9f69354c3167fa4464fb6a4b2f45cf/header.jpg?t=1793843670"
+ ],
+ "video": {
+  "steam_appid": 2953520
+ },
+ "music": "epic"
+}
