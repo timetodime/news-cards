@@ -1,0 +1,35 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "GamesPress (SGGame press release, Dec 23, 2026): WARSHIP ARSENAL launches into Steam Early Access Dec 28, 2026 at 04:34 UTC (13:34 JST); $14.99, 10% launch discount for 7 days; 1,000+ parts, 100+ hulls, Fleet Breakthrough 5-battle roguelike into a 100-ship fleet, 2-6 player online co-op and PvP; Tokyo indie SGGame",
+    "url": "gamespress.com/WARSHIP-ARSENAL-Launches-into-Steam-Early-Access-on-December-28-2026"
+   },
+   {
+    "name": "Steam store (app 5575500, SGGame, Early Access, released Dec 28, 2026; checked Dec 28 06:30 PT: $13.49 after 10% off $14.99; Windows; railguns, lasers, bow wave-motion guns; 6 languages; Early Access ~6-12 months)",
+    "url": "store.steampowered.com/app/5575500"
+   },
+   {
+    "name": "COGconnected (Dec 23, 2026): Warship Arsenal sets sail into Steam Early Access on 28 December",
+    "url": "cogconnected.com/2026/12/warship-arsenal-sets-sail-into-steam-early-access-on-28-december"
+   }
+  ]
+ },
+ "script": {
+  "headline": "1,000+ ship parts",
+  "tag": "Warship Arsenal",
+  "body": "Japanese indie Warship Arsenal hit Steam Early Access overnight. Build your own warship from *1,000+ parts* on 100+ hulls, railguns to wave-motion cannons, then fight solo or 2-6 player online. $14.99, 10% off this week."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-28-news-warship-arsenal-early-access.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575500/b657d1a687973b34ca7587b756100cce9c9551fa/ss_b657d1a687973b34ca7587b756100cce9c9551fa.1920x1080.jpg?t=1798450154",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575500/23a1e83c0321748fbde21df910f32d2aee782bda/ss_23a1e83c0321748fbde21df910f32d2aee782bda.1920x1080.jpg?t=1798450154",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575500/363df21f1187cc3f9e87803319d0124c95438d04/ss_363df21f1187cc3f9e87803319d0124c95438d04.1920x1080.jpg?t=1798450154",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575500/9a43a62b8c205a7a9617265feadee703e17d4f02/ss_9a43a62b8c205a7a9617265feadee703e17d4f02.1920x1080.jpg?t=1798450154"
+ ],
+ "video": {
+  "steam_appid": 5575500,
+  "trailer": "Gameplay Trailer v2"
+ },
+ "music": "hype"
+}
