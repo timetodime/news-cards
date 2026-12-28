@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-27-news-vrchat-steam-record",
+  "job": "reels/2026-12-27-news-vrchat-steam-record.json",
+  "status": "ok",
+  "generated_at": "2026-12-28T03:03:41Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "VRChat: Create, Share, Play",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/438100/857316145/968c80671784eef5aa58a1e0185982130f77d230/1753399782/hls_264_master.m3u8?t=1762366452",
+  "rights": "official-trailer",
+  "picked_start": 0.0,
+  "video_source": "footage",
+  "credit": "Footage: VRChat Inc.",
+  "music": "hype-2",
+  "music_vibe": "hype",
+  "file": "2026-12-27-news-vrchat-steam-record.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-27-news-vrchat-steam-record.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 28552932,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-27-news-vrchat-steam-record.jpg"
+}
