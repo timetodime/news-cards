@@ -1,0 +1,47 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Game Rant (Dec 28, 2026 11:19 AM ET): Epic Games Store's 13th 2026 holiday mystery game is Alien: Isolation, claim by Dec 29 11 AM ET, normally $39.99, OpenCritic 81, ~92% positive Steam reviews",
+    "url": "gamerant.com/epic-games-store-free-alien-isolation-dec-28"
+   },
+   {
+    "name": "GamingBible (Dec 28, 2026 16:16 GMT): Alien Isolation free on Epic until 4pm GMT / 8am PST Tue Dec 29, around $39.99, Alien Isolation 2 on the way in 2027",
+    "url": "gamingbible.com/news/platform/pc/alien-isolation-free-pc-epic-games-store-24-hour-giveaway-994709-20261228"
+   },
+   {
+    "name": "gg.deals (Dec 28, 2026 16:00 UTC): Epic's 13th holiday freebie is Alien: Isolation (Creative Assembly, 2014); Epic also gave it away in Dec 2020 and Apr 2021",
+    "url": "gg.deals/freebie/epics-december-28-mystery-freebie-might-cost-you-a-nights-sleep"
+   },
+   {
+    "name": "Notebookcheck (Dec 28, 2026): 13th mystery free game, $39.99, removed at 16:00 UTC Dec 29, Metascore 81, 92% positive Steam",
+    "url": "notebookcheck.net/Epic-Games-Store-drops-acclaimed-AAA-survival-horror-as-latest-mystery-free-game.1490206.0.html"
+   },
+   {
+    "name": "Beebom (Dec 28, 2026): free on Epic for 24 hours until Dec 29; sequel scheduled for 2027, no date yet",
+    "url": "beebom.com/alien-isolation-free-on-epic-games-ahead-of-sequel"
+   },
+   {
+    "name": "Steam store / appdetails API (app 214490, checked Dec 28 08:35 PT): Creative Assembly / SEGA, Oct 6, 2014, $39.99 list ($11.99 at 70% off in the Steam sale), Metacritic 81",
+    "url": "store.steampowered.com/app/214490"
+   }
+  ]
+ },
+ "script": {
+  "headline": "$40 horror, free",
+  "tag": "Alien: Isolation",
+  "body": "Alien: Isolation is Epic's 13th holiday mystery game, *free to keep* until 8 AM PT Tuesday, Dec 29. Creative Assembly's 2014 survival horror normally costs $39.99, and a sequel is due in 2027."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-28-news-alien-isolation-epic-free.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214490/ss_c57e1d21eca518001e25e83f271c20448683d082.1920x1080.jpg?t=1793034411",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214490/ss_c2de38e43dfc8c977061a56e5b087c2183aecef3.1920x1080.jpg?t=1793034411",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214490/ss_90419f0e549d54138abfeb3c7b78e4b5427afdb0.1920x1080.jpg?t=1793034411",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214490/ss_af3b9b789a57497e300e0a4c962badf513387a69.1920x1080.jpg?t=1793034411"
+ ],
+ "video": {
+  "steam_appid": 214490,
+  "trailer": "E3 Trailer"
+ },
+ "music": "dark"
+}
