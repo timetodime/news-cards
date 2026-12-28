@@ -41,7 +41,8 @@
  ],
  "video": {
   "steam_appid": 214490,
-  "trailer": "E3 Trailer"
+  "trailer": "E3 Trailer",
+  "start": "0:26"
  },
  "music": "dark"
 }
