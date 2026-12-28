@@ -1917,5 +1917,23 @@
   },
   "duration": 62.0,
   "trailer": "AI E3 Trailer (Steam 214490)"
+ },
+ {
+  "date": "2026-12-28",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-28-news-end-of-history-jan-11",
+  "game": "The End of History (Tatamibeya / WorldMap, WhisperGames; Steam 2953520, medieval sandbox strategy RPG); photo = Gematsu-hosted official key art (Sep 16, 2026 announcement image)",
+  "angle": "Release date: leaves Steam Early Access (since Dec 10, 2025) and hits 1.0 on Jan 11, 2027 (18:00 JST / 9:00 UTC), launching the same day on PS5 and Xbox Series X|S; announced Dec 28 1:00 AM PST in Steam Developer Letter #11. $28 on Steam, 30% off ($19.60) in the Winter Sale until Jan 4; wanderer-to-king sandbox where the world heads toward a 'Collapse'. Verified: official Steam news post (Dec 28), Gematsu (Dec 28 4:00 AM EST headline), GMCraft Tavern (Dec 28, time + gamepad support), Steam store (dev/pub, price, description). Steam reviews Mixed (69% of ~377), left out of copy; console price not announced. Passed on: CyberArena free on Steam (tiny, second freebie today), Dead Zone Revive (launched Dec 23), Take-Two GTA 6 PC port takedowns (Dec 19, leaked builds), Nagoshi Famitsu roundtable comments (no footage/art), Fate/EXTRA Record Arenas trailer (trailer only).",
+  "slot": "2026-12-28T13:00:00-08:00",
+  "video_source": "footage (Steam 2953520 'Gameplay Trailer (Console announcements)', auto start 11.0 s, 62 s reel)",
+  "music": "epic (epic-2)",
+  "buffer": {
+   "instagram": "6b32bdb461da62bb5d2c1995",
+   "facebook": "6b32bdb5b3ada33986813c9b",
+   "tiktok": "6b32bdb5308dc3a0c6403b20"
+  },
+  "duration": 62.0,
+  "trailer": "Gameplay Trailer (Console announcements) (Steam 2953520)"
  }
 ]
