@@ -1881,5 +1881,23 @@
   },
   "duration": 62.0,
   "trailer": "VRChat: Create, Share, Play (Steam 438100)"
+ },
+ {
+  "date": "2026-12-28",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-28-news-warship-arsenal-early-access",
+  "game": "Warship Arsenal (SGGame, Tokyo indie dev/publisher; Steam 5575500, Early Access, Windows); photo = crop of the official Steam page background art (battleship firing a missile salvo at sunset, brightened, reels/art)",
+  "angle": "Launch: Warship Arsenal entered Steam Early Access overnight (Dec 28, 2026 04:34 UTC / 8:34 PM PT Dec 27): build warships from 1,000+ parts on 100+ hulls on a 1-meter grid (12.7cm guns up to railguns, lasers, bow wave-motion guns), pilot carrier aircraft, submarines, Fleet Breakthrough 5-battle roguelike into a 100-ship fleet hangar, 2-6 player online co-op and PvP; $14.99 with 10% off for 7 days ($13.49), 6 languages, Early Access ~6-12 months. Verified: GamesPress (SGGame press release Dec 23: date/time, price, discount, features, Tokyo), Steam store + Steam appdetails API checked Dec 28 06:30 PT (released Dec 28, $13.49 after 10% off, Windows, feature list incl. railguns/lasers/wave-motion guns), COGconnected (Dec 23). Early slot: passed on Ever Fables reveal (no Steam page, single key art, YouTube trailer downloads fail on the renderer), PM Studios Game-Key Card interview (no game hook), Atlus SMT 35th / Rune Factory 6 tease (Famitsu new-year messages, no concrete projects).",
+  "slot": "2026-12-28T08:00:00-08:00",
+  "video_source": "footage (Steam 5575500 'Gameplay Trailer v2', auto start 0.0 s, looped to fill the 62 s reel)",
+  "music": "hype (hype-1)",
+  "buffer": {
+   "instagram": "6b32744d89ddf5234f0b3c16",
+   "facebook": "6b32744e09c2a581b2c6a87a",
+   "tiktok": "6b32744eb92eeac1a48c2834"
+  },
+  "duration": 62.0,
+  "trailer": "Gameplay Trailer v2 (Steam 5575500)"
  }
 ]
