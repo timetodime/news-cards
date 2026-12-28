@@ -1847,5 +1847,21 @@
    "facebook": "6b31829bcd21efd262bfa157",
    "tiktok": "6b31829b463a1e3678919529"
   }
+ },
+ {
+  "date": "2026-12-27",
+  "kind": "history",
+  "format": "reel",
+  "slug": "2026-12-27-history-silent-hill-fog",
+  "game": "Silent Hill (Team Silent / Konami Computer Entertainment Tokyo, PlayStation 1999, dir. Keiichiro Toyama); footage/art from SILENT HILL 2 (Steam 2124490, Bloober Team / KONAMI, Oct 7, 2024), photo = official SH2 screenshot of James walking into the fog",
+  "angle": "Fun fact: Silent Hill's fog doubled as a hardware trick. The 1999 PS1 game rendered its town in real-time 3D (not pre-rendered backgrounds), and Team Silent used distance fog and darkness to hide pop-in / the short draw distance; became the series' signature. Verified: Wikipedia (developers used fog and darkness to obscure graphics and omit pop-ins; Edge: 'used the draw-distance deficiency to chilling effect'), GameSpot 15th anniversary retrospective (Peter Brown, May 27, 2014: 'famously dealt with the PlayStation hardware's limitations by filling the town ... with darkness and fog'), HG101 (fog as a cheap way to cut draw distance). Nuance kept: Toyama's Mar 1999 OPM interview says fog/lighting effects were also planned for atmosphere, so the card says 'also a tech trick'. Evening run, type B, hook 'THE FOG WAS A TRICK'. Considered and left for later: Diablo turn-based origin (saved because Diablo's 30th anniversary is Dec 31, 2026, a strong type A for the Dec 29-31 runs), Assassin's Creed from Prince of Persia, Goat Simulator jam prototype, GTA police-AI bug (bug angle used often).",
+  "slot": "2026-12-27T18:00:00-08:00",
+  "video_source": "footage (Steam 2124490 'SH2_Launch', auto start 26.5 s, 62 s reel)",
+  "music": "dark (dark-1)",
+  "buffer": {
+   "instagram": "6b31abc9ff2c8162da9eb825",
+   "facebook": "6b31abca31208f43e1c3ed00",
+   "tiktok": "6b31abca31208f43e1c3ed0f"
+  }
  }
 ]
