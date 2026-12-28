@@ -1,0 +1,47 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "PC Gamer (Justin Wagner, Dec 27, 2026): VRChat hits a new all-time concurrent player peak on Steam for the holidays, 89,979 on Dec 26 (SteamDB), nearly a decade after its Feb 2017 release; bbno$ in-game concert on New Year's Eve",
+    "url": "pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release"
+   },
+   {
+    "name": "SteamDB charts (checked Dec 27, 2026): VRChat all-time peak 89,979",
+    "url": "steamdb.info/app/438100/charts"
+   },
+   {
+    "name": "tracker.gg Steam population (Dec 27, 2026 06:40 UTC): VRChat all-time and 24h peak 89,979",
+    "url": "tracker.gg/population/steam/438100"
+   },
+   {
+    "name": "MoguLive (Dec 17, 2026): VRChat NYE27 free New Year's Eve show with bbno$ and Ironmouse, Jan 1 13:40 JST (Dec 31, 11:40 PM ET)",
+    "url": "moguravr.com/vrchat-nye27-bbnos-ironmouse-live"
+   },
+   {
+    "name": "PC Gamer (Jan 8, 2025): earlier VRChat Steam record of 66,284 (Steam count excludes Meta store, Google Play and other platforms)",
+    "url": "pcgamer.com/games/vr/eight-years-after-arriving-on-steam-vrchat-just-hit-a-new-peak-concurrent-player-count"
+   },
+   {
+    "name": "Steam store (app 438100, VRChat Inc., free to play, Feb 1, 2017)",
+    "url": "store.steampowered.com/app/438100"
+   }
+  ]
+ },
+ "script": {
+  "headline": "89,979 players",
+  "tag": "VRChat",
+  "body": "VRChat just set a new Steam record: *89,979 players* online at once on Dec 26, almost 10 years after launch. It's free on PC and in VR, and a bbno$ concert hits the game on New Year's Eve."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg?t=1796663735",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/ss_869211a61f76ff08db693092b43678278c396249.1920x1080.jpg?t=1796663735",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/ss_b0c252d8f3c07478ec4001c995f4f6c75afb16a1.1920x1080.jpg?t=1796663735",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/ss_9f66a537db246bbf8fa0aa9c6681a37f65307ac2.1920x1080.jpg?t=1796663735",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg?t=1796663735"
+ ],
+ "video": {
+  "steam_appid": 438100,
+  "trailer": "Create, Share, Play"
+ },
+ "music": "hype"
+}
