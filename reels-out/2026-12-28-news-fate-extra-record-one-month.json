@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-28-news-fate-extra-record-one-month",
+  "job": "reels/2026-12-28-news-fate-extra-record-one-month.json",
+  "status": "ok",
+  "generated_at": "2026-12-29T03:13:29Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "発売日告知PV_EN",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/2155070/184447639/6275bda853308f65ed84704e5e1005ee23545c5a/1788336692/hls_264_master.m3u8?t=1796803218",
+  "rights": "official-trailer",
+  "picked_start": 60.0,
+  "video_source": "footage",
+  "credit": "Footage:  Aniplex Inc.",
+  "music": "epic-2",
+  "music_vibe": "epic",
+  "file": "2026-12-28-news-fate-extra-record-one-month.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-28-news-fate-extra-record-one-month.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 31153692,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-28-news-fate-extra-record-one-month.jpg"
+}
