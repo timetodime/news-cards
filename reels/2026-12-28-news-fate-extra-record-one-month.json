@@ -1,0 +1,43 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Gematsu (Dec 28, 2026 4:05 AM EST, Sal Romano): Fate/EXTRA Record 'Arenas' trailer from Aniplex / Meteorise / TYPE-MOON - sneak peek at the first round playable in the demo plus paid hairstyle and costume DLC; launches Jan 28, 2027 worldwide on PS5, Switch 2, PS4, Switch and PC (Steam); demo available now",
+    "url": "gematsu.com/2026/12/fate-extra-record-arenas-trailer"
+   },
+   {
+    "name": "Noisy Pixel (Dec 28, 2026): Arena trailer - the Arena is revisited every round of the Holy Grail War, holds the keys to advance and changes look each round; remake of the PSP Fate/Extra, deck-building battles, Jan 28, 2027 on PS4, PS5, Switch, Switch 2 and PC (Steam app 2155070)",
+    "url": "noisypixel.net/fate-extra-record-arena-trailer-holy-grail-war-exploration"
+   },
+   {
+    "name": "RPG Site (Dec 4, 2026): free demo on PS5, PS4, Switch 2, Switch and PC from Dec 18, runs from the start to the end of the first round, save carries over to the full game on the same platform",
+    "url": "rpgsite.net/news/21857-a-free-demo-for-fateextra-record-lands-for-consoles-pc-on-december-18"
+   },
+   {
+    "name": "Gematsu (Sep 2026) / Anime News Network (Sep 3, 2026): release date Jan 28, 2027 announced at State of Play Japan",
+    "url": "gematsu.com/2026/09/fate-extra-record-launches-january-28-2027-for-ps5-switch-2-ps4-switch-and-pc"
+   },
+   {
+    "name": "Niche Gamer / Final Weapon / The Kon Network (Dec 28, 2026 headlines): Arena trailer shows arena and costume DLC, previews the first round",
+    "url": "finalweapon.net/2026/12/28/fate-extra-record-trailer-previews-the-first-round"
+   }
+  ]
+ },
+ "script": {
+  "headline": "1 month to go",
+  "tag": "Fate/EXTRA Record",
+  "body": "The Fate/EXTRA remake dropped a new Arenas trailer today and launches *January 28, 2027* on PS5, PS4, Switch 2, Switch and PC. The free demo covers the whole first round, and your save carries over."
+ },
+ "photo": "https://www.gematsu.com/wp-content/uploads/2026/12/Fate-Extra-Record-PV_12-28-26.jpg",
+ "images": [
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2155070/library_hero.jpg",
+  "https://noisypixel.net/wp-content/uploads/2026/12/fate-extra-record.png",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2155070/header.jpg",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2155070/capsule_616x353.jpg"
+ ],
+ "video": {
+  "steam_appid": 2155070,
+  "trailer": "Arena"
+ },
+ "music": "epic"
+}
