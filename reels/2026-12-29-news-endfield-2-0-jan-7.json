@@ -1,0 +1,39 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Gematsu (Dec 29, 2026 9:00 AM EST, Sal Romano): Arknights: Endfield version 2.0 'The Pallid's End' launches January 7, 2027 - free update for the first anniversary (GRYPHLINE / Mountain Contour); new region Gypsosia (4 maps), new Operators Warfarin (Heat Striker) and Namtch (Electric Vanguard), roguelike mode Shattered Protocol, settlements, Originium Arc; anniversary gifts: pick one of five 6-star Operators from Basic Headhunting + weapon selector, 2,000 + 3,000 Oroberyls, up to 6,000 more via Anniversary Monthly Pass, free Perlica outfit",
+    "url": "gematsu.com/2026/12/arknights-endfield-version-2-0-update-the-pallids-end-launches-january-7-2027"
+   },
+   {
+    "name": "GRYPHLINE press release via GamesPress (Dec 29, 2026, Shanghai): 'Arknights: Endfield Version 2.0 Takes Players Aboard the Iconic Rhodes Island Landship on Jan. 7, 2027' - PS5, PC (launcher, Epic, Steam), iOS/Android; same operators, modes and anniversary rewards",
+    "url": "gamespress.com/en-US/Arknights-Endfield-Version-20-Takes-Players-Aboard-the-Iconic-Rhodes-I"
+   },
+   {
+    "name": "Allthings.how (after the Dec 29, 2026 anniversary livestream, 11:30 UTC): 2.0 The Pallid's End on Jan 7, 2027; free 6-star selector = Ardelia, Ember, Last Rite, Pogranichnik or Lifeng plus a 6-star weapon; Warfarin banner first, Namtch from Jan 28",
+    "url": "allthings.how/arknights-endfield-2-0-release-date"
+   },
+   {
+    "name": "Steam store (app 4732690, Arknights: Endfield, Hypergryph / GRYPHLINE, free to play, Steam release Oct 14, 2026)",
+    "url": "store.steampowered.com/app/4732690"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Free 6-star pick",
+  "tag": "Arknights: Endfield",
+  "body": "Arknights: Endfield's free 2.0 update, The Pallid's End, lands *January 7*. It brings the Gypsosia region, new Operators Warfarin and Namtch, a roguelike mode, and a free 6-star Operator (you pick 1 of 5) for the anniversary."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-29-news-endfield-2-0-jan-7.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4732690/d18025503c0c7708413029bf38113c9175e816fd/ss_d18025503c0c7708413029bf38113c9175e816fd.1920x1080.jpg?t=1797562003",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4732690/e6fd3ed94afdcad339b14af8cbcc4a6e8c9c4bad/ss_e6fd3ed94afdcad339b14af8cbcc4a6e8c9c4bad.1920x1080.jpg?t=1797562003",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4732690/3de84251290990aa2dc47c299e192256c5c806a3/ss_3de84251290990aa2dc47c299e192256c5c806a3.1920x1080.jpg?t=1797562003",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4732690/1e8fca5f2bf6ed2072506d6bf06e7a14ecb4a14b/ss_1e8fca5f2bf6ed2072506d6bf06e7a14ecb4a14b.1920x1080.jpg?t=1797562003"
+ ],
+ "video": {
+  "steam_appid": 4732690,
+  "trailer": "Back to Endfield"
+ },
+ "music": "epic"
+}
