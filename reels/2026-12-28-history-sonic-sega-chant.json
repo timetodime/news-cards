@@ -1,0 +1,28 @@
+{
+ "story": {
+  "sources": [
+   {"name": "Wikipedia", "url": "en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game) - Naka added the 'Sega' chant from the TV commercials as the startup sound, using memory freed after the sound test was cut for time; the planned sound test had Sonic breakdancing to a band of animal characters incl. Vector the Crocodile; Sonic Team (Sega R&D9), 7-person team; June 1991 (NA/UK)"},
+   {"name": "GamesRadar (The making of Sonic the Hedgehog, 30th anniversary)", "url": "gamesradar.com/the-making-of-sonic-the-hedgehog - Yuji Naka: sound select screen with Sonic's band, Sonic singing and break-dancing, rejected because it couldn't be finished on schedule; the spare ROM space went to the 'Sega' voice on the logo"},
+   {"name": "GamesRadar (Sonic secrets left on the cutting room floor)", "url": "gamesradar.com/sonic-the-hedgehog-the-incredible-secrets-left-on-the-cutting-room-floor - scrapped sound test with a full band (Vector the crocodile, later in Knuckles' Chaotix); Naka heard the 'Sega' chant in an ad; the sound file takes up almost 1/8 of the cartridge"},
+   {"name": "The Cutting Room Floor", "url": "tcrf.net/Prerelease:Sonic_the_Hedgehog_(Genesis)/Concepts_&_Ideas - full sound test where Sonic breakdanced to his band, scrapped for time; space (around one-eighth of the cartridge) replaced by the 'Sega!' chant; cites Naka's 2005 GameSpy interview"},
+   {"name": "Steam / SEGA", "url": "store.steampowered.com/app/1794960 (Sonic Origins, Sonic Team / SEGA, Jun 22, 2022) - official screenshots (photo = Green Hill loop crop, reels/art) and official 'Announce ESRB' trailer used as footage"}
+  ]
+ },
+ "script": {
+  "headline": "SONIC HAD A BAND",
+  "tag": "Sonic the Hedgehog (1991)",
+  "body": "Sonic 1 was meant to have a sound test where Sonic breakdanced to his animal band. It got cut for time in 1991, so Yuji Naka filled the freed cartridge space with the *SEGA! chant* you hear at startup."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-28-history-sonic-sega-chant.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794960/ss_24bb49b66c05e7a0526e8e4a6e4c504ad3669008.1920x1080.jpg?t=1785747978",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794960/ss_f49d934ce4a04ace16a512c396f1e9ee363ec491.1920x1080.jpg?t=1785747978",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794960/ss_7e93ca3dbea7d6a1396a4a1da2f3202c16935100.1920x1080.jpg?t=1785747978",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794960/ss_2ee7896f033b15530fad793250cb9cb344431771.1920x1080.jpg?t=1785747978"
+ ],
+ "video": {
+  "steam_appid": 1794960,
+  "credit": "Footage: Sonic Origins, SEGA"
+ },
+ "music": "fun"
+}
