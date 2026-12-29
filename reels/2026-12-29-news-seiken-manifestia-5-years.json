@@ -1,0 +1,38 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Steam news (official, SEIKEN-MANIFESTIA app 1482490): '2026/12/29 アップデート：「大乱島」開放' - update released 2026/12/29 08:30 JST; adds Dairanto (大乱島) Episodes 1-6 (high-difficulty multi-party consecutive battles, unlocked after clearing N4-5) and the special stage 'Dairanto Boss Rush' (unlocked by clearing Episodes 1-4 on the lowest difficulty); starting mana 0 -> 3000; bug fixes",
+    "url": "store.steampowered.com/news/app/1482490/view/617719704881990893"
+   },
+   {
+    "name": "Steam news history (official): previous updates were 2021/12/26 (Steam Cloud support + patch notes); 2022/03/31 'About suspension of new purchase' (company dissolved, seeking a transferee); 2022/05/28 'Resuming sales and transferring content' (rights transferred to Hikari Miwa, former representative of tekunodo Co., Ltd.)",
+    "url": "steamcommunity.com/app/1482490/announcements"
+   },
+   {
+    "name": "Console & PC Gaming (Dec 29, 2026, Margarita Kicevski): 'SEIKEN-MANIFESTIA Gets Six New Chapters Five Years After Its Last Steam Patch' - six Dairanto chapters + boss rush; last Steam patch Dec 26, 2021; original studio dissolved, former representative Miwa maintains the game",
+    "url": "consolepcgaming.com/seiken-manifestia-steam-update-five-years-dairanto"
+   },
+   {
+    "name": "Steam store / appdetails API (checked Dec 29, 2026 11:50 PT): SEIKEN-MANIFESTIA, developer and publisher hikarumiwa., released May 17, 2021, $31.99, Japanese only, strategy (RTS); photo = official library hero key art",
+    "url": "store.steampowered.com/app/1482490"
+   }
+  ]
+ },
+ "script": {
+  "headline": "5 years later",
+  "tag": "SEIKEN-MANIFESTIA",
+  "body": "Its studio dissolved in 2022, but former head Hikari Miwa took over the rights and kept it on Steam. Now a Dec 29 update adds *6 new Dairanto chapters* plus a boss rush, its first since 2021."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1482490/library_hero.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1482490/ss_3aef9ccd683ffc1be8413b80094cd0c3d9598e49.1920x1080.jpg?t=1653758620",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1482490/ss_eb53f1581683842c2df9d34aeb5e78ce43750214.1920x1080.jpg?t=1653758620",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1482490/ss_89e18e63fee226dd679a65ccd54c999039f7c96d.1920x1080.jpg?t=1653758620",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1482490/ss_3d1159d65ff6b1677aa06e076311c772df8a1d7a.1920x1080.jpg?t=1653758620"
+ ],
+ "video": {
+  "steam_appid": 1482490
+ },
+ "music": "chill"
+}
