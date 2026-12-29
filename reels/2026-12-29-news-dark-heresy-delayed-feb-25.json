@@ -1,0 +1,43 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Gematsu (Dec 29, 2026 10:10 AM EST, Sal Romano): Warhammer 40,000: Dark Heresy delayed from January 28, 2027 to February 25, 2027 (Owlcat Games); PS5, Xbox Series, PC (Steam, Epic Games Store, GOG), Switch 2 at a later date; 'needs a little bit more time in the oven'; Founder's Packs on sale until Feb 4, founders' beta closes Feb 11",
+    "url": "gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027"
+   },
+   {
+    "name": "RPG Site (Dec 29, 2026, Mikhail Madnani): Dark Heresy delayed to February 25 (was January 28) on PC (Steam, GOG, Epic), PS5, Xbox Series X|S; Switch 2 date later; extra time for polish and fixes; Founder's Packs until Feb 4, beta closes Feb 11; quotes Owlcat's announcement in full",
+    "url": "rpgsite.net/news/22010-warhammer-40k-dark-heresy-release-date-delayed-ps5-xbox-series-pc-steam-gog-switch-2"
+   },
+   {
+    "name": "Push Square (Dec 29, 2026 15:30 UTC): Dark Heresy retreats from January to February 25, 2027; cites Owlcat Games' official X post",
+    "url": "pushsquare.com/news/2026/12/anticipated-warhammer-rpg-dark-heresy-retreats-from-january-release-date"
+   },
+   {
+    "name": "Owlcat Games official X post (Dec 29, 2026) announcing the delay",
+    "url": "x.com/OwlcatGames/status/2137927345893945753"
+   },
+   {
+    "name": "Steam store / appdetails API (app 3710600, checked Dec 29 08:38 PT): Warhammer 40,000: Dark Heresy, developer and publisher Owlcat Games, release date now 'Feb 25, 2027', party-based story-driven cRPG; photo = official store page key art (page_bg_raw)",
+    "url": "store.steampowered.com/app/3710600"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Delayed to Feb 25",
+  "tag": "Warhammer 40K: Dark Heresy",
+  "body": "Owlcat's Warhammer 40,000 cRPG Dark Heresy slips from January 28 to *February 25, 2027* on PC, PS5 and Xbox Series. The team wants more polish time, and the founders' beta closes February 11."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710600/9bb3ea4a5d814aa7780d5722b4ce16ecda528ce1/page_bg_raw.jpg?t=1798556536",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710600/cdccddcdb50955d35623a7ffeeb6df5a443b57d6/ss_cdccddcdb50955d35623a7ffeeb6df5a443b57d6.1920x1080.jpg?t=1798556536",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710600/323276c66871769f8b2e81dc129e7547ff5e9a30/ss_323276c66871769f8b2e81dc129e7547ff5e9a30.1920x1080.jpg?t=1798556536",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710600/8a4de106b383c0cb9baf9b07a590d129f63699f9/ss_8a4de106b383c0cb9baf9b07a590d129f63699f9.1920x1080.jpg?t=1798556536",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710600/cd2229a7ff133a38176eeec7db0272ad21269d7f/ss_cd2229a7ff133a38176eeec7db0272ad21269d7f.1920x1080.jpg?t=1798556536"
+ ],
+ "video": {
+  "steam_appid": 3710600,
+  "trailer": "Announcement trailer"
+ },
+ "music": "dark"
+}
