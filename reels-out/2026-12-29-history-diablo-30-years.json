@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-29-history-diablo-30-years",
+  "job": "reels/2026-12-29-history-diablo-30-years.json",
+  "status": "ok",
+  "generated_at": "2026-12-29T21:27:56Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Diablo® II: Resurrected™ – Reign of the Warlock - Gameplay Launch Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/2536520/1834865890/5b6b794cb4b26b1717a63650a37028d2d053cd05/1769459896/hls_264_master.m3u8?t=1771023560",
+  "rights": "official-trailer",
+  "picked_start": 26.0,
+  "video_source": "footage",
+  "credit": "Footage: Diablo II: Resurrected, Blizzard",
+  "music": "epic-1",
+  "music_vibe": "epic",
+  "file": "2026-12-29-history-diablo-30-years.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-29-history-diablo-30-years.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 34913445,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-29-history-diablo-30-years.jpg"
+}
