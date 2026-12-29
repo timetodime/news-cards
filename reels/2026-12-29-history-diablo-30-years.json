@@ -1,0 +1,60 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Blizzard (official, 2016)",
+    "url": "news.blizzard.com/en-gb/article/20409444 - 'December 31 marks the official twentieth anniversary of the original Diablo'"
+   },
+   {
+    "name": "Shacknews (David Craddock, Dec 31, 2021)",
+    "url": "shacknews.com/article/128154 - gold master finished midnight Dec 26, 1996, flown to Blizzard by Ken Williams; released Dec 31, 1996 in some regions, early Jan 1997 in others; Brevik: some got it Dec 30-31"
+   },
+   {
+    "name": "PC Gamer (Evan Lahti, Mar 21, 2016, GDC 2016 postmortem)",
+    "url": "pcgamer.com/the-moment-the-arpg-was-born - designed turn-based; Blizzard South wanted real-time; team vote; Brevik had it running 'in a few hours' on a Friday afternoon; turns happen 20 times a second"
+   },
+   {
+    "name": "PCGamesN (Brevik retrospective, 2016)",
+    "url": "pcgamesn.com/diablo-series/diablo-retrospective-with-david-brevik... - 'In a few hours I had it up and running'; team vote, extra milestone payment"
+   },
+   {
+    "name": "Digital Trends (Mar 21, 2016)",
+    "url": "digitaltrends.com/gaming/blizzards-diablo-was-originally-a-turn-based-rpg - Condor pitch was a turn-based RPG (GDC 2016)"
+   },
+   {
+    "name": "Blizzard News (Dec 2026)",
+    "url": "news.blizzard.com/en-us/article/24322562 - Darkening of Tristram returns in Diablo III: cultists Dec 31, Tristram portal Jan 3, ends Jan 31 (4 PM PST); 'Diablo's anniversary is right around the corner'"
+   },
+   {
+    "name": "Fextralife (Dec 28, 2026)",
+    "url": "fextralife.com/diablo-30th-anniversary-diablo-3-darkening-of-tristram - Diablo turns 30; event dates; notes Jan 3, 1997 as the other commonly cited date"
+   },
+   {
+    "name": "GOG (official store / API)",
+    "url": "gog.com/game/diablo - Diablo + Hellfire; photo = crop of the official GOG Galaxy background art (Diablo's face, original cover art), screenshots = official GOG screenshots"
+   },
+   {
+    "name": "Steam (official)",
+    "url": "store.steampowered.com/app/2536520 - Diablo II: Resurrected - Infernal Edition (Blizzard), 'Gameplay Launch Trailer' used as footage"
+   }
+  ]
+ },
+ "script": {
+  "headline": "30 YEARS THIS WEEK",
+  "tag": "Diablo (Blizzard, 1996)",
+  "body": "Blizzard marks Dec 31, 1996 as Diablo's official birthday. It was designed turn-based until David Brevik made it *real-time in a few hours*, and the click-and-loot action RPG was born."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-29-history-diablo-30-years.jpg",
+ "images": [
+  "https://images-3.gog-statics.com/5a0266b7ce9fb9b756141f1b6f2534a0c8c6f6907272134e376a60e02712bbb1.png",
+  "https://images-1.gog-statics.com/ff9ebd0247410bc8d256c0a16ebfc5ed4be9185d9dd83c623ef2a2bf94e6eb89.png",
+  "https://images-3.gog-statics.com/b4b3a217b2bbdf53637225de5836b85cf34551b20c1dca65424c3ed82ffca369.png",
+  "https://images-4.gog-statics.com/7e560bd70a5b07fd12caadaeb254671b85d4692d990b3bd54e988c7c9fc31329.png"
+ ],
+ "video": {
+  "steam_appid": 2536520,
+  "trailer": "Gameplay Launch Trailer",
+  "credit": "Footage: Diablo II: Resurrected, Blizzard"
+ },
+ "music": "epic"
+}
