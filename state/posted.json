@@ -2024,5 +2024,23 @@
    "facebook": "6b33e366131484acae0edebd",
    "tiktok": "6b33e367ee76f8b08e08fb2e"
   }
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-29-news-seiken-manifestia-5-years",
+  "game": "SEIKEN-MANIFESTIA (originally tekunodo Co., Ltd.; DMM browser game turned offline Steam release May 17, 2021; rights transferred May 2022 to Hikari Miwa, former representative, Steam developer/publisher 'hikarumiwa.'; Steam 1482490, Japanese only, $31.99, RTS); photo = official Steam library hero key art",
+  "angle": "First update in 5 years: Steam update 2026/12/29 08:30 JST (Dec 28 3:30 PM PT) adds Dairanto (大乱島) Episodes 1-6 (high-difficulty multi-party consecutive battles, unlock after N4-5) and 'Dairanto Boss Rush' (unlock by clearing Episodes 1-4 on the lowest difficulty), starting mana 0->3000, rewards and bug fixes; previous update Dec 26, 2021; company dissolved (sales suspended Mar 31, 2022) and the content was transferred to Hikari Miwa (sales resumed May 20, 2022). Verified: Steam news post + full Steam news history (GetNewsForApp), Steam appdetails, Console & PC Gaming (Dec 29). Left out of copy: DMM service shutdown Jul 10, 2020 and Camp-Fire crowdfunding (CPG only). Passed on: PlayStation privacy policy AI training (first reported Dec 28 ~6 AM PT, >24h, no game footage), GTA 6 hidden 'Reduce Vignetting' setting (dataminer only), FFT Ivalice Chronicles '2027 reveal' (vague), Nintendo Japan Switch 2 download ranking (Nintendo-only footage), Tarkov 61,531 Steam peak (Dec 27, Tarkov covered Dec 25), Slime Rancher 2 Switch 2 (date only in sidebar), Helldivers 2 2027 roadmap (Dec 22).",
+  "slot": "2026-12-29T13:00:00-08:00",
+  "video_source": "footage (Steam 1482490 'seimani_movie', start 0.0 s, looped because the trailer is short)",
+  "trailer": "seimani_movie (Steam 1482490, only trailer)",
+  "music": "chill (chill-2)",
+  "duration": 62.0,
+  "buffer": {
+   "instagram": "6b340ee62a68e87cc67e5959",
+   "facebook": "6b340ee62a68e87cc67e595b",
+   "tiktok": "6b340ee7ee76f8b08e1dda99"
+  }
  }
 ]
