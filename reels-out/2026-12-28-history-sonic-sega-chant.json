@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-28-history-sonic-sega-chant",
+  "job": "reels/2026-12-28-history-sonic-sega-chant.json",
+  "status": "ok",
+  "generated_at": "2026-12-29T00:19:47Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Announce ESRB",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/1794960/456380/55c5826afdbc3beee989ded43ae93dded70d30f4/1750736849/hls_264_master.m3u8?t=1650472152",
+  "rights": "official-trailer",
+  "picked_start": 16.5,
+  "video_source": "footage",
+  "credit": "Footage: Sonic Origins, SEGA",
+  "music": "fun-2",
+  "music_vibe": "fun",
+  "file": "2026-12-28-history-sonic-sega-chant.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-28-history-sonic-sega-chant.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 34366962,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-28-history-sonic-sega-chant.jpg"
+}
