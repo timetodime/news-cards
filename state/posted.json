@@ -1952,5 +1952,23 @@
    "facebook": "6b32d4bdbea32627000898bf",
    "tiktok": "6b32d4be9efd29bb473e4e8e"
   }
+ },
+ {
+  "date": "2026-12-28",
+  "kind": "history",
+  "format": "reel",
+  "slug": "2026-12-28-history-sonic-sega-chant",
+  "game": "Sonic the Hedgehog (Sonic Team / SEGA, Mega Drive/Genesis 1991); footage/art from Sonic Origins (Steam 1794960, Sonic Team / SEGA, Jun 22, 2022), photo = crop of the official Green Hill loop screenshot (reels/art)",
+  "angle": "Fun fact: the 'SEGA!' startup chant exists because a planned sound test (Sonic breakdancing to an animal band incl. the crocodile who became Vector) was cut for time; Yuji Naka used the freed ROM space for the chant from Sega's TV ads (about 1/8 of the cartridge per TCRF/GamesRadar). Verified: Wikipedia, GamesRadar making-of (Naka quote), GamesRadar cutting-room-floor, TCRF (cites Naka GameSpy 2005)",
+  "slot": "2026-12-28T18:00:00-08:00",
+  "video_source": "footage",
+  "trailer": "Announce ESRB (Sonic Origins)",
+  "music": "fun (fun-2)",
+  "duration": 62.0,
+  "buffer": {
+   "instagram": "6b32fd1f1d477da4c7542cbb",
+   "facebook": "6b32fd1f87798c4a5e66f06a",
+   "tiktok": "6b32fd20b998d6803b0d7d97"
+  }
  }
 ]
