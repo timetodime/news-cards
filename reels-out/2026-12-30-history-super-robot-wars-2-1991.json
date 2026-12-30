@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-30-history-super-robot-wars-2-1991",
+  "job": "reels/2026-12-30-history-super-robot-wars-2-1991.json",
+  "status": "ok",
+  "generated_at": "2026-12-30T21:36:05Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "SUPER ROBOT WARS Y - Announcement Trailer ",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/1909950/875587/742ef718f923307844d0bec35f66361642b9eb44/1750740862/hls_264_master.m3u8?t=1745372680",
+  "rights": "official-trailer",
+  "picked_start": 106.5,
+  "video_source": "footage",
+  "credit": "Footage: Super Robot Wars Y, Bandai Namco",
+  "music": "retro-1",
+  "music_vibe": "retro",
+  "file": "2026-12-30-history-super-robot-wars-2-1991.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-30-history-super-robot-wars-2-1991.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 23699681,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-30-history-super-robot-wars-2-1991.jpg"
+}
