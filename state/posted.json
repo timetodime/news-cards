@@ -2148,5 +2148,23 @@
    "facebook": "6b355ec82d966fc1e3caa459",
    "tiktok": "6b355ec8066df54c82ada08d"
   }
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "history",
+  "format": "reel",
+  "slug": "2026-12-30-history-super-robot-wars-2-1991",
+  "game": "2nd Super Robot Wars / Dai-2-ji Super Robot Taisen (Winkysoft / Banpresto, Famicom 1991); footage/art from SUPER ROBOT WARS Y (Steam 1909950, Bandai Namco, Aug 27, 2025), photo = crop of the official 2nd SRW Famicom box art from Famitsu's 35th-anniversary article (reels/art)",
+  "angle": "35th anniversary this week: Japan Famicom release Dec 29, 1991 (Famitsu 'today in game history' 2021/2023/2026, ja + en Wikipedia, Game Drive, RPGGamers; Wikipedia list/StrategyWiki say Dec 12 and Giant Bomb Dec 19, unsourced outliers). Card: first entry where Gundam, Mazinger and Getter pilots share one crossover story (GB original Apr 20, 1991 had only personified robots); Banpresto originals Cybaster and Granzon debut. Caption: 26 episodes, SRW Y 35th-anniversary expansion (Aug 2026), Super Robot Wars Z II: Ruination Remastered announced. Passed on: Toshinden (Jan 1 vs Jan 9, 1995 date conflict), Death Rally (Wikipedia list Dec 31, 1996 but MobyGames/Wikipedia article say Sep 1996), Mario & Luigi: Partners in Time (Dec 29, 2005 JP, no Steam trailer).",
+  "slot": "2026-12-30T15:00:00-08:00",
+  "video_source": "footage",
+  "trailer": "SUPER ROBOT WARS Y - Announcement Trailer (Steam 1909950), picked_start 106.5 s",
+  "music": "retro-1",
+  "duration": 62.0,
+  "buffer": {
+   "instagram": "6b357a2a1ce30ac4b72199e3",
+   "facebook": "6b357a2a2d966fc1e3d78569",
+   "tiktok": "6b357a2b2d966fc1e3d7857a"
+  }
  }
 ]
