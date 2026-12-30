@@ -1,0 +1,27 @@
+{
+ "story": {
+  "sources": [
+   {"name": "PlayStation Blog (Dec 30, 2026), cited by Screen Rant and KeenGamer: PlayStation Plus Monthly Games for January; official lineup banner 'Available from 01/05/2027 to 02/01/2027'", "url": "blog.playstation.com/2026/12/30"},
+   {"name": "GameSpot (Darryn Bonthuys, Dec 30, 2026, 8:50 AM PST): Ghost of Yotei Legends (PS5), Kena: Bridge of Spirits (PS5, PS4), Party Animals (PS5), Tails of Iron 2: Whiskers of Winter (PS5, PS4), Jan 5 to Feb 1, 2027; per Sony the PS Plus version of Legends is standalone and does not require or include the base game", "url": "gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027"},
+   {"name": "Screen Rant (Nicholas Becher, Dec 30, 2026): same four games, claimable Tuesday Jan 5 through Monday Feb 1", "url": "screenrant.com/playstation-plus-essential-free-games-january-2027"},
+   {"name": "KeenGamer (Ali Amir, Dec 30, 2026): same four games and platforms, Jan 5 for Essential/Extra/Premium; standalone multiplayer, not the full base game; December games claimable until Jan 4", "url": "keengamer.com/articles/news/ps-plus-january-2027-adds-ghost-of-yotei-legends-and-three-more-games"},
+   {"name": "TwistedVoxel (Greg Martin, Dec 30, 2026): same lineup, Jan 5 through Feb 1; Legends standalone, base game not included; 4 classes Samurai, Archer, Mercenary, Shinobi", "url": "twistedvoxel.com/playstation-plus-january-games-ghost-of-yotei-legends"},
+   {"name": "playstation.com Ghost of Yotei Legends page (official key art, crop in reels/art; Story 2 players / 12 missions, Survival and Incursion up to 4 players)", "url": "playstation.com/games/ghost-of-yotei/legends"},
+   {"name": "Steam store: Kena: Bridge of Spirits (app 1954200, Ember Lab) official trailer for the footage", "url": "store.steampowered.com/app/1954200"}
+  ]
+ },
+ "script": {
+  "headline": "4 games on Jan 5",
+  "tag": "PlayStation Plus",
+  "body": "PlayStation Plus January games unlock *Jan 5*: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals and Tails of Iron 2. Legends is the standalone co-op mode, not the full game. Claim by Feb 1."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-30-news-ps-plus-january-2027.jpg",
+ "images": [
+  "https://gmedia.playstation.com/is/image/SIEPDC/ghost-of-yotei-legends-mode-screenshot-10-en-27feb26?$1600px$",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1954200/ss_52e16ae68eadf382538cdaaa876f58f0e2e9c757.1920x1080.jpg?t=1772142684",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260320/ss_18fa4ea184c84befeef65bc4518aa26f4084c6c0.1920x1080.jpg?t=1798001339",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2473480/ss_af48425861768564367c4eed9b72d5323491880e.1920x1080.jpg?t=1787324420"
+ ],
+ "video": {"steam_appid": 1954200},
+ "music": "fun"
+}
