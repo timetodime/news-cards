@@ -1,0 +1,48 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "VICE (Dec 30, 2026, 14:34 UTC): 'January 13 is a Huge Day for Zenless Zone Zero' - Version 3.5 'In Our Times' officially arrives Jan 13; new S-Rank Agents Cecilia (Wind, Support) and Hugie Hermond (Ice, Rupture); Gilded Carrot Day + Roscaelifer completion anniversary; '6.6 Billion: Speed Rush' shared Polychrome prize pool; 'Ridu Fashion Project' free outfit vote, winning outfit gifted to all Proxies",
+    "url": "vice.com/en/article/january-13-is-a-huge-day-for-zenless-zone-zero"
+   },
+   {
+    "name": "SpazioGames (Dec 30, 2026, 14:00 CET, Marcello Paolillo): version 3.5 'In Our Times' on Jan 13, 2027; Cecilia (Support, Wind) and Hugie (Rupture, Ice); free outfit vote for all Proxies",
+    "url": "spaziogames.it/notizie/zenless-zone-zero-la-versione-35-ha-una-data-e-porta-due-nuovi-agenti"
+   },
+   {
+    "name": "OneDigital (Dec 30, 2026, 13:54 UTC): 3.5 In Our Times on Jan 13, 2027 (UTC+8), exact Americas time unannounced; same agents and free outfit vote",
+    "url": "onedigital.mx/2026/12/30/zenless-zone-zero-3-5-in-our-times-13-enero-2027"
+   },
+   {
+    "name": "Beebom (Dec 30, 2026): 3.5 livestream 'just concluded'; livestream code WITHCECILIA = 300 Polychromes + extras",
+    "url": "beebom.com/zenless-zone-zero-3-5-livestream-codes"
+   },
+   {
+    "name": "Official ZZZ Steam announcement art (clan image 46096005, 'Version 3.5 Special Program', Dec 30 19:30 UTC+8) - photo is a crop of it (reels/art)",
+    "url": "clan.fastly.steamstatic.com/images/46096005/89405bf269388679d5ce318bdc5a8245ff674a42.png"
+   },
+   {
+    "name": "Steam store (app 4162040, Zenless Zone Zero, COGNOSPHERE / HoYoverse, free to play, Steam release Jun 16, 2026)",
+    "url": "store.steampowered.com/app/4162040"
+   }
+  ]
+ },
+ "script": {
+  "headline": "2 new S-Ranks",
+  "tag": "Zenless Zone Zero",
+  "body": "Zenless Zone Zero 3.5, In Our Times, lands *January 13* with two new S-Rank Agents: Cecilia (Wind Support) and Hugie (Ice Rupture). Players also vote on a free outfit that everyone gets."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-30-news-zzz-3-5-jan-13.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/9528b2f82d6867c0136f08bfe5da8d0c3ecb39d4/ss_9528b2f82d6867c0136f08bfe5da8d0c3ecb39d4.1920x1080.jpg?t=1797493626",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/3df88f9c300cc1f74b607f63503086ca712ff9bd/ss_3df88f9c300cc1f74b607f63503086ca712ff9bd.1920x1080.jpg?t=1797493626",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/07cb47b43b90eed721ceefa922dc11f47dad4aec/ss_07cb47b43b90eed721ceefa922dc11f47dad4aec.1920x1080.jpg?t=1797493626",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/07eb134117ff8d3d2dbea488bbdb759398409900/ss_07eb134117ff8d3d2dbea488bbdb759398409900.1920x1080.jpg?t=1797493626"
+ ],
+ "video": {
+  "steam_appid": 4162040,
+  "trailer": "Steam Launch Trailer",
+  "credit": "Footage: HoYoverse"
+ },
+ "music": "hype"
+}
