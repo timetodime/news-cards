@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-29-history-celeste-4-days",
+  "job": "reels/2026-12-29-history-celeste-4-days.json",
+  "status": "ok",
+  "generated_at": "2026-12-30T00:24:08Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Launch",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/504230/143846/608cb7d60c10278f3107baf57a528e483a7cbc7b/1750539057/hls_264_master.m3u8?t=1516898311",
+  "rights": "official-trailer",
+  "picked_start": 11.5,
+  "video_source": "footage",
+  "credit": "Footage: Celeste, Maddy Makes Games",
+  "music": "fun-2",
+  "music_vibe": "fun",
+  "file": "2026-12-29-history-celeste-4-days.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-29-history-celeste-4-days.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 23133374,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-29-history-celeste-4-days.jpg"
+}
