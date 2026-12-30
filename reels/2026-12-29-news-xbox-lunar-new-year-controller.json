@@ -1,0 +1,24 @@
+{
+ "story": {
+  "sources": [
+   {"name": "Xbox Wire (Dec 29, 2026): 'Xbox Wireless Controller - Lunar New Year Special Edition' announced; fourth and final Breaker Series controller; $79.99 MSRP; worldwide launch January 26, 2027; preorders open next week via Microsoft Store and retailers (cited and linked by Game Rant and FullCleared)", "url": "news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller"},
+   {"name": "Pure Xbox (Dec 29, 2026 17:45 UTC, Craig Reid): red with metallic gold flecks, metallic gold D-pad, textured triggers/bumpers, deep red knurled grips; fourth and final Breaker colourway after Heart Breaker, Ice Breaker, Storm Breaker; $79.99 / GBP 74.99; January 26, 2027; preorders next week", "url": "purexbox.com/news/2026/12/xbox-unveils-lunar-new-year-special-edition-controller"},
+   {"name": "Game Rant (Dec 29, 2026 3:05 PM EST, James Ratcliff): starting MSRP $79.99, full worldwide launch January 26, preorders first full week of January 2027; red and metallic gold design", "url": "gamerant.com/xbox-reveals-brand-new-controller-2027"},
+   {"name": "FullCleared (Dec 29, 2026 9:52 AM PT, Jason Siu): $79.99, January 26, 2027, preorders next week through the Microsoft Store per Xbox Wire; Breaker Series launched September 2025", "url": "fullcleared.com/news/xboxs-lunar-new-year-controller-arrives-january-26"}
+  ]
+ },
+ "script": {
+  "headline": "The final Breaker",
+  "tag": "Xbox Wireless Controller",
+  "body": "Xbox just revealed its Lunar New Year Special Edition controller, the fourth and final Breaker Series pad: red with gold flecks and a metallic gold D-pad. It costs *$79.99* and launches January 26, with preorders next week."
+ },
+ "photo": "https://images.purexbox.com/bd853f6418269/xbox-unveils-lunar-new-year-special-edition-controller-1.large.jpg",
+ "images": [
+  "https://images.purexbox.com/9b3188b09c781/xbox-unveils-lunar-new-year-special-edition-controller-2.large.jpg",
+  "https://images.purexbox.com/2737991f3bbd8/xbox-unveils-lunar-new-year-special-edition-controller-3.large.jpg",
+  "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/xbox-reveals-brand-new-controller-for-2027-7295d48667c366a325ba056812917f8c.jpg",
+  "https://media.fullcleared.com/2026/12/29175133/xboxs-lunar-new-year-controller-arrives-january-26-1536x864.jpg"
+ ],
+ "video": {"url": "https://www.youtube.com/watch?v=rQSttYjVq0U", "rights": "official-trailer"},
+ "music": "chill"
+}
