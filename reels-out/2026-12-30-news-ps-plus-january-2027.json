@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-30-news-ps-plus-january-2027",
+  "job": "reels/2026-12-30-news-ps-plus-january-2027.json",
+  "status": "ok",
+  "generated_at": "2026-12-30T19:39:53Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Kena Spirit Guide Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/1954200/488266/f058b635fdde205f5c62eb39d27ec77cbe22b011/1750742566/hls_264_master.m3u8?t=1660913901",
+  "rights": "official-trailer",
+  "picked_start": 67.5,
+  "video_source": "footage",
+  "credit": "Footage: Ember Lab",
+  "music": "fun-1",
+  "music_vibe": "fun",
+  "file": "2026-12-30-news-ps-plus-january-2027.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-30-news-ps-plus-january-2027.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 27643920,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-30-news-ps-plus-january-2027.jpg"
+}
