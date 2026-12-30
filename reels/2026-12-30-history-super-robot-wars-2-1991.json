@@ -1,0 +1,48 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Famitsu (today in game history)",
+    "url": "famitsu.com/article/202612/98078 (Dec 29, 2026, '35th anniversary') + famitsu.com/news/202312/29329360.html + famitsu.com/news/202112/29245736.html - 2nd Super Robot Wars, Famicom, Banpresto, released 1991-12-29; sequel to the Game Boy original (Apr 20, 1991); pilots appear separately from their robots for the first time, enabling cross-series crossover story; adventure segments; Gundam, Mazinger Z, Great Mazinger, Getter Robo (G); Grendizer series debut; game-original Cybaster debut; called the series' 'second origin'; GB remake 2nd SRW G Jun 30, 1995"
+   },
+   {
+    "name": "Wikipedia (ja)",
+    "url": "ja.wikipedia.org/wiki/第2次スーパーロボット大戦 - Famicom, Japan, Dec 29, 1991; developer Winkysoft, publisher Banpresto; first entry with pilots, story unrelated to the first game, 26 episodes with no branches; Banpresto originals Masaki Ando / Cybaster and rival Shu Shirakawa / Granzon; 180,000 shipped"
+   },
+   {
+    "name": "Wikipedia (en)",
+    "url": "en.wikipedia.org/wiki/2nd_Super_Robot_Wars - Famicom (Japan) Dec 29, 1991; Winkysoft / Banpresto; first in the canon with a real story and intermissions; pilots from each robot's series appear (first game had only robots); 'Banpresto Originals'"
+   },
+   {
+    "name": "Game Drive (gamedrive.jp)",
+    "url": "gamedrive.jp/news/1618649360 - '12月29日のレトロゲーム': FC 2nd Super Robot Wars, Dec 29, 1991, Banpresto; pilots gather and build a story; 26 episodes, no route branches; first series appearance of Cybaster and Granzon"
+   },
+   {
+    "name": "RPG Site / Inven Global (Aug 2026)",
+    "url": "rpgsite.net/news/21020-super-robot-wars-z-ii-ruination-remastered-in-works + invenglobal.com/articles/24376 - SRW 35th anniversary (Aug 1, 2026): SRW Y Anniversary Expansion Pack, Super Robot Wars Z II: Ruination Remastered announced"
+   },
+   {
+    "name": "Steam (official)",
+    "url": "store.steampowered.com/app/1909950 - SUPER ROBOT WARS Y (Bandai Namco Entertainment, Aug 27, 2025). Footage = its official Steam 'Announcement Trailer'; stills = official Steam screenshots. Photo = crop of the official 2nd Super Robot Wars Famicom box art (c) Banpresto 1991, from Famitsu's anniversary article, hosted in reels/art"
+   }
+  ]
+ },
+ "script": {
+  "headline": "35 YEARS AGO",
+  "tag": "2nd Super Robot Wars",
+  "body": "On *Dec 29, 1991*, Banpresto released 2nd Super Robot Wars on Famicom in Japan. For the first time, Gundam, Mazinger and Getter pilots shared one crossover story, and original mechs Cybaster and Granzon debuted."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-30-history-super-robot-wars-2-1991.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1909950/d0812735e9230fac0041c6991039fa8cc8075e7d/ss_d0812735e9230fac0041c6991039fa8cc8075e7d.1920x1080.jpg?t=1788165639",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1909950/d1f4a6ccd3233f7a4359806d16eebac08d0e644b/ss_d1f4a6ccd3233f7a4359806d16eebac08d0e644b.1920x1080.jpg?t=1788165639",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1909950/26497b7fb078e3e4a76aa33a27d48b23ef3b4834/ss_26497b7fb078e3e4a76aa33a27d48b23ef3b4834.1920x1080.jpg?t=1788165639",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1909950/1b6ee9af566a80533292f1fdf590e0f779928f0b/ss_1b6ee9af566a80533292f1fdf590e0f779928f0b.1920x1080.jpg?t=1788165639"
+ ],
+ "video": {
+  "steam_appid": 1909950,
+  "trailer": "Announcement",
+  "credit": "Footage: Super Robot Wars Y, Bandai Namco"
+ },
+ "music": "retro"
+}
