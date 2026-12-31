@@ -1,0 +1,44 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Beebom (Sagnik Adhikary, Dec 30, 2026): Marvel Rivals Dec 31 patch, Times Square New Year's Ball Drop Dec 31 8 PM to Jan 1 1 AM ET; New Year 2027 title for visiting Times Square Jan 1 00:00 to Jan 3 00:00 ET, sent by in-game mail; update live Dec 31 09:00 UTC, no downtime",
+    "url": "beebom.com/marvel-rivals-december-31-patch-notes"
+   },
+   {
+    "name": "ComicBook.com (Logan Moore, Dec 31, 2026): same ceremony times (EST) and title window; Festive Throwback extended to Jan 15, 2027 02:00 UTC",
+    "url": "comicbook.com/gaming/news/marvel-rivals-update-december-31-patch-notes"
+   },
+   {
+    "name": "TalkEsport (Dec 30, 2026): Version 20261231, ball drop in the Times Square social hub 01:00-06:00 UTC Jan 1; title Jan 1 05:00 to Jan 3 05:00 UTC; links official patch notes marvelrivals.com/gameupdate/20261230/41548_1324545.html",
+    "url": "talkesport.com/marvel-rivals/marvel-rivals-december-31-patch-notes"
+   },
+   {
+    "name": "esports.gg (Amy Chen, Dec 30, 2026): Version 20261231 fixes, new store items from Jan 1 02:00 UTC (Phoenix Black Queen bundle), Festive Throwback extended",
+    "url": "esports.gg/news/marvel-rivals/marvel-rivals-patch-notes-december-31-2026"
+   },
+   {
+    "name": "Photo = left crop of the official Steam screenshot of the Times Square hub (app 2767030, reels/art), clear of the screenshot's own 'Rivals' Day 2026' overlay text; stills = official Steam screenshots",
+    "url": "store.steampowered.com/app/2767030"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Ball drop tonight",
+  "tag": "Marvel Rivals",
+  "body": "Marvel Rivals is throwing a New Year's Eve ball drop in its Times Square hub tonight, 8 PM to 1 AM ET. Drop into Times Square between midnight Jan 1 and midnight Jan 3 ET to get a free *New Year 2027* title by mail."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-31-news-marvel-rivals-ball-drop.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/9b190e394d86e797c183c0e3972717f1c7e6e1ad/ss_9b190e394d86e797c183c0e3972717f1c7e6e1ad.1920x1080.jpg?t=1798612553",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/896a2342ddb3515f291f88adf991f77f1f484663/ss_896a2342ddb3515f291f88adf991f77f1f484663.1920x1080.jpg?t=1798612553",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/18825994ebe8d92f0700bcd1ecc118f48b4fc6a6/ss_18825994ebe8d92f0700bcd1ecc118f48b4fc6a6.1920x1080.jpg?t=1798612553",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/60dea19cbd15c2d994c9d523e0947b9bb6e73d89/ss_60dea19cbd15c2d994c9d523e0947b9bb6e73d89.1920x1080.jpg?t=1798612553"
+ ],
+ "video": {
+  "steam_appid": 2767030,
+  "trailer": "2nd Anniversary Celebration",
+  "credit": "Footage: NetEase Games"
+ },
+ "music": "fun"
+}
