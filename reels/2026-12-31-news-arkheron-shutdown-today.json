@@ -1,0 +1,52 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Steam store page, Arkheron (app 3333850, Bonfire Studios, Early Access Nov 27, 2026): official notice 'Arkheron is shutting down on December 31st, 2026. Until then, Arkheron is free to download and play.'",
+    "url": "store.steampowered.com/app/3333850"
+   },
+   {
+    "name": "Game Developer (Imran Khan, Dec 8, 2026): Rob Pardo's Bonfire Studios announces shutdown 11 days after Arkheron's Nov 27 Early Access launch; servers wound down by Dec 31; refunds; Steam, Game Pass, PS5",
+    "url": "gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch"
+   },
+   {
+    "name": "Dexerto (Joe Pring, Dec 8, 2026): studio founded 2016 by ex-Blizzard CCO Rob Pardo, raised $80M+; funding ran out; full refunds for the game and add-on content; all modes free until shutdown; Steam, PS5, Xbox Series X|S",
+    "url": "dexerto.com/gaming/battle-royale-game-from-ex-blizzard-devs-shutting-down-just-35-days-after-launch-3434863"
+   },
+   {
+    "name": "TrueAchievements (Sean Carey, Dec 8, 2026): servers close Dec 31, 2026; full refunds for Arkheron and its additional content; launched in Game Pass via Game Preview",
+    "url": "trueachievements.com/news/arkheron-server-closure"
+   },
+   {
+    "name": "esports.gg (Dec 8, 2026): final update Dec 9 (Derus and Horizon, all cosmetics free), every mode free until servers close Dec 31, refunds being worked out with Steam, PlayStation and Xbox",
+    "url": "esports.gg/news/arkheron-final-update-server-shutdown"
+   },
+   {
+    "name": "Screen Rant (Dec 26, 2026): Arkheron (Game Preview) among the games leaving Xbox Game Pass on Dec 31 because Bonfire Studios is closing",
+    "url": "screenrant.com/xbox-game-pass-games-leaving-december-31-2026"
+   },
+   {
+    "name": "Photo = centre crop of the official Steam library hero art (app 3333850, reels/art); stills = official Steam screenshots",
+    "url": "shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/library_hero.jpg"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Shuts down today",
+  "tag": "Arkheron",
+  "body": "Arkheron, the team PvP game from ex-Blizzard CCO Rob Pardo's Bonfire Studios, goes offline *today*, barely a month after its Nov 27 Early Access launch. The studio is closing too and promises full refunds."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-31-news-arkheron-shutdown-today.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/429efecf880539f588dad4fc0363709da61eef8c/ss_429efecf880539f588dad4fc0363709da61eef8c.1920x1080.jpg?t=1796697311",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/c3669a7770e576344d96ca1828a851a66ff44590/ss_c3669a7770e576344d96ca1828a851a66ff44590.1920x1080.jpg?t=1796697311",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/ee02ed4c0ba558e08a61edde8dd33e91f8f3d601/ss_ee02ed4c0ba558e08a61edde8dd33e91f8f3d601.1920x1080.jpg?t=1796697311",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/fa2b6a2d0123e7a14d86690a23b4ca6b1de78d63/ss_fa2b6a2d0123e7a14d86690a23b4ca6b1de78d63.1920x1080.jpg?t=1796697311"
+ ],
+ "video": {
+  "steam_appid": 3333850,
+  "trailer": "Official Reveal Trailer",
+  "credit": "Footage: Bonfire Studios"
+ },
+ "music": "dark"
+}
