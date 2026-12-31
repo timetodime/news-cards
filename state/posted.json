@@ -2166,5 +2166,23 @@
    "facebook": "6b357a2a2d966fc1e3d78569",
    "tiktok": "6b357a2b2d966fc1e3d7857a"
   }
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "history",
+  "format": "reel",
+  "slug": "2026-12-30-history-halo-was-an-rts",
+  "game": "Halo: Combat Evolved (Bungie; Microsoft Game Studios, Xbox Nov 15, 2001); footage/art from Halo: Campaign Evolved (Steam 2806050, Halo Studios / Xbox Game Studios, Jul 28, 2026), photo = right-side crop of the official Steam library hero art (Master Chief + ring, reels/art), stills = official Steam screenshots",
+  "angle": "Fun fact: Halo began in 1997 as a real-time strategy game on Bungie's Myth engine (side project 'Armor'), became a third-person shooter that Steve Jobs unveiled at Macworld (July 21, 1999) for Mac and PC, went first-person after Microsoft announced its Bungie acquisition (June 19, 2000) and launched with the Xbox (Nov 15, 2001). Verified: Wikipedia, GamesRadar+/Edge making-of (Marcus Lehto quote), PC Gamer, Halopedia, GamesRadar+ 2025 (Lehto). Caption: Halo: Campaign Evolved remake out since Jul 28, 2026 (Gematsu/Xbox Wire). Evening run, type B, hook 'IT WAS AN RTS'. Halo was in news Dec 14 and Dec 19 (11+ days ago); left for later on Dec 29. Still unused: Assassin's Creed from Prince of Persia, Goat Simulator jam prototype, GTA police-AI bug, God of War (2018) one-shot camera, Among Us 2018 flop to 2020 hit.",
+  "slot": "2026-12-30T18:00:00-08:00",
+  "video_source": "footage (Steam 2806050 'Available Now', auto start 31.5 s)",
+  "trailer": "Halo: Campaign Evolved - Available Now (Steam 2806050)",
+  "music": "epic (epic-1)",
+  "duration": 62.0,
+  "buffer": {
+   "instagram": "6b35a1c02d966fc1e3e883ec",
+   "facebook": "6b35a1c10ddb17bb3e26d9c9",
+   "tiktok": "6b35a1c12d966fc1e3e88403"
+  }
  }
 ]
