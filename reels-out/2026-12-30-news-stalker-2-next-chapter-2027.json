@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-30-news-stalker-2-next-chapter-2027",
+  "job": "reels/2026-12-30-news-stalker-2-next-chapter-2027.json",
+  "status": "ok",
+  "generated_at": "2026-12-31T03:03:12Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "S.T.A.L.K.E.R.2: Cost of Hope & 2.0 Update — Accolades Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/1643320/660577322/19dcb9b32cdb9cf62d51cd34e0b79e8cc43bb987/1790240404/hls_264_master.m3u8?t=1790259591",
+  "rights": "official-trailer",
+  "picked_start": 12.638000000000005,
+  "video_source": "footage",
+  "credit": "Footage: GSC Game World",
+  "music": "dark-2",
+  "music_vibe": "dark",
+  "file": "2026-12-30-news-stalker-2-next-chapter-2027.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-30-news-stalker-2-next-chapter-2027.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 26276641,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-30-news-stalker-2-next-chapter-2027.jpg"
+}
