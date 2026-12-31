@@ -1,0 +1,40 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Gematsu (Sal Romano, Dec 17, 2026): Touhou Niku Danmaku announced for PC by Areazero; download cards 2,000 yen at Comiket 109 Dec 30, digital release via Areazero BOOTH store Dec 31; free edition with Reimu or Marisa + Story Mode episode 1; 8 fighters; battle mode 2-4 players online; 10 languages",
+    "url": "gematsu.com/2026/12/touhou-project-fighting-game-touhou-niku-danmaku-announced-for-pc"
+   },
+   {
+    "name": "AUTOMATON WEST (Rowan Dante Troyer, Dec 18, 2026): AREA-ZERO (Valkyrie of Phantasm) 3D fighter with ripped Touhou characters, Windows PC via Booth on Dec 31; free version 2 characters, full version 2,000 JPY with 8 fighters, 4-player online free-for-alls, Survival Mode; browser version for Android/iOS included",
+    "url": "automaton-media.com/en/news/touhou-niku-danmaku-a-3d-fighting-game-featuring-ripped-touhou-characters-is-coming-to-pc-on-december-31"
+   },
+   {
+    "name": "Infobae Malditos Nerds (Dec 21, 2026): digital release Dec 31 on BOOTH for Windows PC, physical card Dec 30 at Comic Market 109; 2,000 yen; free version Reimu + Marisa, unlimited online, episode 1 of 7; rooms of 8 (4 fight, 4 spectate)",
+    "url": "infobae.com/malditos-nerds/2026/12/21/touhou-niku-danmaku-llegara-a-pc-con-peleas-musculosas-para-cuatro-jugadores"
+   },
+   {
+    "name": "Developer page: area-zero.net/product/ndm/en.html (official, not fetchable from here); photo + stills = official screenshots as hosted in Gematsu's Dec 17, 2026 gallery",
+    "url": "area-zero.net/product/ndm/en.html"
+   }
+  ]
+ },
+ "script": {
+  "headline": "8 ripped fighters",
+  "tag": "Touhou Niku Danmaku",
+  "body": "Touhou Niku Danmaku, the fighting game where the Touhou cast got absolutely shredded, launches *today* on PC via BOOTH. The free version has Reimu and Marisa plus 2-4 player online fights; the full 8-fighter game is 2,000 yen."
+ },
+ "photo": "https://www.gematsu.com/wp-content/uploads/2026/12/Touhou-Niku-Danmaku_2026_12-17-26_001.jpg",
+ "images": [
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Touhou-Niku-Danmaku_2026_12-17-26_006.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Touhou-Niku-Danmaku_2026_12-17-26_008.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Touhou-Niku-Danmaku_2026_12-17-26_007.jpg",
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Touhou-Niku-Danmaku_2026_12-17-26_004.jpg"
+ ],
+ "video": {
+  "url": "https://www.youtube.com/watch?v=cDO1EX9WPzc",
+  "rights": "official-trailer",
+  "credit": "Footage: AREA-ZERO"
+ },
+ "music": "fun"
+}
