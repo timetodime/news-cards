@@ -1,0 +1,30 @@
+{
+  "slug": "2026-12-31-news-marvel-rivals-ball-drop",
+  "job": "reels/2026-12-31-news-marvel-rivals-ball-drop.json",
+  "status": "ok",
+  "generated_at": "2026-12-31T16:42:36Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "2nd Anniversary Celebration Trailer | Two Years of Marvel Rivals",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/2767030/597643665/142c762c7e15991de701408ea94cca405649ae1c/1795075257/hls_264_master.m3u8?t=1795078805",
+  "rights": "official-trailer",
+  "picked_start": 0.0,
+  "footage_looped": true,
+  "video_source": "footage",
+  "credit": "Footage: NetEase Games",
+  "music": "fun-2",
+  "music_vibe": "fun",
+  "file": "2026-12-31-news-marvel-rivals-ball-drop.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2026-12-31-news-marvel-rivals-ball-drop.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 21158793,
+  "has_audio": true,
+  "preview": "reels-out/2026-12-31-news-marvel-rivals-ball-drop.jpg"
+}
