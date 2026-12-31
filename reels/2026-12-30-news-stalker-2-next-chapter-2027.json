@@ -1,0 +1,25 @@
+{
+ "story": {
+  "sources": [
+   {"name": "GSC Game World, official Steam announcement 'Happy New Year & a New Teaser from GSC Game World!' (Dec 30, 2026, 13:01 UTC): 'a glimpse of the next chapter for S.T.A.L.K.E.R. 2', YouTube teaser eOLl4i7ljXE", "url": "store.steampowered.com/news/app/1643320"},
+   {"name": "Insider Gaming (Grant Taylor-Hill, Dec 30, 2026, 13:00 UTC): 5-minute teaser 'Make a Wish', Monolith focus, 2027 window, second expansion highly likely, follows Cost of Hope (Aug 20)", "url": "insider-gaming.com/stalker-2-dlc-trailer-uploaded-gsc-game-world"},
+   {"name": "Pure Xbox (Craig Reid, Dec 30, 2026): 'next chapter' coming in 2027, ~5-minute teaser, 'Monolith, hear my words', same New Year tradition as the Cost of Hope tease", "url": "purexbox.com/news/2026/12/stalker-2-team-shares-a-glimpse-of-the-next-chapter-coming-in-2027"},
+   {"name": "TheGamer (Steven Garrard, Dec 30, 2026, 7:10 PM EST): second DLC teaser, ~5 minutes, campfire of human bones, 2027, fans guess Avanhard Stadium in Pripyat (speculation)", "url": "thegamer.com/stalker-2-official-dlc-trailer-announcement-theories"},
+   {"name": "Steam store: S.T.A.L.K.E.R. 2: Cost of Hope (app 3765020) released Aug 20, 2026; base game app 1643320 trailer for the footage; photo = crop of the official 'Make a Wish' teaser thumbnail (GSC Game World, reels/art)", "url": "store.steampowered.com/app/3765020"}
+  ]
+ },
+ "script": {
+  "headline": "Next chapter in 2027",
+  "tag": "S.T.A.L.K.E.R. 2",
+  "body": "GSC just dropped a 5-minute teaser called *Make a Wish*: Monolith fighters praying around a campfire of bones. It's billed as the next chapter for S.T.A.L.K.E.R. 2, likely expansion #2 after Cost of Hope, due in 2027."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-30-news-stalker-2-next-chapter-2027.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/54b6c2abef1f91cdcfae36dc707da28034ee239d/ss_54b6c2abef1f91cdcfae36dc707da28034ee239d.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/17db0dd4dd94dc4ae9a6cf142f6ec75365ad42d5/ss_17db0dd4dd94dc4ae9a6cf142f6ec75365ad42d5.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/343b6833c0c0e565c92db8d73a4863ceece7d450/ss_343b6833c0c0e565c92db8d73a4863ceece7d450.1920x1080.jpg",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/f3c2e3184bce5e28d930f4a02df37065c4094d1a/ss_f3c2e3184bce5e28d930f4a02df37065c4094d1a.1920x1080.jpg"
+ ],
+ "video": {"steam_appid": 1643320, "trailer": "Accolades", "credit": "Footage: GSC Game World"},
+ "music": "dark"
+}
