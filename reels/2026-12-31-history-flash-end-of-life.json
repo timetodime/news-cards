@@ -1,0 +1,44 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Adobe (official)",
+    "url": "adobe.com/flashplayer - 'Adobe stopped supporting Flash Player beginning December 31, 2020 (EOL Date), as previously announced in July 2017'; Flash content blocked from running in Flash Player beginning January 12, 2021"
+   },
+   {
+    "name": "Engadget",
+    "url": "engadget.com/farmville-shutting-down-today-143443993.html (Jon Fingas, Dec 31, 2020) - last day to play the original FarmVille; Flash end of support is the reason; in-app purchases off since Nov 17"
+   },
+   {
+    "name": "TheWrap",
+    "url": "thewrap.com/farmville-shut-down-december-2020 (Samson Amore, Sep 28, 2020) - Zynga: FarmVille 'will shut down completely before the New Year on Dec. 31'; launched 2009; Facebook removing Flash games after Dec 31; top Facebook game by DAU Aug 2009 - Dec 2010"
+   },
+   {
+    "name": "Wikipedia (Bloons)",
+    "url": "en.wikipedia.org/wiki/Bloons - first Bloons released March 27, 2007 as a browser game by brothers Stephen and Chris Harris (Ninja Kiwi); older Bloons games use Adobe Flash Player and are preserved in the Ninja Kiwi Archive"
+   },
+   {
+    "name": "Steam (official)",
+    "url": "store.steampowered.com/app/1275350 - Ninja Kiwi Archive (Ninja Kiwi, Jul 8, 2020, free): 60+ Ninja Kiwi Flash games incl. the precursors to Bloons TD 6 and Flash versions of Bloons TD 5, preserved because browsers dropped Flash. Photo = brightened crop of its official Steam library hero art (reels/art). Footage = official Steam trailer of Bloons TD 6 (app 960090, Ninja Kiwi, Steam Dec 17, 2018); stills = official BTD6 Steam screenshots"
+   }
+  ]
+ },
+ "script": {
+  "headline": "6 YEARS AGO TODAY",
+  "tag": "Adobe Flash games",
+  "body": "On *Dec 31, 2020*, Adobe ended support for Flash Player, the plug-in behind a generation of browser games. The original FarmVille on Facebook shut down the same day, while Flash-era hits like Bloons live on in Bloons TD 6."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-31-history-flash-end-of-life.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960090/ss_a20e85177d96408281e0672927f8e9137c1f423a.1920x1080.jpg?t=1782123772",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960090/ss_c8525f327db944b0c0b9cedeeeca15c5c55797a2.1920x1080.jpg?t=1782123772",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960090/ss_4134980ce3fd32fa19b0cb9bc0ecd25674a92a90.1920x1080.jpg?t=1782123772",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960090/ss_4267806278ff810e3dd04a63b732b1b89019d57d.1920x1080.jpg?t=1782123772"
+ ],
+ "video": {
+  "steam_appid": 960090,
+  "trailer": "Preview",
+  "credit": "Footage: Bloons TD 6, Ninja Kiwi"
+ },
+ "music": "retro"
+}
