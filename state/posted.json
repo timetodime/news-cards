@@ -2238,5 +2238,23 @@
    "facebook": "6b36869f897ea290662a8268",
    "tiktok": "6b3686a05871fb99d5f5d099"
   }
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2026-12-31-news-touhou-niku-danmaku-launch",
+  "game": "Touhou Niku Danmaku (AREA-ZERO / Area-0.0, Zukky; Touhou Project doujin 2.5D two-lane fighting game; Windows PC via the Areazero BOOTH store, not on Steam); photo = official Muscle Reimu story-art screenshot, stills = official gameplay screenshots (Gematsu Dec 17, 2026 gallery)",
+  "angle": "Launch day: digital release on BOOTH Dec 31, 2026 (download cards sold at Comic Market 109, Dec 30). Free version: Muscle Reimu + Muscle Marisa, Story Mode episode 1, unlimited online battles; full version 2,000 yen: 8 fighters (Reimu, Marisa, Cirno, Meiling, Sakuya, Youmu, Yuyuko, Suika), 7 story chapters ('Muscle Incident'), Survival Mode; battles 2-4 players online (rooms of 8, 4 spectate), story 1-2 players; 10 languages. Verified: Gematsu (Sal Romano, Dec 17), AUTOMATON WEST (Rowan Dante Troyer, Dec 18), Infobae (Dec 21); dev page area-zero.net not fetchable. Release itself going live not independently confirmed (dates from pre-launch coverage). Hook '8 RIPPED FIGHTERS'.",
+  "slot": "2026-12-31T13:00:00-08:00",
+  "video_source": "stills (YouTube official trailer cDO1EX9WPzc blocked: 'Sign in to confirm you're not a bot'; game has no Steam page)",
+  "trailer": "none rendered (attempted official launch trailer youtube.com/watch?v=cDO1EX9WPzc, credit Footage: AREA-ZERO)",
+  "music": "fun (fun-1)",
+  "duration": 62.0,
+  "buffer": {
+   "instagram": "6b36b0b657624d7ef75dd2bf",
+   "facebook": "6b36b0b6583649d13540140d",
+   "tiktok": "6b36b0b757624d7ef75dd300"
+  }
  }
 ]
