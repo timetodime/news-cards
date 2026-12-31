@@ -1,0 +1,51 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "en.wikipedia.org/wiki/Halo:_Combat_Evolved - development began 1997; 'Initially, it was a real-time strategy game', then third-person, then first-person; debuted at the 1999 Macworld Conference & Expo; Microsoft announced its acquisition of Bungie on June 19, 2000; released with the Xbox in North America Nov 15, 2001"
+   },
+   {
+    "name": "GamesRadar+ / Edge (The Making of Halo: Combat Evolved, Nov 22, 2023)",
+    "url": "gamesradar.com - art director Marcus Lehto: 'more of a real-time strategy game where you were giving orders to your ground units', built on the Myth engine; Steve Jobs introduced it at Macworld in July 1999, third-person, rendered in real time on a Macintosh; first-person by the time Bungie moved to Redmond in late 2000; released November 2001 on Xbox"
+   },
+   {
+    "name": "PC Gamer (Halo's weird, awkward history on PC)",
+    "url": "pcgamer.com/halos-weird-awkward-history-on-pc - 'In its earliest form it was actually an RTS destined for the Mac'; Jobs announced it on stage at Macworld 1999; Microsoft bought Bungie in 2000"
+   },
+   {
+    "name": "Halopedia (Development of Halo: Combat Evolved)",
+    "url": "halopedia.org/Development_of_Halo:_Combat_Evolved - RTS side project 'Armor' on the Myth engine (trademark filed Sep 24, 1997); third-person by late 1998/early 1999; Jobs announced it July 21, 1999 at Macworld; Microsoft acquisition announced June 19, 2000"
+   },
+   {
+    "name": "GamesRadar+ (Nov 27, 2025, Marcus Lehto via Kent State Magazine)",
+    "url": "gamesradar.com - 'We got up on stage with Steve Jobs at Macworld'; Microsoft wanted Halo for the Xbox launch"
+   },
+   {
+    "name": "Gematsu / Xbox Wire (Jun 2026)",
+    "url": "gematsu.com/2026/06/halo-campaign-evolved-launches-july-28 - Halo: Campaign Evolved (remake of the 2001 campaign) launched July 28, 2026 on Xbox Series X|S, PC (Steam, Microsoft Store) and PS5"
+   },
+   {
+    "name": "Steam (official)",
+    "url": "store.steampowered.com/app/2806050 - Halo: Campaign Evolved (Halo Studios / Xbox Game Studios); photo = crop of the official library hero art (reels/art), screenshots official, 'Available Now' trailer used as footage"
+   }
+  ]
+ },
+ "script": {
+  "headline": "IT WAS AN RTS",
+  "tag": "Halo: Combat Evolved",
+  "body": "Halo began in 1997 as a *real-time strategy* game built on Bungie's Myth engine. By 1999 it was a third-person shooter Steve Jobs unveiled at Macworld, then Microsoft bought Bungie and made it the Xbox's 2001 launch game."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-30-history-halo-was-an-rts.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806050/202ed9805a299817a8225d67cf1dd6d638109cfa/ss_202ed9805a299817a8225d67cf1dd6d638109cfa.1920x1080.jpg?t=1797357606",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806050/37857172e4a235fd8032d8d0ad1d5d511973368e/ss_37857172e4a235fd8032d8d0ad1d5d511973368e.1920x1080.jpg?t=1797357606",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806050/cc9ee05a783da9dd7f2f7af32a1c84a956239f7e/ss_cc9ee05a783da9dd7f2f7af32a1c84a956239f7e.1920x1080.jpg?t=1797357606",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806050/4288a35884445fcf22f4fe7315944c376ecb1cf5/ss_4288a35884445fcf22f4fe7315944c376ecb1cf5.1920x1080.jpg?t=1797357606"
+ ],
+ "video": {
+  "steam_appid": 2806050,
+  "trailer": "Available Now"
+ },
+ "music": "epic"
+}
