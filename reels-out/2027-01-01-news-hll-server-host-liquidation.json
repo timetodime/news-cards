@@ -1,0 +1,29 @@
+{
+  "slug": "2027-01-01-news-hll-server-host-liquidation",
+  "job": "reels/2027-01-01-news-hll-server-host-liquidation.json",
+  "status": "ok",
+  "generated_at": "2027-01-01T14:35:13Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Hell Let Loose: Vietnam - Official Gameplay Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/3079210/432478609/375bfdc6344c724f0b97af7e03dcdd5849b967d8/1765288508/hls_264_master.m3u8?t=1765379047",
+  "rights": "official-trailer",
+  "picked_start": 19.021,
+  "video_source": "footage",
+  "credit": "Footage: Team17",
+  "music": "dark-1",
+  "music_vibe": "dark",
+  "file": "2027-01-01-news-hll-server-host-liquidation.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2027-01-01-news-hll-server-host-liquidation.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 25785651,
+  "has_audio": true,
+  "preview": "reels-out/2027-01-01-news-hll-server-host-liquidation.jpg"
+}
