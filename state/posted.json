@@ -2274,5 +2274,23 @@
    "facebook": "6b36c81457624d7ef768c394",
    "tiktok": "6b36c8142d966fc1e368a17b"
   }
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "history",
+  "format": "reel",
+  "slug": "2026-12-31-history-assassins-creed-prince-of-persia",
+  "game": "Assassin's Creed (Ubisoft Montreal, dir. Patrice Desilets; Ubisoft, PS3/Xbox 360 Nov 2007, PC Director's Cut Apr 9, 2008; Steam 15100) - origin as 'Prince of Persia: Assassin(s)'; footage from Assassin's Creed Mirage (Steam 3035570, Ubisoft Bordeaux / Ubisoft, 'Gameplay Trailer', 1080p) because AC1's only Steam trailer is 452x254; photo = crop of the official AC1 Steam screenshot of Altair on a rooftop over the crowd (reels/art), stills = official AC1 Steam screenshots",
+  "angle": "Fun fact: Assassin's Creed began as a Prince of Persia sequel. After The Sands of Time (2003), Desilets' Ubisoft Montreal team worked on 'Prince of Persia: Assassin', where you played an assassin/bodyguard protecting a young prince instead of the prince (Desilets: 'A prince is not an action character'). Ubisoft didn't want a Prince of Persia game without its Prince, so the team continued it as a new IP, renamed about two years into development; Assassin's Creed launched November 2007. Verified: GamesRadar+ (accidental origins feature), Kotaku (Dec 28, 2014, via Did You Know Gaming), USgamer (Desilets profile), Wikipedia (director, Nov 2007 PS3/360, Apr 2008 PC). Evening run, type B, hook 'ONCE PRINCE OF PERSIA', tag 'Assassin's Creed'. Still unused: Goat Simulator jam prototype (too close to Celeste's jam origin on Dec 29), GTA police-AI bug, God of War (2018) one-shot camera, Among Us 2018 flop to 2020 hit.",
+  "slot": "2026-12-31T18:00:00-08:00",
+  "video_source": "footage",
+  "trailer": "Assassin's Creed Mirage 'Gameplay Trailer' (Steam 3035570); first render used AC1's 'Assassin's Creed HD Trailer' (Steam 15100) but it is 452x254, so it was swapped",
+  "music": "epic (epic-1), footage_volume 0",
+  "duration": 62.0,
+  "buffer": {
+   "instagram": "6b36f61657624d7ef77a9d9a",
+   "facebook": "6b36f6167dc5efb273f59934",
+   "tiktok": "6b36f6171ce30ac4b7c330a0"
+  }
  }
 ]
