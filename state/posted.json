@@ -2346,5 +2346,23 @@
    "facebook": "6b37d7da85d68a419c4b7d8b",
    "tiktok": "6b37d7db392b2fb2d3ca1701"
   }
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2027-01-01-news-inzoi-premium-mods",
+  "game": "inZOI (inZOI Studio / KRAFTON, Inc.; Steam 2456740, Early Access since Mar 27, 2025) - Premium Mods (paid mods) via Overwolf's CurseForge; photo = official Steam screenshot (night pool party with fireworks), stills = official Steam screenshots + page_bg_raw",
+  "angle": "Paid mods / pricing: Krafton and Overwolf announced (Jan 1, 2027) that Premium Mods go live in inZOI on Feb 22, 2027 (KST per GamesBeat); modders get 80% of net revenue, inZOI Studio and Krafton take 0%; 'Try Before You Buy' 24-hour free trial for any Premium Mod; inZOI has 126M+ mod downloads and 7,600+ CurseForge mods since official mod support in June 2025; CurseForge Premium Mods made seven figures in 2025 (+81.9%). Verified: GamesBeat (Jan 1), CGMagazine (Jan 1, 9 AM EST; syndicated on Yahoo Tech). Left out: $2-5 price per mod (GamesBeat only). Hook 'KRAFTON TAKES 0%'. Rejected: Skyblivion Mar 20, 2027 date (only YouTube footage, which is blocked, so stills only; left for a later slot), Terminull Brigade shutdown Mar 30 (notice Dec 30, and a second 'servers going dark' story after this morning's HLL one), FF7 Rebirth 9-player co-op mod (no beta date), Killzone 3 fan PC port.",
+  "slot": "2027-01-01T13:00:00-08:00",
+  "video_source": "footage",
+  "trailer": "inZOI_The_Galaxies_Showcase (Steam 2456740, 60 s trailer looped from 0 s because it is shorter than the 62 s reel; the 'start 0:04' in the job is clamped to 0 by the renderer, so the KRAFTON | inZOI Studio logo card shows at ~1-3 s), credit Footage: KRAFTON, Inc.",
+  "music": "chill (chill-2)",
+  "duration": 62.0,
+  "buffer": {
+   "instagram": "6b3807207dc5efb2736ae7ac",
+   "facebook": "6b380720bb0f54f22d9f6d40",
+   "tiktok": "6b38072185d68a419c63c783"
+  }
  }
 ]
