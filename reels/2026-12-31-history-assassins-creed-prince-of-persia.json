@@ -1,0 +1,43 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "GamesRadar+ (A flawed game with accidental origins, Assassin's Creed...)",
+    "url": "gamesradar.com - began after Prince of Persia: The Sands of Time (2003) shipped; Ubisoft tasked a team with a sequel, working concept 'Prince of Persia: Assassin'; the player is a deadly assassin getting a young prince safely home; concept by Sands of Time creative director Patrice Desilets; Ubisoft 'liked it, but was ultimately confused' because the prince wasn't the lead, let the team continue as a new IP; team grew from ~20 to 120 over three years, Scimitar (later Anvil) engine built from scratch; released November 2007"
+   },
+   {
+    "name": "Kotaku (Dec 28, 2014, via Did You Know Gaming)",
+    "url": "kotaku.com/assassins-creed-would-have-been-one-odd-prince-of-persi-1675841657 - began as 'Prince of Persia: Assassin', starring the prince's bodyguard instead of the prince; Desilets: 'a prince is someone waiting to be a king, not an adventurer'; Ubisoft didn't want a Prince of Persia game without a Prince of Persia"
+   },
+   {
+    "name": "USgamer (Patrice Desilets profile)",
+    "url": "usgamer.net/articles/patrice-desilets-assassins-creed-sands-of-time-ubisoft-feature-profile - codenamed 'Prince of Persia: Assassins', became its own thing, Assassin's Creed, about two years into development; Desilets: 'A prince is not an action character'; January 2004 mandate from Ubisoft"
+   },
+   {
+    "name": "Wikipedia",
+    "url": "en.wikipedia.org/wiki/Assassin's_Creed_(video_game) - director Patrice Desilets; released November 2007 on PS3 and Xbox 360; PC Director's Cut Edition April 2008"
+   },
+   {
+    "name": "Steam (official)",
+    "url": "store.steampowered.com/app/15100 - Assassin's Creed: Director's Cut Edition (Ubisoft Montreal / Ubisoft, Apr 9, 2008). Footage = its official 'Assassin's Creed HD Trailer'; photo = crop of an official Steam screenshot (Altair on a rooftop over the crowd, reels/art); stills = official Steam screenshots"
+   }
+  ]
+ },
+ "script": {
+  "headline": "ONCE PRINCE OF PERSIA",
+  "tag": "Assassin's Creed",
+  "body": "After Prince of Persia: The Sands of Time, Ubisoft Montreal began a sequel where you played an assassin, not the prince. Ubisoft didn't want Prince of Persia without its Prince, so it became *a brand-new series* in 2007."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2026-12-31-history-assassins-creed-prince-of-persia.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15100/0000003837.1920x1080.jpg?t=1789591653",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15100/0000003842.1920x1080.jpg?t=1789591653",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15100/0000003847.1920x1080.jpg?t=1789591653",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15100/0000003839.1920x1080.jpg?t=1789591653"
+ ],
+ "video": {
+  "steam_appid": 15100
+ },
+ "music": "epic",
+ "footage_volume": 0
+}
