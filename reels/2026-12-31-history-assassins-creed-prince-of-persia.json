@@ -19,7 +19,7 @@
    },
    {
     "name": "Steam (official)",
-    "url": "store.steampowered.com/app/15100 - Assassin's Creed: Director's Cut Edition (Ubisoft Montreal / Ubisoft, Apr 9, 2008). Footage = its official 'Assassin's Creed HD Trailer'; photo = crop of an official Steam screenshot (Altair on a rooftop over the crowd, reels/art); stills = official Steam screenshots"
+    "url": "store.steampowered.com/app/15100 - Assassin's Creed: Director's Cut Edition (Ubisoft Montreal / Ubisoft, Apr 9, 2008): photo = crop of an official Steam screenshot (Altair on a rooftop over the crowd, reels/art); stills = official Steam screenshots. Its only trailer is 452x254, so footage = official 'Gameplay Trailer' of Assassin's Creed Mirage (store.steampowered.com/app/3035570, Ubisoft Bordeaux / Ubisoft, 1080p), the series' return-to-roots game"
    }
   ]
  },
@@ -36,7 +36,8 @@
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15100/0000003839.1920x1080.jpg?t=1789591653"
  ],
  "video": {
-  "steam_appid": 15100
+  "steam_appid": 3035570,
+  "trailer": "Gameplay Trailer"
  },
  "music": "epic",
  "footage_volume": 0
