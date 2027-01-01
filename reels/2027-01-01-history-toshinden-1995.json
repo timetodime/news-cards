@@ -1,0 +1,34 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Famitsu (today in game history, Jan 1, 2027)",
+    "url": "famitsu.com/article/202701/98296 - 『闘神伝』 released 'いまから32年前の1995年1月1日' on PlayStation, about a month after the console; (C) TAKARA 1995; Eiji, Kayin, Ellis, Sofia and more; one-button special moves, sidestep roll (側転) to dodge projectiles, ring-outs; sequels 2 and 3; PlayStation Game Archives 2016; Toshinden COLLECTION (tentative) announced Oct 2025, playable at TGS 2026. Box art: '90,000 polygons per second'"
+   },
+   {
+    "name": "Wikipedia (en)",
+    "url": "en.wikipedia.org/wiki/Battle_Arena_Toshinden_(video_game) - PlayStation Japan January 1, 1995 (NA Sep 9, EU Sep 29, 1995); developer Tamsoft, publisher Takara; sidestep move credited with taking the genre into 'true 3D'; Japanese box claimed 90,000 polygons per second; characters by Tsukasa Kotobuki"
+   },
+   {
+    "name": "Gematsu / Final Weapon / Time Extension (Sep 17, 2026)",
+    "url": "gematsu.com/2026/09/toshinden-collection-announced-for-ps5-switch-2-and-pc + finalweapon.net/2026/09/17/edia-toshinden-collection-psikyo-memories-tgs-2026-announcements + timeextension.com/news/2026/09/the-battle-arena-toshinden-trilogy-is-coming-to-modern-platforms - Edia's Toshinden Collection (Toshinden 1-3) for PS5, Switch 2 and PC (Steam), 2027 worldwide"
+   },
+   {
+    "name": "Art (official)",
+    "url": "Official Battle Arena Toshinden PlayStation screenshots (C) TAKARA 1995 from Famitsu's anniversary article, cropped and hosted in reels/art. No official Toshinden trailer exists on Steam or an official channel (the Collection has no trailer yet), so no video: animated screenshots"
+   }
+  ]
+ },
+ "script": {
+  "headline": "32 YEARS AGO TODAY",
+  "tag": "Battle Arena Toshinden",
+  "body": "On *Jan 1, 1995*, Takara's Toshinden hit PlayStation in Japan, a month after the console launched. Its box bragged about 90,000 polygons per second, and a sidestep roll let you dodge sideways in 3D."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2027-01-01-history-toshinden-1995.jpg",
+ "images": [
+  "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2027-01-01-history-toshinden-1995-still1.jpg",
+  "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2027-01-01-history-toshinden-1995-still2.jpg",
+  "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2027-01-01-history-toshinden-1995-still3.jpg"
+ ],
+ "music": "retro"
+}
