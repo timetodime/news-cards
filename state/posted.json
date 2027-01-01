@@ -2310,5 +2310,23 @@
    "facebook": "6b37168b7dc5efb2730177ba",
    "tiktok": "6b37168b57624d7ef78673ff"
   }
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2027-01-01-news-hll-server-host-liquidation",
+  "game": "Hell Let Loose (Expression Games / Team17; Steam 686810) and Hell Let Loose: Vietnam (Steam 3079210, Aug 13, 2026), plus WARDOGS community servers - UK server host Qonzer Limited liquidation; photo = official HLL: Vietnam Steam page_bg_raw key art (soldier in jungle, explosion), stills = official HLL: Vietnam Steam screenshots",
+  "angle": "Server host shutdown: UK game server host Qonzer Limited said Dec 31, 2026 it was forced into liquidation and would cease trading from midnight; Hell Let Loose (incl. Vietnam, where Qonzer was the main host) and WARDOGS community servers going dark, services reachable ~24-48 h, personal data removed after 48 h, refunds via bank/card issuer. HLL's Dec 31 Steam server provider update adds GTXGaming and LowMS as supported, G-Portal being onboarded. Verified: Inven Global (Dec 31), DualShockers (Dec 31), GameNewsPlus (Jan 1), iGameMag (Dec 31, notes Companies House still listed Qonzer active at time of check). Hook 'GONE AT MIDNIGHT'.",
+  "slot": "2027-01-01T08:00:00-08:00",
+  "video_source": "footage",
+  "trailer": "Hell Let Loose: Vietnam - Official Gameplay Trailer (Steam 3079210, picked_start 19.0 s), credit Footage: Team17",
+  "music": "dark (dark-1)",
+  "duration": 62.0,
+  "buffer": {
+   "instagram": "6b37ba1c85d68a419c3d6f9a",
+   "facebook": "6b37ba1d57624d7ef7c862fc",
+   "tiktok": "6b37ba1d4ded4d9c91fbb4ce"
+  }
  }
 ]
