@@ -1,0 +1,50 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Noisy Pixel (Azario Lopez, Dec 31, 2026): Red Art Games CEO Michael Binkowski's year-end X thread; publisher will prioritise physical PlayStation releases, some Switch physical editions after PS versions, game-by-game dates from January",
+    "url": "noisypixel.net/red-art-games-playstation-physical-releases-2027-switch-delays"
+   },
+   {
+    "name": "Twisted Voxel (Jan 1, 2027 11:56 UTC): Binkowski letter; PS5/PS4 physical titles released before Sony's disc deadline, dates from January 2027, commitment to physical as long as platform holders allow",
+    "url": "twistedvoxel.com/red-art-games-playstation-releases-2027"
+   },
+   {
+    "name": "GGRecon (Chris Young, Jan 1, 2027 09:19): letter dated Dec 31; some Switch physical releases after PlayStation; pre-order page lists 13 PS+Switch, 6 Switch-only, 2 PS-only titles; Broken Sword Smoking Mirror Reforged Feb 19, City Hunter Feb 25",
+    "url": "ggrecon.com/articles/red-art-games-switch-physical-delays-playstation-discs"
+   },
+   {
+    "name": "Actua (Jan 1, 2027, FR): same letter; ~20 games released in 2026; Red Art Studios made Super Bomberman Collection for Konami; apology for poor communication",
+    "url": "actua.blog/red-art-games-jeux-physiques-playstation-2027"
+   },
+   {
+    "name": "Gematsu 'Games industry New Year 2027 cards and messages' (Dec 31, 2026): Red Art Games CEO letter, PlayStation disc production ends January 2028, schedule revised",
+    "url": "gematsu.com/2026/12/games-industry-new-year-2027-cards-and-messages"
+   },
+   {
+    "name": "PlayStation Blog (Sid Shuman, Jul 1, 2026): physical disc production for new games on PlayStation consoles ends January 2028; no impact on games released on disc before then",
+    "url": "blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles"
+   },
+   {
+    "name": "Steam appdetails (checked Jan 1, 2027): SUPER BOMBERMAN COLLECTION (app 3756010), developer RED ART GAMES, publisher KONAMI, Feb 5, 2026",
+    "url": "store.steampowered.com/app/3756010"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Last call for discs",
+  "tag": "Red Art Games",
+  "body": "Physical publisher Red Art Games will put its PlayStation discs first in 2027, because Sony stops making discs for new games in *January 2028*. Some boxed Switch games will now arrive later; dates start this month."
+ },
+ "photo": "https://raw.githubusercontent.com/timetodime/news-cards/main/reels/art/2027-01-01-news-red-art-games-ps-discs-first.jpg",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3756010/2e2f1ffcbc2394f6bd92ad19cbfc8389e80cf4ea/ss_2e2f1ffcbc2394f6bd92ad19cbfc8389e80cf4ea.1920x1080.jpg?t=1787205601",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3756010/7ff7edd86d795a3be24dfe873e21b24397edb941/ss_7ff7edd86d795a3be24dfe873e21b24397edb941.1920x1080.jpg?t=1787205601",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3756010/10590bc2ed58bd7aea3f7a4b480af412117229e3/ss_10590bc2ed58bd7aea3f7a4b480af412117229e3.1920x1080.jpg?t=1787205601",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3756010/a12ee696181a4618d608ea86590d92ab673cd285/ss_a12ee696181a4618d608ea86590d92ab673cd285.1920x1080.jpg?t=1787205601"
+ ],
+ "video": {
+  "steam_appid": 3756010
+ },
+ "music": "retro"
+}
