@@ -2,7 +2,7 @@
   "slug": "2027-01-01-news-inzoi-premium-mods",
   "job": "reels/2027-01-01-news-inzoi-premium-mods.json",
   "status": "ok",
-  "generated_at": "2027-01-01T19:56:46Z",
+  "generated_at": "2027-01-01T19:59:49Z",
   "spec": {
     "width": 1080,
     "height": 1920,
@@ -13,7 +13,6 @@
   "trailer_name": "inZOI_The_Galaxies_Showcase",
   "clip_url": "https://video.akamai.steamstatic.com/store_trailers/2456740/2099641721/c89782c5bf36ec4f0a585c4f2c72cf6ff3133876/1792043576/hls_264_master.m3u8?t=1792094409",
   "rights": "official-trailer",
-  "picked_start": 0.0,
   "footage_looped": true,
   "video_source": "footage",
   "credit": "Footage: KRAFTON, Inc.",
@@ -24,7 +23,7 @@
   "duration": 62.0,
   "width": 1080,
   "height": 1920,
-  "bytes": 28469660,
+  "bytes": 28478889,
   "has_audio": true,
   "preview": "reels-out/2027-01-01-news-inzoi-premium-mods.jpg"
 }
