@@ -1,0 +1,29 @@
+{
+  "slug": "2027-01-01-news-red-art-games-ps-discs-first",
+  "job": "reels/2027-01-01-news-red-art-games-ps-discs-first.json",
+  "status": "ok",
+  "generated_at": "2027-01-01T16:41:37Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "08_steam_ENG_store_ESRB+.mp4",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/3756010/31720729/7beb44963e367aa751594e4368715ee2d5f6d29d/1782261173/hls_264_master.m3u8?t=1787205595",
+  "rights": "official-trailer",
+  "picked_start": 28.5,
+  "video_source": "footage",
+  "credit": "Footage: KONAMI",
+  "music": "retro-2",
+  "music_vibe": "retro",
+  "file": "2027-01-01-news-red-art-games-ps-discs-first.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2027-01-01-news-red-art-games-ps-discs-first.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 28167494,
+  "has_audio": true,
+  "preview": "reels-out/2027-01-01-news-red-art-games-ps-discs-first.jpg"
+}
