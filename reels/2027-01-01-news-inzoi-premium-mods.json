@@ -28,7 +28,8 @@
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456740/page_bg_raw.jpg?t=1796200258"
  ],
  "video": {
-  "steam_appid": 2456740
+  "steam_appid": 2456740,
+  "start": "0:04"
  },
  "music": "chill"
 }
