@@ -2,20 +2,18 @@
   "slug": "2026-12-31-history-assassins-creed-prince-of-persia",
   "job": "reels/2026-12-31-history-assassins-creed-prince-of-persia.json",
   "status": "ok",
-  "generated_at": "2027-01-01T00:26:04Z",
+  "generated_at": "2027-01-01T00:38:12Z",
   "spec": {
     "width": 1080,
     "height": 1920,
     "fps": 30,
     "codec": "h264+aac"
   },
-  "warnings": [
-    "low-resolution footage (452x254)"
-  ],
-  "trailer_name": "Assassin's Creed™ HD Trailer",
-  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/15100/1029/f0126aa91a6328d9592aec7d5ad2210429b35078/1750484536/hls_264_master.m3u8?t=1447351288",
+  "warnings": [],
+  "trailer_name": "Gameplay Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/3035570/765019/929fdbfbb946a6ac54ced94844a708f7bcb0cdd6/1750823088/hls_264_master.m3u8?t=1763405438",
   "rights": "official-trailer",
-  "picked_start": 49.0,
+  "picked_start": 31.5,
   "video_source": "footage",
   "credit": "Footage: Ubisoft",
   "music": "epic-1",
@@ -25,7 +23,7 @@
   "duration": 62.0,
   "width": 1080,
   "height": 1920,
-  "bytes": 22336820,
+  "bytes": 37768121,
   "has_audio": true,
   "preview": "reels-out/2026-12-31-history-assassins-creed-prince-of-persia.jpg"
 }
