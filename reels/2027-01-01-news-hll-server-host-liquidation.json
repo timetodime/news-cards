@@ -1,0 +1,43 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Inven Global (Vito Oh, Dec 31, 2026 16:56 UTC): Qonzer Limited forced into liquidation, ceases trading from midnight Dec 31; Hell Let Loose (incl. Vietnam) and WARDOGS community servers affected; services reachable ~24-48 h, personal data removed after 48 h",
+    "url": "invenglobal.com/articles/30689"
+   },
+   {
+    "name": "DualShockers (Jaime Tugayev, Dec 31, 2026 9:11 AM EST): Qonzer closing, 'cease trading with effect from midnight'; HLL adds GTXGaming and LowMS, G-Portal being onboarded; WARDOGS less affected",
+    "url": "dualshockers.com/hell-let-loose-wardogs-servers-face-armageddon-hosting-company-suddenly-closes"
+   },
+   {
+    "name": "GameNewsPlus (Jan 1, 2027): HLL and HLL: Vietnam Steam server provider update (Dec 31) lists GTXGaming and LowMS as Supported, G-Portal integration in progress; Qonzer was main host for Vietnam",
+    "url": "gamenewsplus.net/news/...-41637"
+   },
+   {
+    "name": "iGameMag (Dec 31, 2026): Qonzer stops trading at midnight Dec 31, servers reachable ~24-48 h, refunds via bank/card issuer; Companies House still listed Qonzer Ltd active at time of check",
+    "url": "igamemag.com/qonzer-shutting-down"
+   },
+   {
+    "name": "Steam appdetails (checked Jan 1, 2027): Hell Let Loose: Vietnam (app 3079210), Expression Games / Team17, Aug 13, 2026; Hell Let Loose (app 686810), Jul 27, 2021",
+    "url": "store.steampowered.com/app/3079210"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Gone at midnight",
+  "tag": "Hell Let Loose",
+  "body": "UK server host Qonzer says it was forced into liquidation and *stopped trading at midnight*. Its Hell Let Loose and WARDOGS community servers are going dark; HLL now supports GTXGaming and LowMS instead."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/f7241279ca1898e5d60a44254951603427410600/page_bg_raw.jpg?t=1797604621",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/e1d146573b2c021d304470e86546dae48d39e7fb/ss_e1d146573b2c021d304470e86546dae48d39e7fb.1920x1080.jpg?t=1797604621",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/fb21816a2c0ca32baad5ed87638ba524062ca128/ss_fb21816a2c0ca32baad5ed87638ba524062ca128.1920x1080.jpg?t=1797604621",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/f9f9b8ba13630c7e64391024744a6f3ee44f5062/ss_f9f9b8ba13630c7e64391024744a6f3ee44f5062.1920x1080.jpg?t=1797604621",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/51ae9f115e9e785d268dfd7c82836fd308655194/ss_51ae9f115e9e785d268dfd7c82836fd308655194.1920x1080.jpg?t=1797604621"
+ ],
+ "video": {
+  "steam_appid": 3079210,
+  "trailer": "Official Gameplay Trailer"
+ },
+ "music": "dark"
+}
