@@ -1,0 +1,34 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "GamesBeat (Sam Smith, Jan 1, 2027): Krafton and Overwolf debut Premium Mods in inZOI via CurseForge; live in-game Feb 22, 2027 (KST); $2-5 each; inZOI Studio and Krafton take 0%, modders get 80% of net revenue; 24-hour Try Before You Buy; 126M+ mod downloads, 7,600+ mods since June 2025",
+    "url": "gamesbeat.com/krafton-and-overwolf-debut-premium-mods-in-inzoi-via-curseforge"
+   },
+   {
+    "name": "CGMagazine (Brendan Frye, Jan 1, 2027 9:00 AM EST): Premium Mods in-game from Feb 22, 2027; modders get 80% of net revenue, neither inZOI Studio nor Krafton takes a cut; free 24-hour trial; 126M+ downloads, 7,600+ mods; Premium Mods made seven figures in 2025 (+81.9%)",
+    "url": "cgmagonline.com/news/krafton-overwolf-premium-mods-inzoi-curse"
+   },
+   {
+    "name": "Steam appdetails (checked Jan 1, 2027): inZOI (app 2456740), inZOI Studio / KRAFTON, Inc., Early Access since Mar 27, 2025",
+    "url": "store.steampowered.com/app/2456740"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Krafton takes 0%",
+  "tag": "inZOI",
+  "body": "inZOI adds paid Premium Mods on Feb 22 through CurseForge. Modders keep *80% of net revenue*, Krafton takes no cut, and you can try any paid mod free for 24 hours first."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456740/469235dbddf6335d6e975a4bf45e3a3769de4607/ss_469235dbddf6335d6e975a4bf45e3a3769de4607.1920x1080.jpg?t=1796200258",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456740/1599d264f5be13ea9929c7044bdff4c5e7217a3b/ss_1599d264f5be13ea9929c7044bdff4c5e7217a3b.1920x1080.jpg?t=1796200258",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456740/654a0eb86c9d38620c5a5992bc2a58a4b4b894f8/ss_654a0eb86c9d38620c5a5992bc2a58a4b4b894f8.1920x1080.jpg?t=1796200258",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456740/42ebcfae05adf2fdf955d9da13af76e8a8986a40/ss_42ebcfae05adf2fdf955d9da13af76e8a8986a40.1920x1080.jpg?t=1796200258",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456740/page_bg_raw.jpg?t=1796200258"
+ ],
+ "video": {
+  "steam_appid": 2456740
+ },
+ "music": "chill"
+}
