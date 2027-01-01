@@ -1,0 +1,43 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Epic Games Store page (checked Dec 31, 2026 ~7 PM PT): PAYDAY 3 base game -100% from $29.99, offer ends 1/7/2027 4:00 PM UTC; developer and publisher Starbreeze Entertainment",
+    "url": "store.epicgames.com/en-US/p/payday-3"
+   },
+   {
+    "name": "Twisted Voxel (Dec 31, 2026): PAYDAY 3 is the 16th and final Holiday 2026 mystery game, free until Jan 7, 2027 4 PM GMT, yours to keep; weekly free games resume after",
+    "url": "twistedvoxel.com/payday-3-free-epic-games-store"
+   },
+   {
+    "name": "ShiftDelete.Net (Dec 31, 2026): 16th holiday giveaway, free until 16:00 UTC Jan 7 (8 AM PT), $29.99 on Steam, base game only, cross-play with consoles",
+    "url": "shiftdelete.net/en/payday-3-free-epic-games-store"
+   },
+   {
+    "name": "Respect My Region (Dec 31, 2026): Mystery Game 16, final game of Epic's holiday run, Dec 31 8 AM PT to Jan 7 8 AM PT, a full week instead of 24 hours",
+    "url": "respectmyregion.com/payday-3-free-epic-mystery-game"
+   },
+   {
+    "name": "Steam store / appdetails API (app 1272080, checked Dec 31 6:55 PM PT): Starbreeze Entertainment, Sep 21, 2023, $29.99 list ($14.99 at 50% off), 1-to-4 player co-op FPS",
+    "url": "store.steampowered.com/app/1272080"
+   }
+  ]
+ },
+ "script": {
+  "headline": "Free until Jan 7",
+  "tag": "PAYDAY 3",
+  "body": "PAYDAY 3 is Epic's 16th and final holiday mystery game, *free to keep* until 8 AM PT on Jan 7. Starbreeze's 4-player co-op heist shooter normally costs $29.99 on Steam."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/3dab46d5586d892c742efe3098d08ff4d664e122/page_bg_raw.jpg?t=1797524403",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/93626c274e5b9c39a8662d6146ceeba626bca59c/ss_93626c274e5b9c39a8662d6146ceeba626bca59c.1920x1080.jpg?t=1797524403",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/ce3af6f81967e6afd7a7de31a58a6de282509402/ss_ce3af6f81967e6afd7a7de31a58a6de282509402.1920x1080.jpg?t=1797524403",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/74dcb90adc6833dae7d78f858908b9414413b8a4/ss_74dcb90adc6833dae7d78f858908b9414413b8a4.1920x1080.jpg?t=1797524403",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/a84f8526f6601a2d86de68136b140287f2243289/ss_a84f8526f6601a2d86de68136b140287f2243289.1920x1080.jpg?t=1797524403"
+ ],
+ "video": {
+  "steam_appid": 1272080,
+  "trailer": "Gameplay Trailer - ESRB"
+ },
+ "music": "hype"
+}
