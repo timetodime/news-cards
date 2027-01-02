@@ -2399,5 +2399,24 @@
    "facebook": "6b38431085d68a419c7e7e36",
    "tiktok": "6b3843114ded4d9c913bf071"
   }
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2027-01-01-news-zoom-strategy-first-delisting",
+  "game": "You Are Empty: Absolute Edition (Digital Spray Studios / Mandel ArtPlains / Jordan Freeman Group / ZOOM Platform Media; publishers Strategy First, BillionTech; Steam 4760480, Oct 27, 2026) plus 21 other Strategy First-licensed titles (ALFA: Antiterror, Bratki, Instinct, Liquidator 1-2, M.I.A.: Mission in Asia, Metal Combat, Metathrone, Neuro Hunter, No Man's Land, Partisan, Patriot: DemocratiZation, Pirate Hunter, Rat Hunter, Revenge of the Boxer, StarCalibur, They're Alive!, UberSoldier 1-2, Utopia City, Vera Jones/Climber Girl) - ZOOM Platform store delisting; photo = official Steam screenshot (rooftop sniper view over a Kyiv square, dark sky), stills = official Steam screenshots",
+  "angle": "Delisting: DRM-free store ZOOM Platform (Jordan Freeman Group) pulled 22 Strategy First-licensed games from its store on Jan 1, 2027 ('at least temporarily') over 'an ongoing dispute over intellectual property rights and contractual issues'; ZOOM will re-list only with 'actual proof of ownership' and calls that unlikely; Strategy First (Emanuel Wall) disputes ZOOM's account, cites an NDA. Steam versions still on sale (You Are Empty checked live on Steam Jan 1 ~7 PM PT, $7.99 / 15% off; WindowsForum citing Outsider Gaming: all 22 still on Steam Jan 1). Background: You Are Empty was pulled from Steam ~Nov 10, 2026 after co-creator Denis Volchenko's DMCA, back Nov 26. Verified: Time Extension (Jan 1, 5:30pm update), ZOOM's own notice, Delisted Games, WindowsForum, Steam appdetails. Hook '22 GAMES PULLED'. Rejected: Brawl Stars first 2027 Brawl Talk (Jan 2, teaser + leaks only), Xbox Game Pass 2027 day-one list (X post Dec 30), Kingdom Come director's solo AI RPG (Dec 27-30), Metro 2039 narrative trailer date (Dec 22), FFXI 2027 plans (not verifiable in 2 sources tonight).",
+  "slot": "2027-01-01T20:30:00-08:00",
+  "video_source": "footage",
+  "trailer": "Absolute Edition Trailer (Steam 4760480, picked start 11.5 s)",
+  "music": "dark-2",
+  "duration": 62.0,
+  "buffer": {
+   "instagram": "6b386aa97dc5efb27394f2bf",
+   "facebook": "6b386aaa6f411e80c7d3d3e8",
+   "tiktok": "6b386aaa5491fab3507df5d3"
+  },
+  "buffer_asset": "6b386a916e8ec2f4b154f9f7"
  }
 ]
