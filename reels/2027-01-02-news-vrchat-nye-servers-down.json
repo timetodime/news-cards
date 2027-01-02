@@ -1,0 +1,47 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "VRChat official Bluesky post (Jan 2, 2027 3:09 JST / Jan 1 PT): NYE in VRChat with bbno$ and Ironmouse 'shattered official records', 200k+ users online for the ball drop, 88k+ Twitch viewers (quoted by 4Gamer, vr.org, GeekRadar)",
+    "url": "bsky.app/profile/vrchat.com/post/3n62s7okncc22"
+   },
+   {
+    "name": "4Gamer.net (Jan 2, 2027 13:19 JST): VRChat NYE 2027 peak over 200,000, about 50,000 above last New Year (~150k); login/friend-list trouble from 14:01 JST Jan 1, recovered 15:04 JST; bbno$ encore Jan 3 21:45 JST",
+    "url": "4gamer.net/games/794/G079439/20270102001"
+   },
+   {
+    "name": "Dexerto (Zackerie Fairfax, Jan 1, 2027): VRChat on X 'uhhh @bbnomula kinda took down our servers', bbno$ replied 'my bad'; app/website problems just after midnight ET, resolved 1:04 AM ET; Tupper confirms 200k",
+    "url": "dexerto.com/gaming/bbno-apologizes-after-new-years-concert-with-ironmouse-crashes-vrchat-servers-3441283"
+   },
+   {
+    "name": "GeekRadar (Jan 2, 2027 07:53 UTC): status incident 05:01-06:04 UTC (logins, friends lists, uploads); final free replay Sunday Jan 3 12:45 UTC (7:45 AM EST, 9:45 PM JST) at discovervr.chat/nye; Windows, Quest, iPhone/iPad, Android",
+    "url": "geekradar.co/article/vrchat-new-year-record-encore"
+   },
+   {
+    "name": "vr.org This Week in VR (Jan 1, 2027): unofficial tracker peaked at 197,054 six minutes before midnight ET; status page outage one minute after midnight ET, fixed in about an hour",
+    "url": "vr.org/articles/this-week-in-vr-2027-01-01"
+   },
+   {
+    "name": "UploadVR (Ian Hamilton, Jan 1, 2026): previous New Year peak nearly 150,000 (Central 148,886, per Tupper)",
+    "url": "uploadvr.com/vrchat-nye-user-record"
+   }
+  ]
+ },
+ "script": {
+  "headline": "200K BROKE VRCHAT",
+  "tag": "VRChat",
+  "body": "VRChat says *200,000+ people* were online for bbno$ and Ironmouse's New Year's Eve concert, about 50,000 more than last year. Then logins broke right after midnight ET. A free encore plays Sunday at 4:45 AM PT."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/ss_869211a61f76ff08db693092b43678278c396249.1920x1080.jpg?t=1796663735",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/ss_9f66a537db246bbf8fa0aa9c6681a37f65307ac2.1920x1080.jpg?t=1796663735",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/ss_b0c252d8f3c07478ec4001c995f4f6c75afb16a1.1920x1080.jpg?t=1796663735",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg?t=1796663735",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg?t=1796663735"
+ ],
+ "video": {
+  "steam_appid": 438100,
+  "trailer": 1
+ },
+ "music": "hype"
+}
