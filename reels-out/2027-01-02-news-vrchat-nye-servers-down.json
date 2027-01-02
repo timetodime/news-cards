@@ -1,0 +1,30 @@
+{
+  "slug": "2027-01-02-news-vrchat-nye-servers-down",
+  "job": "reels/2027-01-02-news-vrchat-nye-servers-down.json",
+  "status": "ok",
+  "generated_at": "2027-01-02T14:47:17Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Hatsune Miku Yozora Program 2026 Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/438100/51927565/c3a73916f5d827a64c629615a076ae182f44452c/1796663248/hls_264_master.m3u8?t=1796663734",
+  "rights": "official-trailer",
+  "picked_start": 0.0,
+  "footage_looped": true,
+  "video_source": "footage",
+  "credit": "Footage: VRChat Inc.",
+  "music": "hype-2",
+  "music_vibe": "hype",
+  "file": "2027-01-02-news-vrchat-nye-servers-down.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2027-01-02-news-vrchat-nye-servers-down.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 40789603,
+  "has_audio": true,
+  "preview": "reels-out/2027-01-02-news-vrchat-nye-servers-down.jpg"
+}
