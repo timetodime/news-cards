@@ -1,0 +1,43 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Time Extension (Jack Yarwood, updated Jan 1, 2027 5:30pm): Jordan Freeman Group / ZOOM delist You Are Empty: Absolute Edition plus 21 other Strategy First-licensed titles (22 total) over 'an ongoing dispute over intellectual property rights and contractual issues'; ZOOM will re-list only with 'actual proof of ownership', calls that unlikely; Strategy First's Emanuel Wall disputes ZOOM's account, cites an NDA",
+    "url": "timeextension.com/news/2027/01/soviet-fps-you-are-empty-absolute-edition-has-been-delisted-again-alongside-21-other-strategy-first-titles"
+   },
+   {
+    "name": "ZOOM Platform notice 'Strategy First and BillionTech Mass De-Listing Notice': ZOOM delists a large number of Strategy First titles, at least temporarily, over an ongoing IP rights and contract dispute (primary)",
+    "url": "zoom-platform.com/news/strategy-first-and-billiontech-mass-de-listing-notice"
+   },
+   {
+    "name": "Delisted Games: 'Amid IP ownership concerns, ZOOM Platform delists 22 titles from their store, Steam delistings uncertain'",
+    "url": "delistedgames.com/amid-ip-ownership-concerns-zoom-platform-delists-22-titles-from-their-store-steam-delistings-uncertain"
+   },
+   {
+    "name": "WindowsForum (citing Outsider Gaming): all 22 still for sale on Steam as of Jan 1, 2027; full title list",
+    "url": "windowsforum.com/news/zoom-platform-delists-22-strategy-first-games-over-rights-dispute-steam-listings-remain.459475"
+   },
+   {
+    "name": "Steam appdetails + store page (checked Jan 1, 2027 ~7 PM PT): You Are Empty: Absolute Edition (app 4760480) still live, $7.99 (15% off $6.79), released Oct 27, 2026; publishers Strategy First, BillionTech; devs Digital Spray Studios, Mandel ArtPlains, Jordan Freeman Group, ZOOM Platform Media",
+    "url": "store.steampowered.com/app/4760480"
+   }
+  ]
+ },
+ "script": {
+  "headline": "22 games pulled",
+  "tag": "You Are Empty + 21 more",
+  "body": "DRM-free store ZOOM Platform pulled 22 Strategy First games, including You Are Empty: Absolute Edition, over a rights dispute. The Steam versions are *still up for now*, but ZOOM calls a return unlikely without proof of ownership."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4760480/2555613edcf312bad5a6c2eda44a46e162dcfdf1/ss_2555613edcf312bad5a6c2eda44a46e162dcfdf1.1920x1080.jpg?t=1795726320",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4760480/c1a659c705bd3b03fc014a6d9973558eafe9bd2d/ss_c1a659c705bd3b03fc014a6d9973558eafe9bd2d.1920x1080.jpg?t=1795726320",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4760480/54e586826127bf7e58d5e6759cc8ecc6cf180c62/ss_54e586826127bf7e58d5e6759cc8ecc6cf180c62.1920x1080.jpg?t=1795726320",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4760480/526a7574789c096686a52371a608ddebeeee8ebc/ss_526a7574789c096686a52371a608ddebeeee8ebc.1920x1080.jpg?t=1795726320",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4760480/0fcec74d54b3d1dca6ab2ef8fabc82fd0f8d2a6f/ss_0fcec74d54b3d1dca6ab2ef8fabc82fd0f8d2a6f.1920x1080.jpg?t=1795726320"
+ ],
+ "video": {
+  "steam_appid": 4760480,
+  "trailer": "Absolute Edition Trailer"
+ },
+ "music": "dark"
+}
