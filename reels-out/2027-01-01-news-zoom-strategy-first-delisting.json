@@ -1,0 +1,29 @@
+{
+  "slug": "2027-01-01-news-zoom-strategy-first-delisting",
+  "job": "reels/2027-01-01-news-zoom-strategy-first-delisting.json",
+  "status": "ok",
+  "generated_at": "2027-01-02T03:08:15Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Absolute Edition Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/4760480/588424345/79b80218479b0959f57d262202d4938e4896afea/1788627309/hls_264_master.m3u8?t=1788628531",
+  "rights": "official-trailer",
+  "picked_start": 11.5,
+  "video_source": "footage",
+  "credit": "Footage: Strategy First",
+  "music": "dark-2",
+  "music_vibe": "dark",
+  "file": "2027-01-01-news-zoom-strategy-first-delisting.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2027-01-01-news-zoom-strategy-first-delisting.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 30637772,
+  "has_audio": true,
+  "preview": "reels-out/2027-01-01-news-zoom-strategy-first-delisting.jpg"
+}
