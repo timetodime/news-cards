@@ -1,0 +1,43 @@
+{
+ "story": {
+  "sources": [
+   {
+    "name": "Wikipedia (Spyro, character)",
+    "url": "en.wikipedia.org/wiki/Spyro_(character) - originally named 'Pete' and coloured green during development; name dropped to avoid infringing Disney's 'Pete's Dragon' trademark; colour changed to purple to avoid blending into grassy areas (cites GamesTM 'Behind the scenes of Spyro The Dragon' and Gamasutra, Fiorito & Stitt 'Lessons in Color Theory for Spyro the Dragon'); conceived by Craig Stitt, designed by Charles Zembillas for Insomniac Games; debut Spyro the Dragon (1998)"
+   },
+   {
+    "name": "Red Bull Games (Spyro trilogy remaster interview)",
+    "url": "redbull.com/al-sq/spyro-trilogy-remaster-interview - Spyro began as a green dragon named Pete because he reminded Ted Price of Disney's Pete's Dragon; the team knew they couldn't keep the name; purple chosen later; Price: red bled into some backgrounds, 'Purple was the only one that looked good in every environment'"
+   },
+   {
+    "name": "GamesRadar+ (As Spyro the Dragon turns 25...)",
+    "url": "gamesradar.com/as-spyro-the-dragon-turns-25-we-remember-what-made-the-purple-platformer-such-a-fierce-fire-starter - Spyro was first going to be called Pete; name changed fairly early in development"
+   },
+   {
+    "name": "3DJuegos (Dec 28, 2026)",
+    "url": "3djuegos.com/retro-gaming/noticias/spyro-no-siempre-fue-morado-insomniac-probo-docena-colores-antes-encontrar-definitivo - first idea was green; artist Craig Stitt (1999 Game Developer interview): more than a dozen colours tested; green blended into grassy backgrounds, purple contrasted with the environments"
+   },
+   {
+    "name": "Steam (official)",
+    "url": "store.steampowered.com/app/996580 - Spyro Reignited Trilogy (Toys for Bob / Iron Galaxy; Activision; PC Sep 3, 2019): photo = official page background key art; stills = official Steam screenshots; footage = official 'Spyro Reignited Trilogy - Launch Trailer'"
+   }
+  ]
+ },
+ "script": {
+  "headline": "HE WAS NAMED PETE",
+  "tag": "Spyro the Dragon",
+  "body": "Insomniac's PS1 dragon was first named *Pete*, but Disney owned Pete's Dragon, so the name had to go. He started out green too, until he kept blending into the grass, and the 1998 hero became purple Spyro."
+ },
+ "photo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/page_bg_raw.jpg?t=1797034079",
+ "images": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/ss_971529dd86fc64c4505e54fabb1847ec47118a5d.1920x1080.jpg?t=1797034079",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/ss_bcf2c7104b393806c478e7a324630487970ee829.1920x1080.jpg?t=1797034079",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/ss_f375e36dd44de5af930d9c398275370811cdb7b4.1920x1080.jpg?t=1797034079",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/ss_d3398e9f6afc99bcc471bc85c419fe5cfbd8918f.1920x1080.jpg?t=1797034079"
+ ],
+ "video": {
+  "steam_appid": 996580,
+  "trailer": "Launch Trailer"
+ },
+ "music": "fun"
+}
