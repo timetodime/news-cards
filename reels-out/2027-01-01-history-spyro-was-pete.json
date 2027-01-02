@@ -1,0 +1,29 @@
+{
+  "slug": "2027-01-01-history-spyro-was-pete",
+  "job": "reels/2027-01-01-history-spyro-was-pete.json",
+  "status": "ok",
+  "generated_at": "2027-01-02T00:19:26Z",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264+aac"
+  },
+  "warnings": [],
+  "trailer_name": "Spyro™ Reignited Trilogy - Launch Trailer",
+  "clip_url": "https://video.akamai.steamstatic.com/store_trailers/996580/226590/ac04b0f855782112e8c90ae859706e85ab8a8267/1750605153/hls_264_master.m3u8?t=1560272971",
+  "rights": "official-trailer",
+  "picked_start": 13.5,
+  "video_source": "footage",
+  "credit": "Footage: Activision",
+  "music": "fun-1",
+  "music_vibe": "fun",
+  "file": "2027-01-01-history-spyro-was-pete.mp4",
+  "url": "https://github.com/timetodime/news-cards/releases/download/reels/2027-01-01-history-spyro-was-pete.mp4",
+  "duration": 62.0,
+  "width": 1080,
+  "height": 1920,
+  "bytes": 33373745,
+  "has_audio": true,
+  "preview": "reels-out/2027-01-01-history-spyro-was-pete.jpg"
+}
