@@ -2418,5 +2418,24 @@
    "tiktok": "6b386aaa5491fab3507df5d3"
   },
   "buffer_asset": "6b386a916e8ec2f4b154f9f7"
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "news",
+  "format": "reel",
+  "slug": "2027-01-02-news-vrchat-nye-servers-down",
+  "game": "VRChat (VRChat Inc.; free to play; Steam 438100, Windows PC/VR, Meta Quest, iOS, Android) - 'VRChat NYE 2027' New Year's Eve concert by bbno$ with guest Ironmouse; photo = official Steam screenshot ss_8692... (laser-lit club stage), stills = official Steam screenshots",
+  "angle": "Event record + outage: VRChat says 200k+ users were online for the NYE 2027 ball drop during bbno$ and Ironmouse's concert (official Bluesky post; about 50k above last New Year's ~150k per 4Gamer / UploadVR Jan 2026), 88k+ Twitch viewers; logins, friends lists and uploads broke right after midnight ET (status incident 05:01-06:04 UTC), VRChat on X 'kinda took down our servers', bbno$ replied 'my bad'; final free encore Sunday Jan 3, 12:45 UTC (4:45 AM PT / 9:45 PM JST). Verified: VRChat Bluesky (via 4Gamer, vr.org, GeekRadar), 4Gamer Jan 2, Dexerto Jan 1, GeekRadar Jan 2, vr.org Jan 1. Hook '200K BROKE VRCHAT'. Follow-up to the Dec 27 8:30 PM VRChat Steam-peak reel (different angle: concert crash + encore). Rejected: Russia labels 4A Games undesirable (broke Dec 29), Xbox CEO AI-games New Year post (no game footage), FFXI 2027 plan (1 source reachable, no Steam trailer, 1 screenshot), Design & Conjure Apr 23 date (Dec), New Denpa Men offline version (no price/date, Switch only).",
+  "slot": "2027-01-02T08:00:00-08:00",
+  "video_source": "footage",
+  "trailer": "VRChat: Create, Share, Play (Steam 438100, picked start 0.0 s)",
+  "music": "hype-2",
+  "duration": 62.0,
+  "buffer": {
+   "instagram": "6b390ed6392b2fb2d354afe4",
+   "facebook": "6b390ed76f411e80c71bd692",
+   "tiktok": "6b390ed77dc5efb273dbccac"
+  },
+  "buffer_asset": "6b390ec58396a525d2af64e3"
  }
 ]
